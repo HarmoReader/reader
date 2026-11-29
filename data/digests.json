@@ -1,6 +1,53 @@
 {
-  "updated": "2026-11-28T23:56:00+01:00",
+  "updated": "2026-11-29T09:35:00+01:00",
   "editions": [
+    {
+      "id": "sunday-2026-11-29",
+      "source": "sunday",
+      "date": "2026-11-29",
+      "title": "È la fine di un'era?",
+      "intro": "Di Antonio Russo: cosa cambia per i matematici ora che i grandi problemi li risolve l'AI, dall'ipotesi di Riemann alle equazioni di Navier-Stokes.",
+      "brief": "Dopo l'annuncio che Claude ha contribuito a dimostrare l'ipotesi di Riemann in un archivio di codice Lean non leggibile dagli umani, i matematici si dividono tra sconforto, «debito di verifica» e dubbi sul proprio ruolo futuro.",
+      "sections": [
+        {
+          "heading": "L'introduzione",
+          "paragraphs": [
+            "Antonio Russo parte da una scena di Will Hunting - Genio ribelle: il matematico coprotagonista salva dalle fiamme un foglio con un'equazione complicata scritta dal giovane genio e, in lacrime, ammette di non saper fare quella prova mentre Will sì. Una cosa simile sta succedendo davvero, solo che il genio non è umano e si chiama Claude. L'articolo racconta cosa è successo, come stanno reagendo i matematici e come potrebbe cambiare il loro ruolo; nel film, la scena finiva con il matematico che dice al genio che spesso vorrebbe non averlo mai conosciuto."
+          ]
+        },
+        {
+          "heading": "Cosa succede con l'ipotesi di Riemann",
+          "paragraphs": [
+            "Da mesi, e più diffusamente da qualche giorno, tra i matematici circola la preoccupazione che problemi irrisolti, che hanno appassionato generazioni di studiosi, possano essere risolti sempre più spesso dall'intelligenza artificiale. In parte sta già succedendo, e alcuni di loro [hanno](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI2ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) chiaramente [descritto](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI3ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) le conseguenze sulla cultura matematica come la fine di un'era.",
+            "La questione è diventata attuale venerdì 20 novembre, quando Levent Alpöge, matematico turco-statunitense che lavora per Anthropic, [ha annunciato](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI4ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) di aver risolto un problema secolare grazie a un collaboratore che ha definito più bravo di lui: Claude. Il problema è l'ipotesi di Riemann, formulata nel 1859 sulla distribuzione dei numeri primi e mai dimostrata prima. La dimostrazione però non è in un formato leggibile da un essere umano: è un archivio di oltre 17 milioni di righe di codice in 175mila file, scritto in [Lean](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI5ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985), un linguaggio che permette di verificare la correttezza logica degli enunciati tramite un software. È considerata valida perché il software non segnala errori, ma tradurla in qualcosa di comprensibile per i matematici potrebbe richiedere mesi o anni. Alcuni matematici e organizzazioni vicini a Lean hanno [confermato](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI6ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) in modo indipendente la compilazione.",
+            "Intanto si è [scoperto](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI7ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) che un'altra dimostrazione, diversa e promettente, lunga solo 940 pagine, era stata proposta dal matematico italiano Alessandro Masullo ed è in verifica da mesi. L'ha [condivisa](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI8ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) il presidente dell'American Mathematical Society poche ore dopo l'annuncio di Alpöge, precisando che è interamente umana, senza AI."
+          ]
+        },
+        {
+          "heading": "Il debito di verifica",
+          "paragraphs": [
+            "L'annuncio ha suscitato perplessità e sconforto tra diversi matematici, anche illustri, che da anni temevano questo scenario: l'AI completa una dimostrazione prima che gli umani possano leggerla per intero e capire perché funziona. Peggiora le cose il fatto che le AI, per ora, siano prolisse e sciatte quando spiegano in linguaggio naturale i propri passaggi: la spiegazione in inglese di Claude, a detta dello stesso Alpöge, è illeggibile e piena di sciocchezze. A ottobre Steven Strogatz [aveva usato](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szI9ITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) un'analogia: per un umano capire le spiegazioni di un'AI avanzata potrebbe equivalere a un cane che cerca di farsi spiegare il calcolo infinitesimale da un matematico.",
+            "Il problema era emerso già a settembre, quando OpenAI [aveva annunciato](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIaITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) di aver risolto con un suo modello le equazioni di Navier-Stokes, che descrivono il moto di molti fluidi e, insieme a Riemann, sono tra i [Problemi del millennio](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIbITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985), sette questioni con un premio da un milione di dollari ciascuna. Anche lì si era usato Lean (lavorarono Tristan Buckmaster e lo stesso Alpöge) e una spiegazione completa non è ancora stata sottoposta a revisione paritaria. Per il premio del Clay Mathematics Institute servono almeno due anni dalla soluzione, la pubblicazione su una rivista e un ampio riconoscimento: perciò sul sito dell'istituto né le [equazioni di Navier-Stokes](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIcITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) né l'[ipotesi di Riemann](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIdITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) risultano risolte; l'unico problema chiuso è la congettura di Poincaré, [risolta](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIeITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) tra il 2002 e il 2003 da Grigori Perelman alla vecchia maniera.",
+            "Emerge anche la differenza tra lavoro individuale e aziendale: per Navier-Stokes OpenAI aveva attivato migliaia di [agenti di AI](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIfITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) che in 88 ore erano arrivati a una soluzione, mentre Masullo lavora a Riemann da quasi dodici anni. E c'è la velocità: l'AI genera risultati plausibili in fretta, mentre i matematici li verificano alla velocità di sempre. Gli scienziati [chiamano](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIgITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) questo divario «debito di verifica»."
+          ]
+        },
+        {
+          "heading": "Obiettivi diversi e ruolo dei matematici",
+          "paragraphs": [
+            "Terence Tao, Hugo Duminil-Copin e altri vincitori della medaglia Fields [sostengono](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIhITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) che gli obiettivi delle aziende di AI e di chi fa ricerca siano molto diversi. Il rischio è che le aziende usino la matematica come vetrina per i loro modelli commerciali, mentre i ricercatori vogliono accrescere le conoscenze, con motivazioni di collaborazione, lealtà e competizione umana mai solo economiche. Un altro timore è che la competizione sui grandi problemi finisca per atrofizzare la capacità dei matematici di formulare ipotesi: per molti lo sforzo conta non tanto per le soluzioni quanto per i nuovi concetti e metodi che produce, come nel caso di Perelman, che risolvendo Poincaré arrivò a un risultato più generale.",
+            "D'altra parte l'AI eccelle nel combinare conoscenze e metodi esistenti, per esempio passando in rassegna l'intera letteratura, e se la cava [straordinariamente bene](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIiITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985); di recente ha mostrato progressi anche nella raffinatezza delle combinazioni. Strogatz ha [definito](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIjITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) «decisamente elegante» la soluzione [proposta](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIkITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) a maggio da OpenAI al problema delle distanze unitarie, aperto dal 1946 con Erdős: la chiave era far dialogare geometria discreta e teoria dei numeri, che prima si parlavano poco.",
+            "Alcuni sono meno pessimisti. Il matematico polacco Przemek Chojecki [ha scritto](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIlITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) che sarà un lavoro diverso, che valorizzerà altre abilità; molti che sono diventati matematici per riflettere a lungo su problemi complessi non vorranno però continuare se il mestiere diventerà verificare output dell'AI. Servono comunque competenze umane per guidare l'AI: «potremmo aver bisogno di più matematici ora rispetto a prima». L'articolo si chiude con l'invito a [condividerlo](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szImITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985) o, per chi ha ricevuto la newsletter inoltrata, a [iscriversi](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szInITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Da non perdere",
+          "paragraphs": [
+            "Le AI trasformano la matematica, se le convinci: quando si chiede a un'AI di risolvere un problema famoso e irrisolto, tende anche lei a scoraggiarsi, per cui gli ingegneri devono comportarsi un po' come insegnanti, [alternando severità e riscontri incoraggianti](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIoITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Da ascoltare, sul rapporto tra AI e matematica, il podcast per abbonati Ci vuole una scienza di Emanuele Menietti e Beatrice Mautino: una puntata racconta [la vicenda di un matematico che accusa OpenAI di avergli copiato il lavoro](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIpITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985), un'altra spiega [in che modo le AI aiutano matematici e fisici e quali sono i loro limiti](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIqITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985); il podcast [si ascolta qui](https://x.ilpost.it/re?l=D0I5w3vnbI1z679szIrITmx1irngg&s=FLAACBAHOLGMOFPF&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "montecit-2026-11-27",
       "source": "montecit",
