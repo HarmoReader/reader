@@ -1,6 +1,7 @@
 {
  "voice": "it-IT-IsabellaNeural",
  "ids": [
+  "evening-2026-11-30",
   "sunday-2026-11-29",
   "montecit-2026-11-27",
   "canzoni-2026-11-27",
@@ -25,7 +26,6 @@
   "canzoni-2026-11-17",
   "evening-2026-11-17",
   "canzoni-2026-11-16",
-  "evening-2026-11-16",
-  "sunday-2026-11-15"
+  "evening-2026-11-16"
  ]
 }
