@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-01T23:56:00+01:00",
+  "updated": "2026-12-02T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-02",
+      "source": "evening",
+      "date": "2026-12-02",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Mercoledì 2 dicembre: come si scelgono i titoli al Post, la prima testimonianza di Jensen Huang, gli attacchi diurni a Kyiv, la morte di Warren Buffett e le notizie da Madrid, El Salvador, Libano e Italia.",
+      "brief": "Morto Warren Buffett, Jensen Huang evasivo nella prima testimonianza, nuovi attacchi diurni a Kyiv; nel mondo l'arma spaziale cinese, Eisenkot e Macron, in Italia la Corte costituzionale sulla legge elettorale e l'Otello senza blackface alla Scala.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/27/1795776063-pt_c261202.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Al Post non c'è la figura del titolista, cioè la persona che nelle redazioni sceglie i titoli ed è diversa dall'autore: da noi chi scrive un articolo decide anche il titolo, confrontandosi con il charger, come viene chiamato chi rivede i pezzi. Succede che certi titoli vengano modificati dopo la pubblicazione, magari per efficacia comunicativa (le idee migliori vengono sempre dopo aver premuto invio), e altre volte per ragioni estetiche: una frase «più dritta» o parole che suonano meglio insieme. In cima c'è come sempre la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI3ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Nella sua prima testimonianza Jensen Huang è stato [molto evasivo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI4ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). A Kyiv ci sono stati attacchi diurni [per il secondo giorno consecutivo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI5ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Nella notte è morto [Warren Buffett](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI6ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose che si dicono nel mondo",
+          "paragraphs": [
+            "Gli Stati Uniti sostengono che la Cina abbia testato [un'arma spaziale](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI7ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Gadi Eisenkot dice di aver trovato [l'accordo per un nuovo governo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI8ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Macron ha detto a Politico che non esclude di [candidarsi di nuovo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szI9ITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985), nel 2032. Nella nuova puntata di Globo Eugenio Cau racconta quello che ha visto e sentito a Madrid, con alcune persone intervistate, [per capire cosa è successo in queste elezioni](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIaITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E cose che succedono",
+          "paragraphs": [
+            "A El Salvador è iniziato un altro grosso processo con [563 presunti membri di gang criminali](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIbITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) imputati. In Venezuela ci sono ancora [centinaia di prigionieri politici](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIcITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). In Libano il governo sta trattando in modo inedito un sequestro di esplosivi ai miliziani di Hezbollah: l'approccio sembra indicare la volontà di accelerare [il lento e complicato disarmo del gruppo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIdITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Dal 7 dicembre il documentario NAZA sarà visibile [gratuitamente online](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIeITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Anche in Italia",
+          "paragraphs": [
+            "[Il giudizio della Corte costituzionale](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIfITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) sulla nuova legge elettorale potrebbe cambiare la campagna delle elezioni politiche del 2027. [Per votare da fuori sede](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIgITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) bisogna fare richiesta entro la fine di dicembre. La Cassazione ha smontato pezzo per pezzo l'ennesima sentenza «vittimizzante» e «illogica» in un caso di violenza domestica, [spiegandone i problemi](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIhITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). La Puglia ha trovato un modo per [far pagare meno i farmaci](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIiITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985), e le aziende farmaceutiche non sono contente. Nell'Otello della prima della Scala [non ci sarà il «blackface»](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIjITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985): per la prima volta il tenore protagonista andrà in scena senza la faccia dipinta di nero."
+          ]
+        },
+        {
+          "heading": "Allenamento per il corpo e la mente",
+          "paragraphs": [
+            "Dal successo di Wordle si è diffusa una nuova generazione di piccoli videogiochi quotidiani basati su quiz linguistici o di cultura generale: il più popolare si chiama [Krillion](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIkITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Si è [bloccato](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIlITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) il baseball, mentre il nuoto va [velocissimo](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szImITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985). Si chiude ricordando che domani inizia il nuovo tris di Istruzioni, con Silvia Bencivelli su medicina, ricerca, pregiudizi di genere e verità scientifiche: c'è ancora tempo per [iscriversi](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szInITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985), ma bisogna essere velocissimi."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "L'ONU ha introdotto un nuovo indice che [misura il rapporto dei paesi con la natura](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIpITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Michael Caine [in 30 foto](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIrITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Perché nei libri [ci sono i ringraziamenti](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIsITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985)?",
+            "Se tra quelli con cui passerete il Natale ci sono lettrici e lettori appassionati di storia, cinema, cibo, musica e Altrecose, [abbiamo qualche consiglio per voi](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIuITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) dalla biblioteca del Post.",
+            "Harry Palmer, l'agente segreto interpretato da Michael Caine, [fece concorrenza al James Bond](https://x.ilpost.it/re?l=D0I5w3wm5I1z679szIwITmx6dhzta&s=BNPGKCJEGIBAKHAK&req=dmc_cid%3D3683%26cv_id%3D370985) di Sean Connery."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-01",
       "source": "canzoni",
