@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-02T23:56:00+01:00",
+  "updated": "2026-12-03T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-03",
+      "source": "evening",
+      "date": "2026-12-03",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Giovedì 3 dicembre: la scatola di latta blu in redazione, gli attacchi russi su Kyiv che colpiscono l'Opera, il farmaco per il tumore al pancreas, lo sciopero dei treni, il caso della ricina in Molise e l'inizio di «A Natale libri per te» a Peccioli.",
+      "brief": "Attacchi russi sempre più pesanti a Kyiv, farmaco per il tumore al pancreas gratuito in tutta Italia e sciopero dei treni dalle 21; nel mondo bitcoin ai minimi, Grossman malato di Parkinson e l'India che aumenta i deputati; il Post è a Peccioli per «A Natale libri per te».",
+      "image": {
+        "url": "https://static-prod.ilpost.it/teckel/newsletter/ilpost-production/2026/12/b38dce09d915275a75a04eb1edfb93a6.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Stamattina è arrivato un (piacevole) annuncio nel canale meno lavorativo della redazione e tutti, ancora prima di vedere dal vivo l'oggetto citato, ne hanno avuto un'accurata immagine mentale: era proprio quella scatola blu di biscotti, sì. Poco dopo, mangiando i suddetti biscotti, ci si è detti che è interessante il consolidato [uso off-label](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI4ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985) della famosa scatola, e ancora più interessante la diffusa aspettativa di trovarci dentro aghi e fili invece di dolcetti. «Dovremmo scriverne», e come succede sempre più spesso si è scoperto che [ne avevamo già scritto](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI5ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985): gli articoli nell'archivio sono ormai poco meno di duecentomila, e non si possono ricordare tutti. In cima c'è come sempre la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI3ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Gli attacchi russi [stanno facendo sempre più danni a Kyiv](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI6ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985): sono più intensi e frequenti e hanno colpito anche edifici del centro storico, tra cui l'Opera e varie ambasciate. Trump non è riuscito ad abbassare i prezzi col gasolio russo: [nessuno è davvero sorpreso](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI7ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). I guai di Pedro Sánchez [non sono finiti](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI8ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). L'Agenzia italiana del farmaco ha fatto sapere che il nuovo farmaco per il tumore al pancreas [è ora accessibile gratuitamente a livello nazionale](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szI9ITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). E [dalle 21 di oggi è in programma uno sciopero di 24 ore dei treni](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIaITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985), in adesione allo sciopero generale di venerdì."
+          ]
+        },
+        {
+          "heading": "Sempre in Italia",
+          "paragraphs": [
+            "Dopo mesi di indagini [si sa ancora poco sul caso della ricina in Molise](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIbITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985), quello delle morti per intossicazione di Antonella Di Ielsi e di sua figlia Sara Di Vita. EssilorLuxottica [estenderà la «settimana corta»](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIcITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985) a 8mila dipendenti. La condanna di un ex responsabile di Azione Cattolica per abusi sessuali [è diventata definitiva](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIdITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). L'Antitrust indaga sull'ATM per [possibili sovrapprezzi sui biglietti](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIeITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985) pagati con carta contactless a Milano. E c'è un articolo sullo [strano legame tra Napoli e Sharm el Sheikh](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIfITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E nel resto del mondo",
+          "paragraphs": [
+            "Alle Fiji manca l'acqua, [ma continuano a esportare quella in bottiglia](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIgITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). Il parlamento indiano ha approvato una riforma che [aumenta il numero dei deputati](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIhITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). In Svizzera un edificio di 510 tonnellate è stato spostato di circa 50 metri con due grossi carrelli, [così](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIiITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). In Nepal la stima dei morti nell'esondazione di agosto [ha superato le 5mila persone](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIjITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). Il valore dei bitcoin [è al minimo](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIkITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985) degli ultimi due anni per le preoccupazioni su crittografia e AI, e il principale produttore di rame [rischia di non esserlo più](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIlITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). Lo scrittore israeliano David Grossman [ha detto di essere malato di Parkinson](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szImITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Due cose di sport, ma un po' diagonali",
+          "paragraphs": [
+            "In 271 partite in NBA Ty Jerome non ha mai fatto una schiacciata, cosa molto rara per un giocatore alto un metro e 96 e in un campionato dove sono tra i gesti più comuni: [ma nei Memphis Grizzlies sta funzionando lo stesso](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szInITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985). E se ne parla meno ma le calciatrici si rompono il crociato più dei calciatori: [perché?](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIoITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)"
+          ]
+        },
+        {
+          "heading": "Ci vediamo lì?",
+          "paragraphs": [
+            "Proprio questo pomeriggio è cominciato «A Natale libri per te», l'edizione invernale del festival Pensavo Peccioli, con tre giorni di incontri con autori e autrici e una fiera con diciannove librerie, organizzata dalla Fondazione Peccioliper: [qui c'è tutto il programma](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIpITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985), in collaborazione con il Post. Ci sarà anche lo shop del Post, casomai servissero idee per i regali di Natale, e attorno allo shop qualche faccia conosciuta. Il saluto finale augura una serata di piaceri e biscottini al burro e non di doveri e fili, con appuntamento a domani, molto più prevedibili del contenuto di una scatola di latta blu."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "Ne rimangono 3 su 27: sapete quali sono [gli ultimi governi di sinistra nell'Unione Europea](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIrITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)?",
+            "[Le AI sono un grattacapo anche per la crittografia](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szItITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[A chi andranno](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIuITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985) i moltissimi soldi di Warren Buffett?",
+            "[Un intero mese più caldo di due gradi rispetto ai livelli preindustriali](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIwITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985): è il record di questo novembre, la prima volta da quando si misura la temperatura media del pianeta.",
+            "Ci sono molte cose interessanti attorno alla pratica del [bestemmiare «a salve»](https://x.ilpost.it/re?l=D0I5w3ww4I1z679szIyITmx7ui4e2&s=MPANIPPNIJIKMNMG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streaming-2026-12-03",
+      "source": "streaming",
+      "date": "2026-12-03",
+      "title": "Svergognate, abbottonate e fedeli al regime",
+      "intro": "Dicono che è bello: i podcast sulle piattaforme con Tintoria Prime, il documentario Svergognata su Rita De Crescenzo, Orgoglio e pregiudizio e Il capo perfetto su Netflix, le novità della settimana e Cari compagni! su RaiPlay.",
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Con [Tintoria Prime](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI3ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) Prime Video ha inaugurato anche in Italia la stagione del passaggio dei podcast più popolari sulle piattaforme di streaming. Negli Stati Uniti da qualche anno le piattaforme cercano accordi in esclusiva per le produzioni più seguite su Spotify o YouTube; in Italia la novità più rilevante era stata Voices, un nuovo canale di Sky con produzioni originali e contenuti già editi di podcast e video podcast noti (per esempio qualche episodio di BSMT o di podcast del gruppo One Podcast).",
+            "L'esperimento di Tintoria Prime è più deciso: Prime Video ha acquistato il diritto ad avere alcune puntate inedite del [video podcast Tintoria](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI4ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) di Stefano Rapone e Daniele Tinti che non si trovano altrove. Saranno quattro, con ospiti un po' più famosi della media (le prime due con Sabrina Impacciatore e Corrado Guzzanti), prodotte da The Comedy Club e TheJackaL: stessa messa in scena e stessa location, con qualche videocamera in più."
+          ]
+        },
+        {
+          "heading": "Ora in streaming",
+          "paragraphs": [
+            "Svergognata (2026, [Prime Video](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI5ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)): l'influencer napoletana Rita De Crescenzo viene seguita per diversi giorni dalla troupe del documentario, tra un viaggio a Sharm el-Sheikh, le trattative per fare un film, i video quotidiani per TikTok e il rapporto con chi le sta intorno, il tutto affiancato al racconto della sua vita, tra carcere, droga, una gravidanza a 13 anni e il noto [caso di Roccaraso](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI6ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985). La regia è di Francesco Lettieri, regista di video musicali, film e documentari che si è sempre occupato di storie napoletane: ha curato la parte video del [progetto Liberato](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI7ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) e ha diretto Ultras, Lovely Boy e il documentario Pino su Pino Daniele. È la persona giusta per raccontare De Crescenzo non tanto in sé quanto come espressione di una comunità.",
+            "Nelle tre puntate non si racconta solo lei ma anche chi la circonda (marito, figlio, amiche, collaboratori), con storie di droga, chirurgia plastica, spettacolo e affari mai troppo chiari, in cui il carcere è un accidente come altri, eppure anche storie di personaggi marginali con milioni di persone che li seguono sui social. Ciò che rende il documentario degno di essere guardato è che evita la cosa più banale e inutile: non la giudica, pur senza censurare nulla e dando spazio alle parti più ridicole e deprecabili della sua quotidianità, oltre a chi la critica e a chi si indigna. C'è anche il [trailer](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI8ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Qualcosa in costume e qualcosa di adattato",
+          "paragraphs": [
+            "Orgoglio e pregiudizio (2026, [Netflix](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szI9ITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)): la madre delle cinque sorelle Bennet è decisa a trovare loro un marito, perché senza eredi maschi non erediteranno niente. Questa versione per Netflix, a produzione britannica, adatta il romanzo più venduto di Jane Austen con buona fedeltà negli eventi ma, come spesso dopo il successo di Bridgerton, con personaggi dagli atteggiamenti moderni più che ottocenteschi. Elizabeth è Emma Corrin, sua madre Olivia Colman e Darcy Jack Lowden, che di recente è arrivato [molto vicino a essere il nuovo James Bond](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIaITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985). Qui il [trailer](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIbITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Il capo perfetto (2026, [Netflix](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIcITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)): Giulio Zagni è proprietario e presidente di un'azienda che produce volanti per auto nella Motor Valley emiliana, un buon capo dalla vita perfetta, amato dai dipendenti, finché qualcosa non incrina il sistema. La serie italiana è tratta da un omonimo film spagnolo con Javier Bardem, da cui prende poco oltre lo spunto e il titolo, e racconta lo scontro tra un modello imprenditoriale e familiare vecchio stampo e uno più moderno. Non ha una scrittura particolarmente brillante ma è ben diretta dai due registi dei sei episodi, Roan Johnson e Niccolò Falsetti, con un Luca Zingaretti molto in forma; per tono somiglia a I delitti del BarLume di Johnson. [Trailer](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIdITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Arrivi e partenze",
+          "paragraphs": [
+            "In Missione: Salvare il Natale la festività è in pericolo: un elfo ribelle ha rubato il sacco dei regali di Babbo Natale, che stavolta è Arnold Schwarzenegger e recluta un ladro (Alan Ritchson) con la lista dei cattivi. L'idea è eccezionale; il film, da ieri [su Prime Video](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIeITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985), è invece «per tutta la famiglia».",
+            "Jed Mercurio, autore di Bodyguard e Line of Duty, ha creato Trinity, da martedì [su Netflix](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIfITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985): un'ufficiale decorata della marina sviluppa una relazione con il segretario alla Difesa e scopre una cospirazione da prevenire. [Su Apple TV](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIgITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) torna Bad Monkey con una seconda stagione, stavolta con una storia originale e non tratta da Carl Hiaasen, ancora con Vince Vaughn ispettore sanitario ed ex detective e il tono da commedia nera di Bill Lawrence. La terza stagione di The Devil's Hour, che inizia domani [su Prime Video](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIhITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985), sarà anche l'ultima, con reincarnazioni, eterni ritorni e omicidi su cui indagare.",
+            "Esce domani [su HBO Max](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIiITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) Seveso – Il disastro della diossina, serie documentaria in tre puntate sul [disastro ambientale di Seveso](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIjITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) del 1976, tratta da un podcast di Audible."
+          ]
+        },
+        {
+          "heading": "Dalle profondità delle piattaforme",
+          "paragraphs": [
+            "Cari compagni! (2020, [RaiPlay](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIkITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985)): nel 1962 a Novocherkassk, in Unione Sovietica, c'è uno sciopero operaio represso con eccezionale violenza, e una funzionaria di partito convinta del sistema cerca la figlia scomparsa dopo la manifestazione, scoprendo la violenza del governo in cui crede. Il regista e cosceneggiatore Andrey Konchalovskiy lasciò l'URSS negli anni Ottanta per fare film in America e, nelle sue parole, «essere libero di indossare i bermuda», tornando in Russia solo a metà anni Novanta. È il film che più di tutti affronta gli anni del regime parlando dei russi: in tutta la durissima repressione emerge una contagiosa solidarietà tra le persone e un profondo amore per i propri connazionali. Il [trailer](https://x.ilpost.it/re?l=D0I5w3wt8I1z679szIlITmx7kbkxg&s=OFCLABPFLKOMIAFM&req=dmc_cid%3D3683%26cv_id%3D370985) è qui. Appuntamento alla prossima settimana."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-02",
       "source": "canzoni",
