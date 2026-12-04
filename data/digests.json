@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-03T23:58:00+01:00",
+  "updated": "2026-12-04T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-04",
+      "source": "evening",
+      "date": "2026-12-04",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Venerdì 4 dicembre: l'avviso sulle dimensioni delle foto affisso (e ora riproposto) in redazione, l'incendio a Sarov, il condono dei condoni, Meloni e Le Pen, i 18 record mondiali nel nuoto in vasca corta e il podcast Incubi.",
+      "brief": "Incendio mortale in un centro nucleare russo a Sarov, Jensen Huang ammette il contrabbando di chip verso la Cina, si parla di un nuovo condono edilizio e Sara Curtis vince l'oro ai Mondiali di nuoto; esce Incubi, il podcast di Stefano Nazzi.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/11/27/1795784407-pt_c261204.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Nella prima redazione del Post, in via Bertani a Milano, era rimasto appeso per anni un avviso che ricordava le dimensioni in pixel che dovevano avere le fotografie caricate negli articoli (forse è quel foglio bianco che si vede [in questa foto](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI4ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985), chissà). Evidentemente era una cosa che si sbagliava spesso. Oggi la photoeditor del Post ha fatto circolare su Slack un nuovo avviso: le cose digitali durano meno e si dimenticano in fretta, ma dato che l'errore si ripete ancora, lo si mette anche nella newsletter, con la promessa di stamparlo e appenderlo con lo scotch. In cima c'è come sempre la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI3ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "[C'è stato un incidente in un centro di ricerca nucleare in Russia](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI5ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985), a Sarov: un incendio ha ucciso cinque persone e le autorità russe sostengono che non ci siano rischi per la popolazione. Il tenente colonnello dei carabinieri Alberto Marino [è indagato per false dichiarazioni](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI6ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985) nell'inchiesta sull'omicidio di Chiara Poggi, a Garlasco. [Sara Curtis ha vinto la medaglia d'oro nei 50 metri dorso](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI7ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985) ai Mondiali di nuoto in vasca corta. Interrogato al Senato, Jensen Huang [ha ammesso per la prima volta il contrabbando di chip di Nvidia verso la Cina](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI8ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985) e ha dato altri dettagli sulla sua relazione con Alice Huang."
+          ]
+        },
+        {
+          "heading": "Altre cose italiane",
+          "paragraphs": [
+            "Si parla di un nuovo condono edilizio, anzi di un «condono dei condoni»: cosa c'è di più italiano, in effetti. [Il Post ha spiegato tutto qui](https://x.ilpost.it/re?l=D0I5w3x61I1z679szI9ITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). [Ci sono state polemiche](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIaITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985) per la cancellazione improvvisa di una presentazione dello scrittore israeliano Eshkol Nevo a Palazzo San Lorenzo a Roma. La vendita di Avio sta mandando in confusione il governo: [ne parla l'ultimo numero di Montecit](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIbITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose meno italiane",
+          "paragraphs": [
+            "Il governo russo sta usando la trascrizione falsa di una telefonata mai avvenuta tra Emmanuel Macron e il primo ministro britannico Andy Burnham [per accusare l'Europa di ostilità nei confronti della Russia](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIcITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). New York vuole vietare le bici elettriche che vanno troppo veloci, [quelle che spesso vengono usate dai rider](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIdITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). [Il Canada ha rinunciato ai propri obiettivi climatici](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIeITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985), per ora. La Cina non vuole che le persone [si affezionino troppo ai robot](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIfITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). A Los Angeles è stato inaugurato il più grande cavalcavia per animali selvatici: [in effetti è molto grande](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIgITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). Secondo Bloomberg il fondatore di Zara, Amancio Ortega, [è diventato l'uomo più ricco d'Europa](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIhITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Una cosa un po' italiana e un po' no",
+          "paragraphs": [
+            "L'amicizia tra Giorgia Meloni e Marine Le Pen, che a volte c'è e a volte non c'è: [c'è quando serve, diciamo](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIiITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Due cose di sport",
+          "paragraphs": [
+            "Ai Mondiali di nuoto in vasca corta [ci sono stati 18 record mondiali in tre giorni](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIjITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). Il Manchester United rischia di retrocedere: [dopo 13 partite è penultimo in Premier League e ha vinto una sola partita](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIkITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E due cose da ascoltare",
+          "paragraphs": [
+            "Oggi è uscito Incubi, il nuovo podcast scritto e raccontato da Stefano Nazzi con la partecipazione di Barbara Baraldi: racconta come nacque, la mattina dell'8 settembre 1888, il mito del cold case più celebre della storia, quello di Jack lo squartatore. È ispirato alle indagini di Dylan Dog e prodotto dal Post con Sergio Bonelli Editore; gli altri due episodi escono l'11 e il 18 dicembre. [La prima puntata è disponibile qui](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIlITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985). Per una spiegazione sul caso del daraxonrasib, il nuovo farmaco contro il tumore al pancreas, [c'è la nuova puntata di Ci vuole una scienza](https://x.ilpost.it/re?l=D0I5w3x61I1z679szImITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Nessun ponte",
+          "paragraphs": [
+            "Ci si vede lunedì, buon weekend, e [passate a Peccioli](https://x.ilpost.it/re?l=D0I5w3x61I1z679szInITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "[Gli stupri di gruppo ad Haiti sono una cosa ordinaria](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIpITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Fare uno speculum migliore è difficile, ma dopo 150 anni [ci si sta provando](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIrITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Pensi che Elvis sia ancora vivo?](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIsITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)",
+            "I prepper ovviamente [erano già pronti](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIuITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[In Italia è sempre più difficile tifare in trasferta](https://x.ilpost.it/re?l=D0I5w3x61I1z679szIwITmx99bx3p&s=CCDPNMDPCIOJKMCN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montecit-2026-12-04",
+      "source": "montecit",
+      "date": "2026-12-04",
+      "title": "Terra chiama Giorgia",
+      "intro": "Montecit., la newsletter settimanale di Valerio Valentini, cronista parlamentare del Post: gli affanni del governo sulla legge di bilancio, il caso Avio, Meloni alle prese con Le Pen, e il campo largo diviso tra Schlein, Conte e il PSE.",
+      "brief": "Giorgetti e Urso contro la serrata dell'acciaio, il pasticcio sulla vendita di Avio a Iceye, la Meloni «boh» che invita Le Pen ad Atreju e il PD che discute se restare nella maggioranza von der Leyen.",
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Valerio Valentini scherza di conoscere il vero colpevole di Garlasco, ma prima di risolvere il caso deve occuparsi, da [cronista parlamentare](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI1ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), degli affanni del governo intorno a una scalcinata legge di bilancio, con ministri che non si parlano, si sparlano a vicenda e si contendono notizie delicate legate alla sicurezza nazionale. Poi un po' di Meloni alle prese con Marine Le Pen e Ursula von der Leyen, un po' di Elly Schlein alle prese con Giuseppe Conte e Gabriele D'Annunzio, un appunto sui funerali di Gianni De Gennaro, le varie e le eventuali."
+          ]
+        },
+        {
+          "heading": "Dateci Atreju ma prendetevi Urso",
+          "paragraphs": [
+            "Ai parlamentari che lo assillano per qualche spicciolo in più, Giancarlo Giorgetti risponde con il «ribaltamento dei ruoli» certificato dalla Commissione Europea: Francia con i conti a soqquadro, Germania con il deficit al 4,4 per cento, perfino i Paesi Bassi che deflettono dal rigore, mentre l'Italia, un tempo bacchettata, riduce il disavanzo. Per questo ha preso male la telefonata del presidente di Federacciai Antonio Gozzi, che annunciava [l'imminente dichiarazione della serrata](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI2ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) delle imprese siderurgiche per il costo insostenibile dell'energia: la sospensione degli impianti da inizio dicembre a metà gennaio rischia di pesare sul PIL e sull'uscita dalla procedura per deficit eccessivo in primavera.",
+            "Al ministero delle Imprese hanno subito visto del marcio: dal gabinetto di Adolfo Urso si malignava che Gozzi mastichi ancora amaro per la mancata elezione a presidente di Confindustria nel 2024 e alimenti una guerriglia contro Emanuele Orsini. Gozzi è iperattivo (aveva pensato di comprare la Stampa), ma nel 2024 a spendersi per lui fu anche Giorgetti, che con lui ha un rapporto di stima e consuetudine fatto anche di sfoghi reciproci sull'inconsistenza di Urso.",
+            "Lo scompiglio nasce dal fatto che Meloni è consapevole di essere alle soglie di un inverno di scontento economico: Giorgetti e Urso sembrano una cover band di Tutti Fenomeni [quando canta](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI3ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) di avere paura dell'inflazione, che secondo l'OCSE in Italia ha toccato il 5,4 per cento a ottobre. Il Financial Times parla di una Meloni che deve stringere la cinghia, e da Parigi parte una campagna contro il capo di Stellantis Antonio Filosa, segno che si attende una nuova ondata di cassa integrazione, sperando riguardi gli stabilimenti italiani: dopo l'Ilva, anche Mirafiori?",
+            "Servirebbe un Atreju al ministero delle Imprese per «fermare il nulla industriale che avanza» (lo slogan della festa di Fratelli d'Italia che inizia oggi a Roma, spiegato [da Donzelli](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI4ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985)). Intanto gli spasimi della maggioranza sulla legge di bilancio, tra emendamenti in cerca di un titolo e la contesa sulla paternità di [un mezzo condono](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI5ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), sono il segno di una ristrettezza di vedute oltre che di risorse. L'immagine dell'agitazione è quella di un vecchio dirigente democristiano di Latina, Clemente Carta, che nel Transatlantico sventola un plico di carte davanti al deputato leghista Nicola Ottaviani chiedendo a Salvini di sbloccare le pratiche."
+          ]
+        },
+        {
+          "heading": "Il pasticcio Avio",
+          "paragraphs": [
+            "Se ne sono accorti perfino in Finlandia: un ambizioso 37enne polacco, Rafal Modrzewski, con la sua Iceye, azienda satellitare di Helsinki, ha deciso di [comprarsi Avio](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI6ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), l'azienda italiana dello Spazio, e a Roma è scoppiato un pandemonio. Il 15 novembre Guido Crosetto pubblica [un lungo enigmatico tweet](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI7ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) a favore dell'integrazione europea nell'aerospazio: qualche ora dopo si capisce che era una benedizione a un'operazione di cui quasi tutti erano all'oscuro. Lo era Urso, che interpella Giorgetti; ma neppure Giorgetti ne sapeva nulla, perché [l'amministratore delegato di Leonardo](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI8ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), che ha una quota sostanziosa in Avio, ne aveva parlato con il capo di Gabinetto di Meloni, Gaetano Caputi, che si era raccomandato di tenere la bocca cucita.",
+            "Il 17 i ministri trovano in rassegna stampa un'intervista congiunta al Corriere con Modrzewski e l'ad di Avio Giulio Ranzo, che benedicono un'operazione già fatta. In più, a consigliare Iceye ci sono due ex ministri, Vittorio Colao e Roberto Cingolani. Non è una questione da laminati plastici: Avio è l'unica in Europa a produrre il propellente per gli Aster, cioè per i [SAMP/T](https://x.ilpost.it/re?l=D0I5w3x52I1z679szI9ITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) della difesa aerea, e se l'Europa si doterà di missili balistici intercontinentali lo farà grazie alle tecnologie di Avio, tanto che i servizi segreti dopo l'invasione dell'Ucraina andarono in Donbas a recuperare macchinari prodotti per Avio.",
+            "Meloni, dopo un primo assenso generico, ha preteso chiarimenti invocando [il golden power](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIaITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985). Nel [COMINT](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIbITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) del 26 novembre si sono contrapposte due scuole: Crosetto, per un golden power tenue con prescrizioni (continuità produttiva, dirigenti italiani) per chiudere l'operazione; Giorgetti e Urso, per un intervento pesante che congeli tutto in attesa di nuovi operatori. Si cercano cordate di capitani coraggiosi, senza grande coordinamento: una attorno a Leonardo (che conserverebbe il 18 per cento) con fondi come Xenon, un'altra attorno a Investindustrial di Andrea Bonomi, che potrebbe allargarsi anche a Exor, visto l'interesse di John Elkann per i satelliti."
+          ]
+        },
+        {
+          "heading": "La destra c'est moi",
+          "paragraphs": [
+            "Dieci anni fa ci fu la Meloni 1, [l'incendiaria](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIcITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), che stava con Le Pen contro l'establishment; cinque anni fa la Meloni 2, la draghiana, «né con Macron né con Le Pen». Erano i tempi in cui Lollobrigida spiegava la diplomazia meloniana come doppiezza: più a destra di Salvini in Italia, più al centro in Europa. Oggi, che [bisogna rivendicare](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIdITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) di essere l'unica leader sovranista europea ad aver saputo governare senza diventare establishment, c'è la Meloni 3, la Meloni boh: quella che lunedì, nel giorno in cui incontra Merz, il più convinto sostenitore dell'Ucraina, annuncia l'ospitata di Le Pen ad Atreju, che all'Ucraina vuole negare il sostegno finanziario della Francia.",
+            "Il Fattore Z, cioè Zelensky, è dunque una finzione? Carlo Fidanza fa notare che Le Pen ha ridefinito la posizione: sì al sostegno, no ai soldi, per ragioni di bilancio. Ivan Scalfarotto replica che senza soldi non si difende nessuno da Putin; il vannacciano Rossano Sasso infierisce: forse il lepenismo è l'unica forma di filoputinismo che Meloni ha il coraggio di praticare. Lollobrigida cita Almirante: la destra non può che essere europeista, ma l'Europa o va a destra o non è. L'invito a Le Pen potrebbe essere il primo passo per convincere i Patriots (dove sta anche la Lega) a confluire con i Conservatori di Meloni in una maggioranza popolari-conservatori-sovranisti senza i filoputiniani più impenitenti: varrà per Vox a breve, forse per Le Pen tra qualche mese. Oppure, più banalmente, è una questione di palinsesto: Atreju ha in programma Roberto Mancini, Alessandro Borghese, Lorella Cuccarini, Simona Ventura, Lino Banfi e Jerry Calà, e serviva un grande ospite."
+          ]
+        },
+        {
+          "heading": "Tra Schlein e von der Leyen, D'Annunzio",
+          "paragraphs": [
+            "Il campo largo risponde con la serie tv dei «tavoli di coalizione», una specie di Un posto al sole nell'ombra. I temi sono sempre gli stessi: [la patrimoniale](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIeITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) e [il sostegno all'Ucraina](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIfITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985). Sul primo un'intesa si trova, sull'invio di armi a Kyiv no: come ammette Riccardo Ricciardi, «non abbiamo mandato per chiudere l'accordo», o meglio hanno il mandato di non chiuderlo. Schlein sa che Conte vuole ridurre la contesa per le primarie a [un plebiscito tra pacifisti e bellicisti](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIgITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), l'unica leva per ribaltare rapporti di forza che oggi lo vedrebbero soccombente.",
+            "La campana spagnola, quella delle elezioni perse da Sánchez, suona soprattutto per la sinistra, e il PD è tornato a discutere di una questione posta [da più di un anno](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIhITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) da Andrea Orlando ed Enzo Amendola: restare nella maggioranza europea che sostiene von der Leyen o uscirne? Orlando: «ve l'avevo detto». Amendola, dannunziano, sogna di «andare verso la vita» e nota che [in Consiglio Europeo ci sono 25 leader su 27 di centrodestra](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIiITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), che ora rispondano loro delle politiche europee. Non è solo questione di principi: una rottura andrebbe decisa prima del rinnovo delle cariche di metà mandato a gennaio, con in gioco la vicepresidenza del Parlamento per Zingaretti o una presidenza di commissione. Le decisioni verranno prese martedì a Bruxelles al ritiro dei deputati socialisti; l'orientamento è trattare, chiedendo concessioni sul bilancio europeo. I socialdemocratici tedeschi, in coalizione con la CDU, difficilmente romperanno, tratterranno gli spagnoli (magari lasciando a Iratxe García il ruolo di capogruppo) e gli spagnoli tratterranno gli italiani."
+          ]
+        },
+        {
+          "heading": "Dizionario minimo per sopravvivere alla settimana politica: Bilancio europeo",
+          "paragraphs": [
+            "È il grosso elefante nella stanza a Bruxelles da oltre un anno: la prima bozza della Commissione è dell'estate 2025 e fu rigettata da tutti, in attesa di un'intesa entro il 2026. Ora è lo stesso Meloni a dire che non è questione di tempo ma di principi e che si può negoziare ancora per mesi. I nordici, capitanati dalla Germania, vogliono un bilancio 2028-2034 il più scarnificato possibile (anche per non offrire argomenti all'AfD). L'Italia avrebbe ragioni per opporsi, perché i tagli toccano agricoltura e coesione, ma allo stesso tempo non vuole che le maggiori risorse siano pagate dai principali contributori, Italia compresa. La Francia difende i fondi agricoli ma ha le finanze in ristrettezze.",
+            "Merz e Macron vorrebbero chiudere prima del possibile arrivo di Le Pen all'Eliseo, anche per salvaguardare i prestiti all'Ucraina su cui Le Pen porrebbe il veto; Meloni è convinta che il tempo giochi a suo favore. A ogni impuntatura il bilancio si riduce: da 1.760 miliardi nella proposta iniziale a 1.720, poi 1.680, infine 1.582 miliardi nell'ultima bozza di António Costa, per la prima volta in oltre vent'anni meno dell'1 per cento del PIL dell'Unione."
+          ]
+        },
+        {
+          "heading": "La settimana in breve",
+          "paragraphs": [
+            "Lunedì: nella basilica di Santa Maria degli Angeli e dei Martiri a Roma, [dove si sono celebrati](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIjITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985) i funerali di Gianni De Gennaro, è sepolto il generale Armando Diaz: una coincidenza beffarda che ricorda il grande rimosso dei racconti su De Gennaro, il G8 di Genova e la scuola Diaz. Si è parlato molto del 1992 e dei rapporti con i familiari del [«superpoliziotto» Arnaldo La Barbera](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIkITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), ma uno scontro tra i due ci fu proprio dopo la Diaz, quando La Barbera, capendo di essere stato mandato a fare il lavoro sporco, prese di petto De Gennaro.",
+            "Martedì: grossi dibattiti [su legge elettorale e Corte costituzionale](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIlITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985). Mercoledì: [il condono è arrivato](https://x.ilpost.it/re?l=D0I5w3x52I1z679szImITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), l'accordo in maggioranza per inserirlo nella legge di bilancio è stato trovato, per ora. Giovedì: Salvini ha nominato [la nuova segreteria della Lega](https://x.ilpost.it/re?l=D0I5w3x52I1z679szInITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985), con Giorgetti dentro nonostante molti salviniani lo volessero fuori, e Luca Zaia fuori nonostante volessero tenerlo dentro: equilibri fragili che nessuno vuole far saltare del tutto.",
+            "Montecit. torna venerdì prossimo. Con La marcia sul posto, appuntamento a Teramo il 12 dicembre alle 15:30 ([bisogna prenotarsi](https://x.ilpost.it/re?l=D0I5w3x52I1z679szIqITmx960639&s=BDLMELEFEMCOFHDC&req=dmc_cid%3D3683%26cv_id%3D370985)). E Garlasco? Stavolta si è andati lunghi: il colpevole alla prossima puntata."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-03",
       "source": "canzoni",
