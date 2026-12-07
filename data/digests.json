@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-06T23:58:00+01:00",
+  "updated": "2026-12-07T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-07",
+      "source": "evening",
+      "date": "2026-12-07",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Lunedì 7 dicembre: la newsletter immaginaria di Repubblica con le richieste di Scalfari, il governo israeliano di Eisenkot, Stellantis a Torino, Floris e Mentana ai telegiornali, la Lazio prima in Serie A, il Post a Peccioli e lo stop per l'Immacolata.",
+      "brief": "Eisenkot ha una settimana per la fiducia, Stellantis riduce ancora la produzione a Torino, morto Franco Freda, la nazionale femminile si qualifica ai Mondiali e domani si vota in Sassonia-Anhalt; la newsletter salta l'8 dicembre e torna mercoledì.",
+      "image": {
+        "url": "https://static-prod.ilpost.it/teckel/newsletter/ilpost-production/2026/12/1a99f8a07bdc14b63bf74c101572bdfb.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Si immagini come sarebbe interessante ricevere newsletter che, come questa col Post, mostrino con trasparenza le scelte e le conversazioni nelle redazioni dei maggiori quotidiani italiani. Se ce ne fosse una di Repubblica, per esempio, ci si leggerebbero cose come le richieste raccolte nel libro curato da Simonetta Fiori sulle corrispondenze di Eugenio Scalfari, fondatore di Repubblica, in libreria e oggi anche con il quotidiano (le due immagini mostrano appunto alcune di quelle richieste). Sopra c'è, come sempre, la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI3ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "I titoli",
+          "paragraphs": [
+            "Gadi Eisenkot ha una settimana per avere la fiducia per il suo fragile [progetto di governo israeliano](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI4ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). Stellantis [ridurrà ancora](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI5ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) la produzione di automobili a Torino. Un'inchiesta sulle violenze [in un collegio privato a Frascati](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI6ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) sta diventando sempre più grossa. È morto l'ex terrorista fascista [Franco Freda](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI7ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). [Giovanni Floris](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI8ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) ha confessato che dirigerà il telegiornale di La7 (a volte scrivere come si parla impone creatività) ed [Enrico Mentana](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI9ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) ha confessato che andrà a quello di TV8.",
+            "In [Serie A](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIaITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) la Lazio resta prima e il Milan ha raggiunto Inter e Roma poco dietro. Intanto la nazionale di calcio femminile [si è qualificata](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIbITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) per i Mondiali, in uno [stadio](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIcITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) speciale; i maschi si occuperanno invece di cercare di andare agli Europei: [ci sono stati i sorteggi](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIdITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) e tocca di nuovo la Bosnia Erzegovina."
+          ]
+        },
+        {
+          "heading": "Dal resto del mondo",
+          "paragraphs": [
+            "[Domani](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIeITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) il partito tedesco di estrema destra AfD potrebbe ottenere un successo storico nello stato Sassonia-Anhalt. La Polonia non è più così [ospitale per gli ucraini](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIfITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). Come mai il condannato per la strage di Fort Hood negli Stati Uniti è stato ucciso [per fucilazione](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIgITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). In Gambia si vota [con le biglie](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIhITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) (o bilie). Dalle 15 di oggi il documentario britannico [NAZA](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIiITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) sarà [online gratis](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIjITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) sul sito del Guardian."
+          ]
+        },
+        {
+          "heading": "Cose varie",
+          "paragraphs": [
+            "I supermercati Carrefour stanno cominciando [a diventare GS](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIkITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). Com'è questa storia che Trump [ha graziato Billie Holiday](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIlITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). Nella sentenza che ha condannato la squadra del Manchester City [è citato molto](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szImITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) l'allenatore della nazionale italiana di calcio. Magari è vero che non tornerà il fascismo, ma non sarà per merito [di questi tifosi](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szInITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) della Lazio.",
+            "[La canzone francese](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIoITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) da cui venne il pezzo più celebre del rap italiano. La videosorveglianza repressiva comincia da piccoli: [l'elfo sulla mensola](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIpITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985). E dieci consigli per i regali [a meno di 50 euro](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIqITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) (senza contare [i libri del Post](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIrITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985)). Il Post è stato a Peccioli nel weekend, ha incontrato e salutato molti lettori e ha concluso con gran soddisfazione la terza edizione del Premio Vero, vinto sabato [dal libro di Alaa Faraj](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIsITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Il saluto",
+          "paragraphs": [
+            "Oggi a Milano era festa, Sant'Ambrogio, ma il Post promuove l'unità e la convivenza nazionale, in modo più sincero di quello del divisivo partito di governo ad Atreju e più coerente di quello dell'indeciso secondo partito di governo: quindi questa newsletter arriva puntuale su tutto il territorio, isole comprese, mentre domani rispetta laicamente la festa [dell'Immacolata](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szItITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985), e ci si risente mercoledì (il sito del Post resta sempre aggiornato, immacolato e inarrestabile)."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "[La città italiana con più migranti dall'Africa, dove il governo vuole mettere un CPR](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIvITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Il governo dice che i fondi per la sanità sono aumentati: è vero o no?](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIxITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985)",
+            "– A cosa pensi? – [A niente](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szIyITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[C'è un grosso caso di frode nel mondo accademico](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI10ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "La storia di una violenta e storica [partita di pallanuoto](https://x.ilpost.it/re?l=D0I5w3xmgI1z679szI12ITmxdiqxho&s=POPANCIDMBINHDEG&req=dmc_cid%3D3683%26cv_id%3D370985) ai Giochi di Melbourne, settant'anni fa."
+          ]
+        }
+      ]
+    },
     {
       "id": "sunday-2026-12-06",
       "source": "sunday",
