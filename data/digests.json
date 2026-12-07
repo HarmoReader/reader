@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-07T19:10:00+01:00",
+  "updated": "2026-12-07T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-07",
+      "source": "canzoni",
+      "date": "2026-12-07",
+      "title": "Le canzoni: Love story",
+      "intro": "Di Luca Sofri.",
+      "brief": "Love story di My New Band Believe (2026): un piccolo quadretto di canzone d'amore domestica su un arrangiamento ricco di piccoli suoni; prima, la morte di Kevin Godley e Trump che grazia Billie Holiday.",
+      "song": {
+        "title": "Love story",
+        "artist": "My New Band Believe",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xfoI1z679szI9ITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xfoI1z679szIaITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xfoI1z679szIbITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "In apertura qualche altra cosa: [è morto](https://x.ilpost.it/re?l=D0I5w3xfoI1z679szI2ITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985) a 81 anni Kevin Godley, metà del duo Godley & Creme (quelli di Cry, allora una novità speciale) e prima metà dei 10cc, quelli di I'm not in love e di I don't like reggae; poi ha fatto molte altre cose, con la musica e con il video. Poi, com'è la storia che Trump ha [graziato](https://x.ilpost.it/re?l=D0I5w3xfoI1z679szI3ITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985) Billie Holiday. E [sull'account](https://x.ilpost.it/re?l=D0I5w3xfoI1z679szI4ITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985) Instagram di Altrecose ci sono i video che Altea Vanzan ha fatto sulle canzoni di Playlist, nella sua biciclica serie «Ciao Playlist».",
+        "La canzone di oggi è Love story di My New Band Believe: un piccolo esercizio di canzone d'amore che descrive un amore felice, fatto di piccole cose di convivenza in cui ci si sente necessari e preziosi l'uno all'altra senza accorgersene.",
+        "A un certo punto accenna alla paura che quelle cose manchino, paura che a sua volta concorre a descrivere la «love story». Niente di che, osserva Sofri: un quadretto, con una citazione di altri versi, altre storie, altri film, ma su un arrangiamento creativo che con la varietà di piccoli suoni prevale sulle parole e insieme accompagna la piccola storia.",
+        "My New Band Believe è il nome che si è dato Cameron Picton, ventisettenne inglese, aggregando musicisti per [il suo primo disco](https://x.ilpost.it/re?l=D0I5w3xfoI1z679szI8ITmxdsbzwpI5si09w&s=EGPNJENKJILODCMH&req=dmc_cid%3D3683%26cv_id%3D370985) (prima suonava nella band Black Midi), uscito lo scorso aprile: otto canzoni che suonano semplici e a volte quasi infantili ma hanno costruzioni e ricchezze speciali. Questa è stata indicata da Pitchfork come sesta canzone migliore dell'anno e dal Guardian come quattordicesima, per quel che valgono."
+      ]
+    },
     {
       "id": "evening-2026-12-07",
       "source": "evening",
