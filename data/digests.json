@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-08T19:05:00+01:00",
+  "updated": "2026-12-08T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-08",
+      "source": "canzoni",
+      "date": "2026-12-08",
+      "title": "Le canzoni: My skin",
+      "intro": "Di Luca Sofri.",
+      "brief": "My skin di Natalie Merchant (1998, dal disco Ophelia): una canzone sul corpo malato e sul conforto che manca; prima, la casa di James Taylor distrutta da un incendio, un disco natalizio kitsch e un libro sui viaggi nello spazio.",
+      "song": {
+        "title": "My skin",
+        "artist": "Natalie Merchant",
+        "year": 1998,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xtvI1z679szIeITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xtvI1z679szIfITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w3xtvI1z679szIgITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "In apertura qualche altra cosa: la casa da 4 milioni di dollari di [James Taylor](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI2ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) in Massachusetts è stata [distrutta da un incendio](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI3ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985). Sarà il Natale, dopo averlo sentito uscire dall'impianto di un negozio di Manchester, Sofri ha sviluppato una dipendenza per [questo kitschissimo disco](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI4ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) di un'orchestra e coro tedeschi degli anni Sessanta che facevano cover di pezzi già kitsch di per sé: per chi volesse una serata retrò, [il Gunter Kallmann Choir](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI5ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985). Alle sue [impressioni](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI6ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) dell'altro giorno sui regali per destinatari anglofoni aggiunge i [giudizi](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI7ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) di Alexis Petridis del Guardian sui migliori libri dell'anno sulla musica (c'è anche quello su George Michael). Per gli appassionati di grafica, in Italia l'editore milanese Cluster A ha tradotto [un librone illustrato](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szI8ITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) del 2018 sui manifesti e le grafiche del rock psichedelico degli anni Sessanta e Settanta.",
+        "Sofri ha poi letto un affascinante libro sui viaggi nello spazio, Marte può attendere di Agnese Codignola, giornalista di solida formazione scientifica ospite nel [numero](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szIcITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985) di Cose spiegate bene sulle «droghe, in sostanza». Di solito si raccontano le complicazioni tecniche di mezzi e strumenti; Codignola spiega invece le inadeguatezze fisiche e psicologiche degli umani, una specie fatta per vivere su questo pianeta, attraverso ricerche, esperimenti e tante storie di malanni capitati a chi è andato nello spazio (chi ha la tentazione di partire, a leggerle, se la fa passare): invecchiamenti, acciacchi, traumi, corpi non nati per quella cosa lì.",
+        "La canzone di oggi è My skin di Natalie Merchant. Il corpo della protagonista ha guai più terrestri: una malattia grave e comune, ma anche l'assenza del conforto che desidera, forse nessun conforto posticcio. È il racconto di chi si sente trattata male per troppo tempo, di un disprezzo che prospera nel silenzio e nel buio, e di promesse che dovrebbero addolcire il colpo ma che non servono.",
+        "La canzone era nel disco del 1998 intitolato Ophelia, il secondo dopo l'uscita di Merchant dai 10,000 Maniacs, nel quale c'era anche [Break your heart](https://x.ilpost.it/re?l=D0I5w3xtvI1z679szIdITmxf7ruh5I5si09w&s=KLKNAFPGJPOLCECI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+      ]
+    },
     {
       "id": "canzoni-2026-12-07",
       "source": "canzoni",
