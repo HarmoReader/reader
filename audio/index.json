@@ -1,6 +1,7 @@
 {
  "voice": "it-IT-IsabellaNeural",
  "ids": [
+  "evening-2026-12-09",
   "canzoni-2026-12-08",
   "canzoni-2026-12-07",
   "evening-2026-12-07",
@@ -26,8 +27,6 @@
   "evening-2026-11-26",
   "streaming-2026-11-26",
   "canzoni-2026-11-25",
-  "evening-2026-11-25",
-  "canzoni-2026-11-24",
-  "evening-2026-11-24"
+  "evening-2026-11-25"
  ]
 }
