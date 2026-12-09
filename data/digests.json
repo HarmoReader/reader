@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-09T19:10:00+01:00",
+  "updated": "2026-12-09T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-09",
+      "source": "canzoni",
+      "date": "2026-12-09",
+      "title": "Le canzoni: Ancora tu",
+      "intro": "Di Luca Sofri.",
+      "brief": "Ancora tu di Lucio Battisti (1976): la canzone più venduta dell'anno, nata da un groove sentito alla radio in California, raccontata da un estratto del libro Stomp! di Fabio De Luca; prima, la colonna sonora di Damon Albarn e la chiusura di Vevo.",
+      "song": {
+        "title": "Ancora tu",
+        "artist": "Lucio Battisti",
+        "year": 1976,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w3y3tI1z679szIeITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w3y3tI1z679szIfITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w3y3tI1z679szIgITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "In apertura qualche altra cosa: la colonna sonora di Damon Albarn per il film di Luca Guadagnino, Artificial, uscirà a gennaio, ma intanto c'è [una bella canzone](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI2ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985) triste (la più triste) e un altro [pezzetto](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI3ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985). [Chiude](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI4ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985) Vevo, la società il cui marchio per anni ha accompagnato gran parte dei video musicali visti online.",
+        "Nel libro di Fabio De Luca, [Stomp!](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szIcITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985), ci sono molti spunti familiari per chi ha avuto rapporti assidui con l'ascolto: [Federico Pucci](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI5ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985) racconta l'ossessione per un suono finito per caso in un vecchio bootleg dei Pearl Jam, e Sofri pensa ai file mp3 scaricati quasi trent'anni fa che conservano glitch ormai diventati parte della canzone, o ai dischi registrati su cassetta troncati a metà (così per anni conobbe The final cut dei Pink Floyd mutilato di qualche secondo), o ai dischi graffiati col loro «tòc» sempre nello stesso punto. Poi segnala la [nuova canzone di Natale di Deejay](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI6ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985), con un'idea sull'AI spiritosa, e ricorda [la migliore canzone di Natale di sempre](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI7ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985), quella dell'anno scorso, [senza canditi](https://x.ilpost.it/re?l=D0I5w3y3tI1z679szI8ITmxgn7q0oI5si09w&s=GMBABNAELICIMPAO&req=dmc_cid%3D3683%26cv_id%3D370985).",
+        "Se smettesse di fare questa newsletter, scherza Sofri, chiederebbe a De Luca di continuarla: Stomp! è la cosa più simile che vede in giro, con piccole e grandi storie sulla musica, divagazioni personali e contributi di autori ospiti, in ordine cronologico lungo l'anno che verrà. Chi ha già regalato Playlist l'anno scorso può regalare quest'anno Stomp! all'appassionato di canzoni. Ed ecco come il libro racconta Ancora tu.",
+        "Nella primavera del 1975 Battisti è in California, in vacanza coast to coast, con un'auto a noleggio e la radio sempre accesa su funk, soul e disco; sente qualcosa che gli accende un'idea ritmica, un groove, e lo appunta come «San Diego Freeway». Otto mesi dopo, il 7 febbraio 1976, la canzone debutta in classifica, a marzo sale in vetta per tre mesi e a fine anno con oltre un milione di copie è il 45 giri più venduto. Il testo di Mogol, che si apre con un dialogo recitato, è letto come una scena neorealista su un'Italia di inflazione, crisi e tensione, mentre Battisti ha già quasi smesso di esistere pubblicamente: niente interviste né festival, mandando avanti i dischi al posto suo. Il miracolo, per l'autore del libro, è che la stagione più cupa del paese abbia prodotto uno dei brani più disincantati e «internazionali» del nostro pop. Sofri aggiunge solo una curiosità: ha sempre pensato che nel verso iniziale manchi un «non»."
+      ]
+    },
     {
       "id": "evening-2026-12-09",
       "source": "evening",
