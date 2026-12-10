@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-09T23:58:00+01:00",
+  "updated": "2026-12-10T19:12:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-10",
+      "source": "evening",
+      "date": "2026-12-10",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Giovedì 10 dicembre: la lista dei libri consigliati dalla redazione, la confessione per l'omicidio di Riccardo Argint a Milano, il rialzo dei tassi della Fed di Warsh, Amodei persona dell'anno di Time e il programma di Testo a Firenze.",
+      "brief": "Un 21enne ha confessato l'omicidio di Riccardo Argint a Milano; la Fed di Warsh alza di nuovo i tassi e a Trump non piace; Dario Amodei è la persona dell'anno di Time; in Russia un giornalista di Novaya Gazeta è condannato a quasi sei anni.",
+      "image": {
+        "url": "https://static-prod.ilpost.it/teckel/newsletter/ilpost-production/2026/12/e2f1e892bd267405111798b92e36cdb4.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Il vero segnale che al Post stanno arrivando le feste, in un senso molto laico, non è l'albero di Natale e nemmeno la trasformazione della newsletter Consumismi [nella sua versione natalizia](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI4ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985): è l'uscita dell'ormai tradizionale e attesa [lista dei libri consigliati](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI5ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) da un buon numero di persone della redazione, 27 consigli in tutto. Costa un discreto sforzo a chi li raccoglie; chi non ha consegnato in tempo il proprio suggerimento si cosparge il capo di cenere e promette di farlo la prossima volta. Per chi non si accontenta, c'è anche la [lista dei libri di cui hanno parlato quest'anno](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI6ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) Ludovica Lugli e Giulia Pilotti nel podcast Comodino, e poi, per gli [insaziabili](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI7ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985), altro ancora. In cima c'è la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI3ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Un 21enne [ha confessato di aver ucciso Riccardo Argint](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI8ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) a Milano; un altro giovane maggiorenne è indagato ma non è stato arrestato. Ieri sera il presidente della Federal Reserve Kevin Warsh [ha alzato di nuovo i tassi d'interesse](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI9ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) per contrastare l'inflazione provocata dalla guerra in Medio Oriente (a novembre [è rimasta alta](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIaITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)): la decisione dimostra che Warsh è meno controllabile di quanto sperasse Trump, e infatti [a Trump non è piaciuta](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIbITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). Dario Amodei, CEO di Anthropic e tra i principali sostenitori di uno sviluppo più prudente dell'intelligenza artificiale, [è la persona dell'anno di Time](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIcITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). [Ci siamo quasi](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIdITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) con l'euro digitale."
+          ]
+        },
+        {
+          "heading": "Altre cose dall'Italia",
+          "paragraphs": [
+            "Un 18enne [è stato arrestato](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIeITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) per l'omicidio di un'anziana trovata morta in una botola a Taranto. [Altre tre persone sono indagate](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIfITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) per il suicidio del 14enne Paolo Mendico a Latina, tra cui la preside della sua scuola. È morta a 73 anni [la doppiatrice Rossella Izzo](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIgITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). C'è [un accordo per la vendita del Cinema America](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIhITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) di Roma; a proposito di Roma, MrBeast [ha filmato il suo gioco a premi nel Colosseo](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIiITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). E visto che se ne parla tanto, la redazione chiede che ne pensate del [nuovo logo di Sanremo](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIjITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E dal resto del mondo",
+          "paragraphs": [
+            "[Nvidia era già tenuta d'occhio](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIkITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) per i rapporti con Megaspeed: un anno fa, prima dello scandalo emerso in queste settimane, era stata chiamata a comparire davanti a un gran giurì in California. In Russia un giornalista di Novaya Gazeta [è stato condannato a quasi sei anni di prigione](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIlITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). Marine Le Pen non ha voglia di imparare l'inglese, [lo dice lei](https://x.ilpost.it/re?l=D0I5w3yebI1z679szImITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). Andrew Tate è stato incriminato nel Regno Unito [per reati sessuali contro una ragazza minorenne](https://x.ilpost.it/re?l=D0I5w3yebI1z679szInITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Il Post ha scritto di BSW, il primo partito a sfilarsi dal cordone sanitario contro AfD: nato come risposta di sinistra radicale all'estrema destra tedesca, in Sassonia-Anhalt [ha finito per spianarle la strada](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIoITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). Alcune aziende tecnologiche si stanno specializzando in un settore particolare: [inventare dati di società che non esistono](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIpITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Una cosa da ascoltare",
+          "paragraphs": [
+            "È la fine del neoliberismo? Nella puntata di Wilson di questa settimana Marco Simoni ne è convinto e ha degli argomenti, [ma prima bisogna mettersi d'accordo su cosa voglia dire la parola](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIqITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Un po' di sport con una storia dentro",
+          "paragraphs": [
+            "L'Italia [è in finale ai Mondiali di calcio Under 17](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIrITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985). Il Post ha raccontato come sta andando LeBron James ai Philadelphia 76ers ([molto bene](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIsITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)). E come nella storia del battito d'ali di farfalla e del tornado, nel 2003 i tifosi del Newcastle cantarono un coro sul vedere un Mackem a Milano durante una partita di Champions League: 23 anni dopo a Milano ci sono oltre diecimila tifosi del Sunderland, e [si capisce tutto leggendo qui](https://x.ilpost.it/re?l=D0I5w3yebI1z679szItITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Prima di salutarci",
+          "paragraphs": [
+            "Oggi è stato presentato il programma di Testo, la fiera editoriale di Firenze dal 19 al 21 febbraio: il Post ci sarà con Cose spiegate bene, Altrecose, i suoi libri e incontri, e gli abbonati hanno uno sconto sul biglietto (le informazioni sono nell'area personale). Poi un saluto un po' diverso dal solito, e la domanda su cosa ne pensiate."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "Da giorni Enrico Mentana e il suo editore Urbano Cairo discutono pubblicamente del contratto che li lega, nel tg, nei comunicati e nelle interviste: [la storia, dall'inizio](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIvITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Quanto costano in più treni e voli](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIxITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) durante le feste di Natale, con grafici che metteranno di pessimo umore.",
+            "[Qui](https://x.ilpost.it/re?l=D0I5w3yebI1z679szIyITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985) abbiamo macellato un elefante 2,6 milioni di anni fa.",
+            "Il 10 dicembre 2006 morì Augusto Pinochet senza essere mai stato condannato per i suoi crimini: è in corso una grande normalizzazione della sua figura e [oggi sostenerlo è sempre più accettato](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI10ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Animali, buffi](https://x.ilpost.it/re?l=D0I5w3yebI1z679szI12ITmxhucgbt&s=HJKGGHBKBPLLJBOK&req=dmc_cid%3D3683%26cv_id%3D370985): le foto vincitrici dei Comedy Wildlife Photography Awards."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streaming-2026-12-10",
+      "source": "streaming",
+      "date": "2026-12-10",
+      "title": "Cose di cui si parla male: il digitale e i Castellitto",
+      "intro": "Dicono che è bello: il film Practice di Laurens Pérol tra streaming gratuito e proiezioni itineranti, Vita di Pi, A ondate su Netflix, le novità della settimana e I predatori di Pietro Castellitto su RaiPlay.",
+      "brief": "Practice, film norvegese, è gratis su ArteKino e il regista lo porta a mano nei luoghi che lo chiedono; poi Vita di Pi su Disney+, A ondate su Netflix, Only Murders in London e I predatori su RaiPlay, a margine delle polemiche sui Castellitto.",
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Da quando esiste, lo streaming è considerato in conflitto con il cinema in sala: le piattaforme offrono in casa ciò per cui i cinema chiedono di uscire e pagare di più, e si teme che la disponibilità contemporanea online e in sala svantaggi le sale. È vero soprattutto per i grandi film, ma ci sono casi particolari in cui la sovrapposizione non è un problema, anzi. Lo sta dimostrando Laurens Pérol, regista tedesco del film norvegese Practice, che ora è sia in streaming gratuito [su ArteKino](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI3ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985) (anche con sottotitoli in italiano) sia in distribuzione itinerante. Il film, di tre anni fa, è uscito nei cinema in Norvegia, Germania e Austria ma, non trovando altri distributori, Pérol ha deciso di fare da sé.",
+            "Chiunque voglia proiettarlo, anche all'aperto, in un centro culturale o in un locale, può contattarlo e lui arriva con film, proiettore e telone; poiché la storia è quella di una giovane attivista per il clima che va a un'audizione per trombettisti facendo l'autostop, ha promesso di spostarsi così anche lui (se poi gli si va incontro, meglio). Ha circa 60 richieste da evadere. In [un'intervista a Screen International](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI4ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985) sostiene che facendo l'autostop ha trovato una storia clamorosa per il suo secondo film."
+          ]
+        },
+        {
+          "heading": "Ora in streaming",
+          "paragraphs": [
+            "**Vita di Pi (2012)**, su [Disney+](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI5ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985): un naufragio lascia il giovane indiano Pi da solo su una scialuppa con una tigre, per oltre 200 giorni alla deriva, in un'esperienza dai contorni mistici. Insieme a Gravity e ad altri film dei primi anni Dieci contribuì ad affermare l'idea che gli effetti visivi non servissero solo al cinema d'azione ma anche a quello drammatico: Ang Lee, dal romanzo di Yann Martel, ne fece un viaggio dentro se stessi, con una tigre digitale credibile come mai prima e un 3D stereoscopico usato per qualcosa di non puramente escapista. Fu un grande successo internazionale, l'ultimo di Lee. [Trailer](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI6ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Qualcosa di animato",
+          "paragraphs": [
+            "**A ondate (2026)**, su [Netflix](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI7ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985): AJ e Kristen sono due ragazzi delle superiori di Los Angeles, lui ama skateboard e disegno, lei il surf; quando diventano amici è lei a insegnargli a superare la paura dell'acqua, ma tutto cambia con l'arrivo di una malattia. L'investimento di Netflix nell'animazione non va solo verso le grandi produzioni americane: il film ha aperto quest'anno la Semaine de la critique di Cannes ed è l'adattamento della graphic novel autobiografica del surfista AJ Dungo, con un tratto e una sensibilità diversi da quelli a cui siamo abituati. Disponibile da domani. [Trailer](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI8ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Arrivi e partenze",
+          "paragraphs": [
+            "La sesta stagione di Only Murders in the Building, già iniziata [su Disney+](https://x.ilpost.it/re?l=D0I5w3yarI1z679szI9ITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985), cambia titolo in Only Murders in London perché i tre protagonisti si spostano da Manhattan a Londra per indagare sulla morte che ha chiuso la quinta. Per chi ha seguito Maxton Hall, da ieri è iniziata la stagione che porta al finale: sei episodi [su Prime Video](https://x.ilpost.it/re?l=D0I5w3yarI1z679szIaITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985). Inizia oggi [su Paramount+](https://x.ilpost.it/re?l=D0I5w3yarI1z679szIbITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985) Chi diavolo è Hamish?, serie in sei puntate sul caso McLaren, con Dominic Cooper nei panni del truffatore australiano arrestato nel 2017 per aver frodato almeno 15 persone."
+          ]
+        },
+        {
+          "heading": "Dalle profondità delle piattaforme",
+          "paragraphs": [
+            "**I predatori (2020)**, su [RaiPlay](https://x.ilpost.it/re?l=D0I5w3yarI1z679szIcITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985): un banale incidente stradale innesca un intreccio fra due famiglie, una intellettuale e progressista e una di estrema destra, pronte ad approfittare l'una dell'altra. Dopo l'annuncio di Regina, film del 2027 diretto da Sergio Castellitto e Margaret Mazzantini con i loro quattro figli in piccoli ruoli, c'è stata un'ondata di commenti sdegnati, con registi di scarse fortune che hanno indicato i Castellitto come esempio di nepotismo, in post più arrabbiati che informati su come funziona il cinema italiano. In realtà solo Pietro Castellitto ha avuto successo, a partire da questo film che ha scritto, diretto e interpretato: una commedia dall'umorismo molto strano, premiata per la sceneggiatura nella sezione Orizzonti di Venezia, che vale la pena vedere per farsi un'idea su merito e nepotismo. [Trailer](https://x.ilpost.it/re?l=D0I5w3yarI1z679szIdITmxhkeiy0&s=GDKAKIDBICEAPLFO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-09",
       "source": "canzoni",
