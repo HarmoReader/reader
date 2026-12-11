@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-10T23:58:00+01:00",
+  "updated": "2026-12-11T19:12:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-11",
+      "source": "evening",
+      "date": "2026-12-11",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Venerdì 11 dicembre: come si decide quanto è notizia la morte di un personaggio famoso, Eisenkot primo ministro di Israele, un generale ucraino ucciso a Kyiv, il condono edilizio che divide il governo e il podcast Incubi sul caso di Jack lo squartatore.",
+      "brief": "Gadi Eisenkot è il nuovo primo ministro israeliano; un importante generale ucraino è stato ucciso a Kyiv; in Italia nessuna anagrafe potrà emettere certificati domani per l'aggiornamento sulle nuove province sarde; Il Post riflette sui criteri con cui una cosa è notizia.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/04/1796389978-pt_c261211.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Occuparsi della morte di personaggi noti è parte del lavoro dei giornalisti. In alcuni casi è facile stabilire quanto qualcuno fosse conosciuto ([in questo caso](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI4ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), o [in questo](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI5ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)), in altri è più complicato, soprattutto se non si tratta proprio di una persona. Il punto è che bisogna cercare di non perdere mai di vista i criteri per cui una notizia è una notizia, e ricordarsi che alcune cose sembrano importanti solo perché le vediamo molto. Dopo questa conversazione in redazione qualcuno ha ricordato che di Punch, in realtà, il Post aveva scritto, ma per [raccontare una storia più grande](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI6ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). In cima c'è la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI3ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Gadi Eisenkot è [il nuovo primo ministro](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI7ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) di Israele, dopo aver ottenuto giovedì la fiducia del parlamento: [cambierà qualcosa?](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI8ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) Il Post ha provato a capirlo. Un importante generale ucraino è stato ucciso in un [attacco con una bomba a Kyiv](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI9ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). Il governo iraniano ha dichiarato [un nuovo giorno festivo per sabato](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIaITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), per limitare i consumi di energia e la diffusione dell'influenza. Il presidente del Consiglio Europeo António Costa ha rimandato la discussione sul bilancio pluriennale su richiesta di Pedro Sánchez, ma [la decisione rischia di complicare le cose](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIbITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). Domani [nessuna anagrafe in Italia](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIcITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) potrà fare certificati e carte d'identità, per un aggiornamento dovuto alle quattro nuove province sarde."
+          ]
+        },
+        {
+          "heading": "Altre dall'Italia",
+          "paragraphs": [
+            "Dalle 10 di stamattina si possono [prenotare i posti sui treni «Sicilia Express»](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIdITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) per tornare al Sud durante le feste e si può di nuovo [fare domanda per il bonus colonnine domestiche](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIeITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) per la ricarica delle auto elettriche. Il governo non è ancora riuscito a mettere a punto la proposta sul condono edilizio da inserire nella legge di bilancio: [i ministri Giuli e Salvini si stanno scontrando](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIfITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) su un punto specifico. [Il governo non vuole mollare Avio](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIgITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) ai finlandesi e, dopo settimane di confusione, ha deciso di assicurare un maggiore controllo italiano nella società aerospaziale tramite Leonardo. Un'ex amante di Matteo Messina Denaro [è stata condannata a quasi 5 anni](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIhITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) per averlo coperto durante la latitanza. E [come funziona Muse](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIiITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), l'assistente AI di Meta, ora disponibile anche in Italia?"
+          ]
+        },
+        {
+          "heading": "E dal mondo",
+          "paragraphs": [
+            "La Russia invierà [altri 40mila soldati nell'exclave di Kaliningrad](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIjITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), secondo i servizi segreti ucraini, e [il motivo è una minaccia inventata](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIkITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). Jensen Huang [si è impegnato a evitare](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIlITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) che i chip di Nvidia siano contrabbandati, nella sua terza udienza al Congresso in pochi giorni. Il Canada si è fatto [una sua agenzia di intelligence per l'estero](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szImITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985): finora si affidava soprattutto agli Stati Uniti. Un ricercatore informatico [ha ottenuto i dati dei passaporti di molte persone famose](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szInITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), tra cui il principe Harry e Bill Gates. Un'indagine interna alla tv danese [ha scoperto](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIoITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) che il comico Rasmus Wallbridge fu di fatto costretto ad autorizzare la messa in onda dello [scherzo di cui era stato vittima](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIpITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Daniele Raineri, mentre era ad Haiti, è andato a vedere un'operazione della Gang Suppression Force, la forza militare internazionale autorizzata dall'ONU a [combattere le bande criminali di Haiti](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIqITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Grande e piccolo schermo",
+          "paragraphs": [
+            "Vi ricordate il Barbenheimer? È ora del [«Dunesday»](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIrITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). Paolo Sorrentino farà una serie su Netflix [basata sul suo romanzo Hanno tutti ragione](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIsITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). [Il cast di The Office si è riunito](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szItITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) per i 100 anni di NBC."
+          ]
+        },
+        {
+          "heading": "Due cose di sport",
+          "paragraphs": [
+            "Le squadre che vedremo ai Mondiali di calcio femminili del 2027 sono [queste](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIuITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985). Tyson Fury e Anthony Joshua vogliono prendersi a pugni da molti anni: lo faranno infine [stanotte](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIvITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Un annuncio e un saluto",
+          "paragraphs": [
+            "Oggi è uscita [la seconda puntata di Incubi](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIwITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), il podcast scritto e raccontato da Stefano Nazzi con Barbara Baraldi, ispirato alle indagini di Dylan Dog e prodotto dal Post con Sergio Bonelli Editore: racconta come nacque, la mattina dell'8 settembre 1888, il mito del cold case più celebre della storia, quello di Jack lo squartatore. L'ultimo episodio sarà pubblicato il 18 dicembre. Poi l'augurio di un classico fine settimana di [dicembre](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIxITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985), [o anche no](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szIyITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "[Il CNR userà i rimborsi dei ricercatori per pagare le bollette](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI10ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985): l'ente di ricerca ha approvato quella che è stata definita una «tassa sul successo», perché penalizza i gruppi che vincono più bandi.",
+            "[Chi ha autorizzato MrBeast a girare al Colosseo](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI12ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)? Il comune di Roma ha detto che non sapeva niente.",
+            "Il concerto di Rosalía [nella redazione](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI13ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) del New York Times.",
+            "[C'è molta più Cina](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI15ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985) nei ristoranti cinesi.",
+            "Una delle migliori bodybuilder al mondo [ha i muscoli di plastica?](https://x.ilpost.it/re?l=D0I5w3ynmI1z679szI17ITmxj8tsln&s=IOOKMBDHBMDKMLMH&req=dmc_cid%3D3683%26cv_id%3D370985)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montecit-2026-12-11",
+      "source": "montecit",
+      "date": "2026-12-11",
+      "title": "Ce lo chiede Le Pen",
+      "intro": "Montecit. di Valerio Valentini, 11 dicembre: Meloni e Le Pen dopo Atreju, il piano di Schlein di rompere con von der Leyen in primavera, Tajani e le sue pretese di aver europeizzato Meloni, la partita sul Consiglio di Stato e la settimana in breve.",
+      "brief": "Dopo Atreju, Meloni si candida a mediare tra Parigi e Berlino mentre Schlein prepara la rottura del PD con la maggioranza von der Leyen a marzo-aprile; Tajani rivendica il ruolo di Forza Italia nel PPE; al Consiglio di Stato si prepara uno scontro sulle nomine.",
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "C'è la magia del Natale, ma pure quella di Atreju, quindi si parla ancora di Giorgia Meloni e di Marine Le Pen: finora la capa della destra italiana è stata un po' come Groucho Marx, con tanti principi e altri pronti se non piacciono, ma con la capa della destra francese all'Eliseo chissà che l'Europa non voglia provare a scassarla davvero. In questa puntata anche Antonio Tajani, definito il Pippo Baudo dell'europeismo italico, un pastrocchio in uno degli organi più delicati della Repubblica, le varie ed eventuali e un paio di annunci. A scrivere è [Valerio Valentini](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI1ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), cronista parlamentare del Post."
+          ]
+        },
+        {
+          "heading": "Meloni, un altro giro di valzer",
+          "paragraphs": [
+            "Elly Schlein dice che in Europa ogni mese viene legittimata un po' di destra estrema che fino a ieri veniva ritenuta [troppo estrema], come nella finestra di Overton, e per questo ha indicato una scadenza: a primavera la delegazione dei progressisti a Bruxelles romperà con la Commissione Europea. Il tutto mentre Meloni, a fine marzo, farà gli onori di casa per i 70 anni dei trattati fondativi in un Consiglio europeo straordinario a Roma, a cui vuole partecipare nella pienezza delle sue funzioni, come da intesa con Mattarella (le dimissioni, in caso, [subito dopo](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI3ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), e il voto non prima di fine maggio o inizio giugno).",
+            "Il nuovo accordo tra Popolari, Liberali e Socialisti, celebrato come il certificato di un'amicizia risanata, è per l'autore assai poca cosa: Matteo Ricci lo definisce «un impegno scritto sull'acqua». È una tregua che serve a definire gli incarichi di gennaio: Roberta Metsola confermata presidente del Parlamento, tre vicepresidenze ai Popolari, cinque ai Socialisti, due ai Liberali, due ai Conservatori di ECR e una ai Verdi. L'ultima poltrona, oggi di un esponente della France insoumise, potrebbe andare ai Patriots, e di questo possibile accordo, primordio di una maggioranza europea che guarda a destra, Meloni sarebbe promotrice: se ha riservato le fanfare di Atreju a Le Pen non è per aver dimenticato [gli sgarbi subiti](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI4ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), ma perché vuole candidarsi a colei che ammansisce Le Pen prima che entri nella sala delle riunioni, come in [un vecchio sketch](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI5ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) di Marcorè e Guzzanti.",
+            "Se Le Pen annuncia battaglia contro l'egemonia tedesca, Meloni si prepara a reinventarsi mediatrice tra Parigi e Berlino, ma tra gli ambasciatori tedeschi a Bruxelles circola la battuta sui «giri di valzer» della diplomazia italiana. Mentre ad Atreju ci si inebriava per Le Pen, a Berlino Merz e Steinmeier facevano discorsi [per dare un senso al trauma](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI6ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) dell'AfD al governo di un Land: l'intervento di Steinmeier ha colpito anche Mattarella, [suo grande amico](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI7ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), e i due si rivedranno a Roma a metà gennaio. Quanto a Le Pen, promette tra le prime riforme il primato del diritto francese su quello europeo, [la stessa riforma](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI8ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) che Meloni sventolava nel 2022 salvo dimenticarsela a Palazzo Chigi: il dubbio dei leader europei è se Le Pen sia una Meloni che deve ancora rassegnarsi alla realtà, come dice Lollobrigida, o una che manterrà i giuramenti sovranisti. È lo stesso dubbio che animava le conversazioni fra Macron e Draghi.",
+            "Le Pen non ha aiutato a fare chiarezza: all'indomani di Atreju ha messo in imbarazzo Meloni descrivendola, [in un colloquio con la rivista Le Grand Continent](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szI9ITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), come sotto ricatto della Germania. Meloni ha minimizzato ma si è infuriata, Fidanza ha chiesto lumi a Marion Maréchal, che ha parlato di intervista vecchia di tre mesi, e alla fine Le Pen [ha dovuto precisare](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIaITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985). Intanto Schlein si predispone all'azzardo: la riunione dei Socialisti a Bruxelles ha indicato che la rottura non arriverà a gennaio ma tra marzo e aprile, quando Commissione e Consiglio presenteranno la proposta del prossimo [bilancio pluriennale](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIbITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), dove i Socialisti avranno buon gioco a puntare il dito sui compromessi al ribasso e i Popolari non potranno smentire un accordo firmato dai loro capi di governo. Più titubanti i Socialisti di Malta e Danimarca e in parte i portoghesi; più fermi belgi, francesi, spagnoli e italiani. La domanda di Schlein: «Chi ce lo chiede, di restare con von der Leyen? Ce lo chiede Marine Le Pen?», giusto in tempo per le elezioni italiane."
+          ]
+        },
+        {
+          "heading": "Antonio Tajani, ma un po' anche Pippo Baudo",
+          "paragraphs": [
+            "Un lunedì d'inizio dicembre il dubbio ha visitato Tajani: che ci guadagna Giorgia dall'ospitata di Le Pen ad Atreju? Da lì l'idea di rivendicare la centralità di Forza Italia nel Partito Popolare, ricordando di aver presentato Merz a Meloni e di aver propiziato l'intesa con Weber. Se Berlusconi [rivendicava](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIdITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) di aver costituzionalizzato il fascismo portando AN al governo, Tajani si accontenta del merito di aver «europeizzato Meloni», come Pippo Baudo che [urlava «l'ho inventata io»](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIeITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) davanti a ogni star. Ma ci credono poco gli stessi parlamentari e dirigenti di Forza Italia, e Gianni Letta ha commentato con una battuta sul partito che da alleato minore è generoso con l'egemone arrogante.",
+            "A questo si aggiunge uno staff di consiglieri che lievita ogni mese, una diatriba tra il capo di gabinetto e il segretario generale del ministero, ambasciatori che si lamentano di come viene gestita la Farnesina, un [consigliere ecclesiastico](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIfITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985), monsignor Marco Malizia, che dice ai funzionari di poter segnare con una parola la carriera di un diplomatico, e una ricerca di nuove agenzie per l'immagine che si scontra con il tesoriere del partito. In Forza Italia ci sono già portavoce, coordinatore della comunicazione, capo ufficio stampa e una nuova società per i social: la speranza di recuperare credibilità sta dentro una matrioska di propaganda."
+          ]
+        },
+        {
+          "heading": "C'è un giudice, a Roma?",
+          "paragraphs": [
+            "Palazzo Spada sta a Roma e non a Berlino: la baruffa tra Meloni e i magistrati, spiega l'autore, [non può che finire in modo grottesco](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIhITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985). Il Consiglio di Stato, che contesta [l'errato ricalcolo degli aumenti di stipendio](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIiITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) dei magistrati, è guidato da un presidente, Luigi Maruotti, descritto come a dir poco screditato, che da oltre un anno vede consumarsi [una farsa pietosa](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIjITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985): vice da nominare e successione da definire, bloccati da una diatriba tra Luigi Carbone, che avrebbe i titoli, e Luciano Barra Caracciolo ed Ermanno De Francisco, con ricorsi, dossieraggi e veline sui giornali. Tutto orchestrato da Palazzo Chigi, in particolare dal sottosegretario Mantovano, che in Carbone vede un affiliato della sinistra.",
+            "Il caos legittimerà il disegno di Meloni e Mantovano: ad aprile, alla scadenza del mandato di Maruotti, si dovranno eleggere in blocco presidente e presidente aggiunto, e il governo vuole definire una cinquina di nomi da cui i magistrati sceglieranno i loro capi, cosa che ha un solo precedente, di Renzi nel 2015, ma nel pieno del suo mandato. Maruotti potrebbe tornare comodo uscendo di scena anzitempo all'inaugurazione dell'anno giudiziario a inizio febbraio, negoziando soprattutto sul suo prossimo stipendio."
+          ]
+        },
+        {
+          "heading": "La settimana in breve",
+          "paragraphs": [
+            "Lunedì: vi è piaciuto l'[Otello](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIkITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) della prima alla Scala?",
+            "Martedì: l'accordo sul condono, che Salvini [considerava già cosa fatta](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIlITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) dieci giorni fa, è stato rimesso in discussione, prima dai leghisti del Nord, poi dai ministri della Protezione civile e della Cultura; l'emendamento alla legge di bilancio non arriverà prima di lunedì, con una nuova settimana [di ripensamenti](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szImITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Mercoledì: il Senato ha approvato il disegno di legge sulla riforma della Difesa, ora alla Camera, con poco o nulla delle ambizioni sulla minaccia ibrida. La prossima settimana Mantovano riferirà [al COPASIR](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szInITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) sui [falsi allarmi bomba nelle scuole](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIoITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Giovedì: Meloni ha riferito in parlamento in vista del Consiglio Europeo, con al centro il sostegno all'Ucraina. Il centrosinistra si è presentato diviso con cinque risoluzioni; la destra ha trovato una sintesi con un testo in cui di armi non si parla e in cui compare solo il «sostegno finanziario a Kyiv per il 2027», vincolando ulteriori prestiti a un voto all'unanimità degli Stati membri."
+          ]
+        },
+        {
+          "heading": "Saluti e annunci",
+          "paragraphs": [
+            "Questa volta manca la sezione sul dizionario minimo: con un anno ricco di scadenze elettorali, l'autore ha deciso di essere un po' più sintetico. Montecit. torna venerdì prossimo; domani alle 15:30 Valentini sarà a Teramo per parlare della [Marcia sul posto](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIpITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985) ([prenotazioni qui](https://x.ilpost.it/re?l=D0I5w3ym7I1z679szIqITmxj4sma3&s=BKELNPFFIMMHMJKJ&req=dmc_cid%3D3683%26cv_id%3D370985))."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-10",
       "source": "canzoni",
