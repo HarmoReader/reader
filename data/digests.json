@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-12T23:58:00+01:00",
+  "updated": "2026-12-13T09:40:00+01:00",
   "editions": [
+    {
+      "id": "sunday-2026-12-13",
+      "source": "sunday",
+      "date": "2026-12-13",
+      "title": "Quanto costa in più viaggiare per le feste",
+      "intro": "Sunday Post del 13 dicembre, di Isaia Invernizzi: l'analisi del Post su quanto aumentano i prezzi di treni e voli durante le feste di Natale, calcolata su circa 22mila biglietti.",
+      "brief": "A Natale i biglietti del treno costano più del doppio rispetto a un periodo normale e quelli degli aerei fino a dieci volte tanto; il Post ha analizzato 22mila biglietti confrontando dicembre con fine gennaio.",
+      "sections": [
+        {
+          "heading": "L'introduzione",
+          "paragraphs": [
+            "Che treni e voli costino di più poco prima delle feste non è una novità e dipende soprattutto dalla legge della domanda e dell'offerta. Il Post ha voluto misurare non il come o il perché ma il quanto, analizzando i prezzi di 22mila biglietti e confrontandoli con lo stesso periodo di gennaio, senza la pretesa di ottenere risultati da paper scientifico. Ne sono usciti due grafici sull'aumento dei prezzi per i collegamenti tra le principali città italiane."
+          ]
+        },
+        {
+          "heading": "Quanto costano in più treni e voli durante le feste di Natale",
+          "paragraphs": [
+            "L'analisi si basa sui dati di Trenitalia per i treni e di Google Flights per gli aerei, con più rilevazioni tra fine novembre e inizio dicembre. Per ogni tratta sono stati considerati i giorni prima di Natale per le partenze e l'inizio di gennaio per i ritorni, confrontati con gli stessi giorni della settimana tra fine gennaio e inizio febbraio; per ridurre l'effetto dei casi estremi è stata calcolata la mediana dei prezzi.",
+            "Per i treni, su 81 tratte tra grandi città italiane, in 57 casi le partenze del 18, 19, 22 e 23 dicembre hanno un prezzo mediano decisamente maggiore di quello di fine gennaio: nel complesso i biglietti costano più del doppio. Le tratte più care sono quelle verso la Sicilia: da Torino a Catania si passa da 89 a 220 euro, da Milano a Palermo da 88 a 200 ([il grafico](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI1ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985) è sul Post).",
+            "Per gli aerei la differenza è ancora più marcata: su 26 tratte con voli diretti, quasi la metà dei voli di Natale costa dieci volte tanto rispetto a fine gennaio. Il più caro è Bologna-Catania, 344 euro mediani il 23 dicembre contro 55; Verona-Palermo passa da 15 a 231,50 euro e Torino-Napoli da 15 a 224. Al ritorno gli aumenti sono un po' più contenuti ma restano alti: il 3 gennaio un volo da Catania a Verona costa 250 euro contro 37,50 del 31 gennaio ([il secondo grafico](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI2ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985))."
+          ]
+        },
+        {
+          "heading": "Perché i prezzi salgono",
+          "paragraphs": [
+            "L'aumento dipende principalmente dalla richiesta, con il meccanismo del prezzo dinamico che le compagnie aeree usano da anni e le ferroviarie da meno: Trenitalia lo ha introdotto per le Frecce [solo dall'inizio di quest'anno](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI3ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985), con un algoritmo che segue la domanda in tempo reale e considera anche concorrenza, stagionalità e comportamento dei clienti, mentre Italo per ora non ha un sistema dinamico. L'impatto è maggiore sugli aerei, anche perché per destinazioni come Sicilia e Sardegna l'aereo è spesso l'unica opzione praticabile, e dipende da quanto in anticipo si compra: prima si compra, meno si paga."
+          ]
+        },
+        {
+          "heading": "Associazioni e regioni",
+          "paragraphs": [
+            "Anche alcune associazioni dei consumatori hanno raccolto dati, ma guardando soprattutto i prezzi più alti, un riferimento che attira l'attenzione ma rischia di essere fuorviante. Assoutenti [ha chiesto](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI4ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985) alle compagnie più trasparenza sul meccanismo dei prezzi e più treni tra Nord e Sud; il Codacons [ha definito](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI5ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985) i prezzi una «tassa sugli affetti» e ha chiesto un fondo nazionale per le spese di spostamento durante le feste.",
+            "Negli ultimi anni sono intervenute soprattutto le regioni: quest'anno la Sicilia ha riproposto il [Sicilia Express](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI6ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985), treno speciale tra Torino e varie città siciliane con biglietti da 29,90 euro e 2.200 posti, in partenza il 19 e il 27 dicembre e di ritorno il 5 e il 9 gennaio. La Puglia [ha organizzato](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szI7ITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985) quattro Frecciarossa straordinari tra Torino e Lecce, con partenze il 20 e il 23 dicembre e ritorni il 3 e il 6 gennaio, e sconto dell'80 per cento sul prezzo base per gli under 30."
+          ]
+        },
+        {
+          "heading": "Da non perdere",
+          "paragraphs": [
+            "A dodici giorni da Natale, per chi cerca ancora idee regalo, il Post suggerisce di [iscriversi alla newsletter gratuita Consumismi di Natale](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szIaITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985), che consiglia un regalo al giorno fino alla vigilia, oppure di regalare un abbonamento al Post: [qui spiegano come si fa](https://x.ilpost.it/re?l=D0I5w3ylsI1z679szIbITmxlixlrh&s=MGGLMNFONKPMGALN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-11",
       "source": "canzoni",
