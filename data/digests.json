@@ -1,6 +1,79 @@
 {
-  "updated": "2026-12-13T23:58:00+01:00",
+  "updated": "2026-12-14T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-14",
+      "source": "evening",
+      "date": "2026-12-14",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Lunedì 14 dicembre: un oggetto misterioso in redazione (domani si capirà), l'esplosione in una fabbrica in Serbia, il G20 di Miami, l'accordo sul condono, Galliani presidente della Federcalcio e l'Italia campione del mondo Under 17.",
+      "brief": "Il governo trova l'accordo sul condono, Adriano Galliani è il nuovo presidente della Federcalcio, l'Italia vince per la prima volta il Mondiale Under 17 e Vasseur lascia la Ferrari; papa Leone XIV nomina i primi cardinali.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1797009309-pt_c261214.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "In questi giorni in redazione c'è molto movimento, tra esperimenti, nuovi progetti e atmosfera prefestiva, e capita che compaiano oggetti un po' incongrui. Finora c'è sempre stato qualcuno in grado di spiegarne la presenza, ma oggi ci è voluto di più: per ora si può solo dire che non è un presepe. Domani si capirà tutto, e intanto si possono fare ipotesi. In cima c'è la [striscia dei Peanuts](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI3ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Non si sa ancora [cosa abbia causato](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI4ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) la grossa esplosione della [fabbrica di esplosivi](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI5ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) in Serbia dello scorso weekend. In Israele si farà [una commissione d'inchiesta sul 7 ottobre](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI6ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). A Miami è iniziato il G20 e tutto sembra fatto soprattutto [per esaltare gli Stati Uniti e Donald Trump](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI7ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Il Regno Unito ha accusato la Russia di [un attacco informatico contro il settore energetico](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI8ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) del paese, a giugno. Il governo italiano ha trovato [un accordo sul condono](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI9ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Altre dall'Italia",
+          "paragraphs": [
+            "Sabato è stato fermato [il secondo ragazzo sospettato](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIaITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) dell'omicidio del 16enne Riccardo Argint a Milano. In Sicilia è stato inaugurato [il primo collegamento stabile fra due ospedali italiani](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIbITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) per mezzo dei droni. È uscita la classifica del Sole 24 Ore sulle province in cui si vive meglio: al primo posto una che [non era mai stata nemmeno tra le prime dieci](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIcITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Torino ha [una nuova enorme biblioteca centrale](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIdITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), Corleone vuole vietare [i «mafia tour» al cimitero](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIeITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) e lo sciopero dei giornalisti del Corriere della Sera minacciato per oggi [non si è fatto](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIfITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Venerdì sera sono stati annunciati [i cantanti in gara al Festival di Sanremo 2027](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIgITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), alcuni dei quali [potreste non conoscerli](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIhITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985): se ne è parlato anche in una puntata del podcast del Post, [precocemente](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIiITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E dal mondo",
+          "paragraphs": [
+            "In Belgio non hanno ancora trovato la donna evasa dal carcere [travestendosi da sua figlia](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIjITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). C'è stato [un forte terremoto](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIkITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) nel nord-ovest della Cina. Il Vietnam ha autorizzato la costruzione di una Trump Tower ad Hanoi [con procedure insolitamente rapide](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIlITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). La compagnia aerea nazionale della Somalia ha ripreso a volare [dopo 35 anni](https://x.ilpost.it/re?l=D0I5w3z40I1z679szImITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Agli europei occidentali gli attacchi e i sabotaggi russi sembrano nuovi, mentre per chi vive nei paesi baltici [fanno parte della vita quotidiana](https://x.ilpost.it/re?l=D0I5w3z40I1z679szInITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). A Gaza la scuola dura poco e [non ha muri né libri](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIoITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Dal Vaticano: papa Leone XIV ha nominato [i primi cardinali del suo pontificato](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIpITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Tre notizie tecnologiche",
+          "paragraphs": [
+            "Stamattina Instagram, WhatsApp e Facebook [hanno avuto problemi un po' ovunque](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIqITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). OpenAI ha rilasciato un nuovo modello per ChatGPT, [GPT-6.3 Astra](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIrITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Intanto le aziende delle AI continuano a non dire [quanta acqua consumano](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIsITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Un po' di cinema",
+          "paragraphs": [
+            "[Un ripasso prima di Avengers: Doomsday](https://x.ilpost.it/re?l=D0I5w3z40I1z679szItITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), che arriva al cinema mercoledì, e [alcuni bei film del 2026](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIuITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) che potreste esservi persi."
+          ]
+        },
+        {
+          "heading": "Non-solo-calcio",
+          "paragraphs": [
+            "Adriano Galliani è [il nuovo presidente della Federcalcio](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIvITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). L'Italia ha vinto per la prima volta [i Mondiali maschili di calcio Under 17](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIwITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). L'allenatore del Napoli si è arrabbiato perché ha dovuto aspettare il suo turno [per un'intervista](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIxITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Frédéric Vasseur [si è dimesso dalla Ferrari](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIyITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), e l'Aston Martin ha interrotto la collaborazione [con un'azienda che produce droni per Israele](https://x.ilpost.it/re?l=D0I5w3z40I1z679szIzITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985). Sofia Goggia e Marta Bassino sono arrivate [prima e seconda nel supergigante di Coppa del Mondo](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI10ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) in Colorado. E ci sono [due specialità in cui gli sciatori italiani proprio non ce la fanno](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI11ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Due occasioni per vederci",
+          "paragraphs": [
+            "Venerdì Luca Sofri sarà a Pinerolo per parlare di [Cose spiegate bene](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI12ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) e [Altrecose](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI13ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985) [al Circolo Sociale con Paola Molino](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI14ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), con ingresso libero fino a esaurimento posti; sabato mattina sarà al Circolo dei lettori di Torino per la rassegna stampa con Laura Fasani ([ci si prenota qui](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI15ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985))."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "Come la pensano le sinistre europee [sulle armi all'Ucraina](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI17ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Non è davvero Natale [senza le polemiche sul presepe](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI19ITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985), una tradizione italiana da ben prima di Salvini.",
+            "Com'è Haiti oggi, [con le foto](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI1aITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "C'è un mondo parallelo a [Destra Volturno](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI1cITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Il latte intero, [scremato dai pregiudizi](https://x.ilpost.it/re?l=D0I5w3z40I1z679szI1eITmxnk3fcm&s=OILNGNGMBJLDKKMN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "sunday-2026-12-13",
       "source": "sunday",
