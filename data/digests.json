@@ -1,6 +1,89 @@
 {
-  "updated": "2026-12-14T23:58:00+01:00",
+  "updated": "2026-12-15T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-15",
+      "source": "evening",
+      "date": "2026-12-15",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Martedì 15 dicembre: nasce Tiberina, la newsletter su Roma, lo scambio di prigionieri tra Russia e Ucraina, il G20, la giudice che usava ChatGPT e i Mondiali di freccette.",
+      "brief": "Il Post lancia Tiberina, la terza newsletter cittadina (Roma); il più grande scambio di prigionieri della guerra in Ucraina, Meloni al G20, multa a Meta in Francia e il trailer di Gollum.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1797009483-pt_c261215.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Da oggi nella [pagina newsletter del Post](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI4ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) c'è una nuova arrivata, la terza newsletter cittadina: dopo Colonne, su Milano, e Portici, su Bologna, ogni venerdì racconterà [anche quello che succede a Roma](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI5ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). Si chiama Tiberina: nome scelto perché voleva essere originale (chi non vive a Roma e non coglie [il riferimento](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI6ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) è giusto così) e perché ha superato il controllo di chi in redazione non ha la sensibilità limitata da anni di fredda e didascalica scrittura giornalistica. [Ci si iscrive qui](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI7ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), e si può dirlo anche ad amici e conoscenti non abbonati, ancora."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Russia e Ucraina hanno cominciato [il più grande scambio di prigionieri dall'inizio della guerra](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI8ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) e si sono accordate per tre cessate il fuoco durante le festività natalizie, [da prendere con le molle](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI9ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Al G20 [Putin ha fatto Putin](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIaITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) e Giorgia Meloni lo ha criticato: [non era scontato](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIbITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). L'esplosione della fabbrica in Serbia [complicherà le forniture di armi europee](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIcITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Italia",
+          "paragraphs": [
+            "Una giudice è stata sanzionata per aver [scritto alcune sentenze con ChatGPT](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIdITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). C'è [la truffa via WhatsApp](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIeITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) sulle prenotazioni al ristorante. Il governo ha inserito nella legge di bilancio una norma per controllare il prezzo dell'energia idroelettrica che sta già [scontentando tutti](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIfITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), mentre [il fascicolo sanitario elettronico arranca](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIgITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Sul grave incidente ferroviario di Pioltello, la Corte d'appello di Milano [ha ridotto o confermato le sentenze di primo grado](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIhITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). Vengono ricostruiti anche [i legami tra un dirigente del partito di Vannacci e Massimo Carminati](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIiITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), ex membro dei NAR e della banda della Magliana."
+          ]
+        },
+        {
+          "heading": "In Unione Europea, e appena fuori",
+          "paragraphs": [
+            "I paesi membri [stanno litigando sulla riforma dell'ETS](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIjITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), il sistema che fa pagare alle imprese le emissioni di anidride carbonica. Il Parlamento europeo ha fatto un passo indietro [sul divieto della vendita di auto a benzina e diesel dal 2035](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIkITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), mentre la Commissione ha presentato un piano [per riciclare di più e dipendere meno dalla Cina](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIlITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Meta ha ricevuto [una multa da 275 milioni di euro](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szImITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) in Francia per abuso di posizione dominante nella pubblicità online; sempre in Francia il piccolo team del candidato alla presidenza David Lisnard non era pronto a gestire [la sua improvvisa popolarità](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szInITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Nel resto del mondo",
+          "paragraphs": [
+            "Tutti gli agenti di polizia di un paesino dell'Oklahoma si sono dimessi [per l'arresto violento di una donna di 70 anni](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIoITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). Il Marocco avrà per la prima volta [un'ambasciata in Israele](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIpITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). In Venezuela è stata concessa la grazia a [più di mille prigionieri politici](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIqITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985), mentre la Colombia ha deciso di [interrompere le relazioni diplomatiche](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIrITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) con Cuba e Nicaragua.",
+            "In India si cerca di soccorrere [oltre 50 minatori rimasti intrappolati domenica sera](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIsITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). E il secondo paese con più persone uccise in scontri armati [non è un paese in guerra](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szItITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "E a metà strada",
+          "paragraphs": [
+            "C'è di nuovo [un treno notturno](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIuITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) che collega l'Italia ai Paesi Bassi, partendo da Milano. Meloni ha regalato alla prima ministra giapponese [un barattolo personalizzato di Nutella](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIvITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Un po' di cinema",
+          "paragraphs": [
+            "La Marvel voleva rinnovarsi, [ma è dovuta tornare indietro](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIwITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985). È uscito il trailer di Il Signore degli Anelli – La caccia a Gollum, film sul passato di Sméagol: alcuni attori saranno gli stessi della trilogia, [altri invece cambieranno](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIxITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Nei dintorni dello sport",
+          "paragraphs": [
+            "C'è un'indagine [per intercettazioni illecite](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIyITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) dopo le microspie trovate nell'ufficio dell'ex capo della FIGC Giovanni Malagò. E si ricorda chi era Adriano Galliani [prima della Federcalcio](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szIzITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose che non sapevi di voler sapere",
+          "paragraphs": [
+            "Come fa un guscio d'uovo a essere [così resistente e così fragile](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI10ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)? [Quanto costa l'acqua di Trump](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI11ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) al G20? [Com'è diventata Londra](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI12ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) per noi europei dopo Brexit?",
+            "Per finire, [la puntata di dicembre di Comodino](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI13ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) è su un libro che ha fatto appassionare più di una persona al Post ed è molto partecipata: si può ascoltare o guardare, se da ieri ci si chiede [cosa fossero quei cartonati](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI14ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "In Svizzera c'è un meccanismo giudiziario che ostacola il giornalismo investigativo, [e questa storia lo racconta molto bene](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI17ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Chi è e cosa pensa Dario Amodei, [persona dell'anno dell'AI](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI19ITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Un bel tramonto, [prima delle sette](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI1aITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Un po' di sport che rischiano di [non esserci](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI1cITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985) alle Olimpiadi del 2032.",
+            "I giorni in cui migliaia di persone mascherate e ubriache si ritrovano in un palazzo vittoriano di Londra [per i Mondiali di freccette](https://x.ilpost.it/re?l=D0I5w3zcmI1z679szI1eITmxoyx7mk&s=OIIBHHEIBHIONBAI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-14",
       "source": "canzoni",
