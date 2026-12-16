@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-15T23:58:00+01:00",
+  "updated": "2026-12-16T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-16",
+      "source": "evening",
+      "date": "2026-12-16",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Mercoledì 16 dicembre: le trasferte dei giornalisti del Post, l'Ucraina esclusa dalla dichiarazione del G20, il nuovo accordo sui contratti di lavoro, i 700 milioni chiesti a Deliveroo e la condanna di Ranucci e della Rai.",
+      "brief": "Ucraina assente dalla dichiarazione finale del G20, accordo sui contratti di lavoro, INPS contro Deliveroo, Ranucci condannato per diffamazione; un agente federale incriminato per la morte di Alex Pretti.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1797009556-pt_c261216.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Quando un giornalista del Post scrive un articolo da un posto in cui è andato apposta e lo firma, la firma è seguita dal nome del luogo: così nelle bozze si vedono in colonna molti dei posti in cui ciascuno è stato di recente, ed è lì che le malelingue si scatenano. Stavolta erano trasferte commissionate dal desk Sport, giustificatissime, e la domanda è in quale di quelle città ci sia uno sport più popolare del calcio: [è facile](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI4ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "L'Ucraina è rimasta fuori dalla dichiarazione finale del G20, [senza alcuna menzione](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI5ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985): un altro segno del riavvicinamento tra Trump e Putin. Intanto il ministro degli Esteri iraniano [è andato a cercare nuovi alleati in Africa](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI6ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). Jensen Huang, amministratore delegato di Nvidia, ha ammesso al Congresso di aver avuto [relazioni con altre donne straniere](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI7ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). La Serbia gestisce i danni dell'esplosione [senza un vero governo](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI8ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Altre cose dall'Italia",
+          "paragraphs": [
+            "C'è un [nuovo accordo sui contratti di lavoro](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szI9ITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) che riguarda milioni di persone, mentre la procura di Milano [non poteva usare le conversazioni di Daniela Santanchè](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIaITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). [Si farà un nuovo processo](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIbITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) sul caso dello stupro di gruppo a Palermo del 2023: è stata accolta la richiesta di revisione sulla base di alcune dichiarazioni della ragazza coinvolta.",
+            "[È indagato](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIcITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) il perito che nel 2014 analizzò il DNA sotto le unghie di Chiara Poggi: allora disse che non era attribuibile, ma nel 2025 è stato ricondotto ad Andrea Sempio. L'INPS ha chiesto a Deliveroo di [pagare 700 milioni di euro](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIdITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985), tra contributi non versati ai rider in sei anni e sanzione. Sigfrido Ranucci e la Rai sono stati [condannati per diffamazione verso Silvio Berlusconi](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIeITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) per un servizio di Report."
+          ]
+        },
+        {
+          "heading": "E dall'estero",
+          "paragraphs": [
+            "Un colpo di artiglieria israeliano [ha ucciso tre peacekeeper dell'ONU in Siria](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIfITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). [Nel primo discorso da governatore della Sassonia-Anhalt](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIgITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985), Ulrich Siegmund ha parlato di remigrazione e proposto riforme in linea con il suo programma di estrema destra. Negli Stati Uniti un agente federale [è stato incriminato](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIhITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) per l'omicidio di Alex Pretti, infermiere che [stava filmando l'operazione](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIiITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) anti immigrazione in Minnesota ed è stato ucciso dopo essere stato immobilizzato a terra.",
+            "Cuba concederà [la grazia a più di 700 detenuti prima di Natale](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIjITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). In Giappone ci sono così tanti orsi [che hanno cominciato a mangiarli](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIkITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985). Meta ha introdotto negli Stati Uniti una funzione che invita i minori a fare una pausa dai social ([non l'ha introdotta spontaneamente](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIlITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985), comunque)."
+          ]
+        },
+        {
+          "heading": "Per arrivarci pronti",
+          "paragraphs": [
+            "Un [pratico ripasso](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szImITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) da leggere prima di vedere Dune – Parte tre."
+          ]
+        },
+        {
+          "heading": "Una cosa da ascoltare",
+          "paragraphs": [
+            "Che Medio Oriente lascia Netanyahu? Eugenio Cau ne parla con Rolla Scolari [nella puntata di Globo di questa settimana](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szInITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985), da ascoltare o da guardare."
+          ]
+        },
+        {
+          "heading": "Altre due cose di sport",
+          "paragraphs": [
+            "Si è parlato del [lavoro più difficile in Formula 1](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIoITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) e si è raccontata la [storia travagliata e violenta](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIpITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985) di un torneo di calcio poco rilevante."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "[Quanti aiuti militari manda davvero l'Italia all'Ucraina](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIrITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985): seguendo il dibattito politico si potrebbe pensare siano moltissimi, ma non è così.",
+            "Dal 2027 alcuni musei e siti turistici [costeranno di più](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szItITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Che cosa vuol dire «Russkij mir»](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIuITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985), espressione che Putin usa molto.",
+            "Perché sui voli Ryanair [si può fare pubblicità al gioco d'azzardo](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIwITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985)?",
+            "Cosa c'è nelle [liste dei migliori dischi del 2026](https://x.ilpost.it/re?l=D0I5w3zl8I1z679szIyITmxqekwv8&s=KPCFNJJJKDKALPIO&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-15",
       "source": "canzoni",
