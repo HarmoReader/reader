@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-17T19:10:00+01:00",
+  "updated": "2026-12-17T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-17",
+      "source": "canzoni",
+      "date": "2026-12-17",
+      "title": "Le canzoni: Io che amo solo te",
+      "intro": "Di Luca Sofri.",
+      "brief": "Io che amo solo te di Sergio Endrigo (1962): cinque parole e sette sillabe meravigliose e una dichiarazione d'amore forse meno eterna di quanto sembri; prima, il campionamento di Somebody that I used to know e il compleanno di Billie Eilish.",
+      "song": {
+        "title": "Io che amo solo te",
+        "artist": "Sergio Endrigo",
+        "year": 1962,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI4ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI5ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI6ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "In apertura due cose: il Post ha [raccontato](https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI2ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985) la discussa contesa sul campionamento non retribuito di Somebody that I used to know, e domani è il compleanno di [Billie Eilish](https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI3ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985), che compie 25 anni.",
+        "La canzone del giorno è Io che amo solo te di Sergio Endrigo. Sofri parte da un'osservazione sulla scrittura dei testi: spesso si ricorre a parole di una o due sillabe per riempire la metrica con facilità, come in un mosaico dove i pezzi piccoli combaciano meglio, anche se visto da lontano il risultato è un pateracchio. Qui invece sono cinque parole e sette sillabe, meravigliose, e l'incipit è stupendo.",
+        "Endrigo la pubblicò nel 1962, a 29 anni, e da lì cominciarono [i suoi successi](https://x.ilpost.it/re?l=D0I5w3zuuI1z679szI7ITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985), anche se faceva il cantautore già da qualche anno. Quando Sofri la citò in Playlist mise insieme due considerazioni contrapposte: da una parte una splendida e umile dichiarazione d'amore in faccia ai viziati mai soddisfatti, dall'altra l'ironia per cui, se tutti fossero stati come il protagonista, forse penseremmo ancora che il mondo sia piatto.",
+        "Inoltre la canzone è celebrata come un inno all'amore eterno per la devozione esibita, ma la «gioventù» che resta da offrire non sembra un periodo straordinariamente lungo e generoso. Poi l'hanno cantata in tanti, ed è bellissima, ma sembrano sempre altri che cantano la canzone di Endrigo. In fondo ci sono [Le canzoni finora](https://x.ilpost.it/re?l=D0I5w3zuuI1z679szIbITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985) e le [istruzioni per l'uso](https://x.ilpost.it/re?l=D0I5w3zuuI1z679szIcITmxs2qxorI5si09w&s=OENGHJHCFLCOCDDE&req=dmc_cid%3D3683%26cv_id%3D370985) della newsletter."
+      ]
+    },
     {
       "id": "evening-2026-12-17",
       "source": "evening",
