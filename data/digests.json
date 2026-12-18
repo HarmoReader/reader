@@ -1,6 +1,119 @@
 {
-  "updated": "2026-12-17T23:58:00+01:00",
+  "updated": "2026-12-18T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-18",
+      "source": "evening",
+      "date": "2026-12-18",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Venerdì 18 dicembre: la festa di Natale del Post, il naufragio a Lampedusa, i piani su Cuba, la commissione tedesca su AfD, il Talk di Genova e la terza puntata di Incubi.",
+      "brief": "Naufragio a Lampedusa con almeno 15 morti, indagine dell'Antitrust su Enel, piani americani su Cuba, riarmo giapponese; il Talk del Post a Genova il 6 febbraio.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/1797009710-pt_c261218.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Tra gente che si conosce, si può raccontare che ieri dopo la riunione plenaria c'è stata anche la tradizionale e spartana festa di Natale del Post: si ordinano delle pizze e si mangiano insieme al quinto piano. Il patto con la vicedirettrice Elena Zacchetti è che nessun turno venga accorciato per la festa (quindi chi arriva un po' tardi, chi tardi e chi tardissimo), e quello con il quinto piano è che sia praticabile già la mattina di venerdì: entrambi i patti, ironizzano con due immagini, rispettati."
+          ]
+        },
+        {
+          "heading": "Le notizie dall'Italia",
+          "paragraphs": [
+            "A Lampedusa un gommone con decine di migranti è finito sugli scogli dell'isola: [ci sono almeno 15 morti, tra cui sette bambini](https://x.ilpost.it/re?l=D0I5w4043I1z679szI4ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). [L'Antitrust ha avviato un'indagine su Enel](https://x.ilpost.it/re?l=D0I5w4043I1z679szI5ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) per alcune condizioni del contratto in caso di bollette non pagate. [Matteo Berrettini non giocherà i prossimi Australian Open](https://x.ilpost.it/re?l=D0I5w4043I1z679szI6ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) per un infortunio al gomito. A Venezia [verrà tolta l'IMU a chi non affitta casa ai turisti](https://x.ilpost.it/re?l=D0I5w4043I1z679szI7ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "La scadenza per il voto fuori sede sta creando problemi, con l'incertezza sulla data del voto: [ecco una parte del problema](https://x.ilpost.it/re?l=D0I5w4043I1z679szI8ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Dagli Stati Uniti",
+          "paragraphs": [
+            "I media statunitensi sostengono che l'amministrazione Trump abbia pronti i piani per un attacco militare a Cuba, e Trump ha detto che [succederà qualcosa in un futuro non molto distante](https://x.ilpost.it/re?l=D0I5w4043I1z679szI9ITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). Il Congresso ha approvato [una legge per vietare importazione, vendita e produzione di auto cinesi fino al 2042](https://x.ilpost.it/re?l=D0I5w4043I1z679szIaITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). Le ribellioni dei Repubblicani contro Trump dicono qualcosa di [come andranno gli ultimi due anni della sua presidenza](https://x.ilpost.it/re?l=D0I5w4043I1z679szIbITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). Elizabeth Holmes [ha chiesto di annullare la sua condanna per frode](https://x.ilpost.it/re?l=D0I5w4043I1z679szIcITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) perché sarebbero emersi elementi che potrebbero scagionarla."
+          ]
+        },
+        {
+          "heading": "Dal resto del mondo",
+          "paragraphs": [
+            "Il governo israeliano ha approvato oltre [3mila nuove case nelle colonie in Cisgiordania](https://x.ilpost.it/re?l=D0I5w4043I1z679szIdITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). La guerra in Iran [ha rallentato l'abbandono del carbone](https://x.ilpost.it/re?l=D0I5w4043I1z679szIeITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). In Germania è stata creata una commissione [per valutare se AfD possa essere dichiarata illegale](https://x.ilpost.it/re?l=D0I5w4043I1z679szIfITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) e il parlamento ha approvato una legge che [aumenterà i poteri dei servizi segreti](https://x.ilpost.it/re?l=D0I5w4043I1z679szIgITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985), due cose in parte collegate.",
+            "Carles Puigdemont [si è dimesso da parlamentare in Catalogna](https://x.ilpost.it/re?l=D0I5w4043I1z679szIhITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) nella prima seduta dopo il ritorno in Spagna. Il Giappone ha approvato [il più grande piano di riarmo dal dopoguerra](https://x.ilpost.it/re?l=D0I5w4043I1z679szIiITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). In Croazia c'è una crisi di governo, [e la colpa è di un monumento](https://x.ilpost.it/re?l=D0I5w4043I1z679szIjITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). E tra le notizie di cui si parla ancora cinquant'anni dopo c'è [la vittoria dell'Italia nella Coppa Davis giocata in Cile](https://x.ilpost.it/re?l=D0I5w4043I1z679szIkITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Le notizie dal Post",
+          "paragraphs": [
+            "L'anno nuovo inizierà con un Talk in una città nuova, Genova, per una giornata intera il 6 febbraio, con tante persone del Post e amiche: [i biglietti saranno in vendita da lunedì](https://x.ilpost.it/re?l=D0I5w4043I1z679szIlITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). È uscita la terza e ultima puntata di Incubi, il podcast scritto e raccontato da Stefano Nazzi con Barbara Baraldi, sul mito di Jack lo squartatore, prodotto con Sergio Bonelli Editore: [si ascolta qui](https://x.ilpost.it/re?l=D0I5w4043I1z679szImITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). Una domanda: la Terra dei fuochi è stata bonificata? [No](https://x.ilpost.it/re?l=D0I5w4043I1z679szInITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985). Appuntamento a lunedì."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "[L'Accademia Vivarium Novum aveva un'ottima reputazione](https://x.ilpost.it/re?l=D0I5w4043I1z679szIpITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Se non fosse diventato un formidabile sciatore, Dominik Paris avrebbe fatto il malgaro, il muratore o il cuoco: [chi è?](https://x.ilpost.it/re?l=D0I5w4043I1z679szIrITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985)",
+            "Sono tempi duri per i Cowboys ([quei Cowboys](https://x.ilpost.it/re?l=D0I5w4043I1z679szIsITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985)).",
+            "Se fate dei brutti pacchetti, [forse state facendo un favore ai regali che contengono](https://x.ilpost.it/re?l=D0I5w4043I1z679szIuITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "[Il film di cui Steven Spielberg parla meno volentieri](https://x.ilpost.it/re?l=D0I5w4043I1z679szIwITmxt9jt26&s=JFBLKAEMFCMNFOCJ&req=dmc_cid%3D3683%26cv_id%3D370985) è forse un film a cui siete molto affezionati."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montecit-2026-12-18",
+      "source": "montecit",
+      "date": "2026-12-18",
+      "title": "Nella stanza di Conte e di Schlein",
+      "intro": "Montecit. di Valerio Valentini, 18 dicembre: l'incontro di oltre quattro ore tra Schlein e Conte sulle primarie, le richieste di Haftar e le mappe di Zelensky, la legge di bilancio di Giorgetti e la settimana in breve. La newsletter torna l'8 gennaio.",
+      "brief": "Che cosa si sono detti Schlein e Conte sulle primarie e sul programma, Meloni tra Haftar, Zelensky e Salvini, e la legge di bilancio come «abuso edilizio» di Giorgetti; ultima puntata del 2026.",
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Che cosa si sono detti Elly Schlein e Giuseppe Conte nelle oltre quattro ore di colloquio di lunedì? Nell'ultima puntata del 2026 di Montecit si parte da qui. Valerio Valentini avverte che nel centrosinistra le cose vanno assai male ma non sono ancora irrecuperabili, quindi c'è spazio per altri danni; poi si parla degli affanni di Giorgia Meloni in politica estera, tra le provocazioni degli Haftar in Libia, le rivendicazioni di Zelensky e i capricci di Salvini, e della legge di bilancio, il «vero abuso edilizio» di Giorgetti."
+          ]
+        },
+        {
+          "heading": "Schlein, in partita senza un partito",
+          "paragraphs": [
+            "Parlando con Franceschini, Conte definisce Schlein insopportabile; con Bettini si sfoga dicendo che seguendola si va a sbattere; a Bersani ripete di averci provato, riferendosi al tentativo [di abortire le primarie](https://x.ilpost.it/re?l=D0I5w402bI1z679szI2ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) per convergere su un nome condiviso. Non è scandaloso che il leader del M5S abbia questo giudizio dell'alleata, osserva Valentini; l'anomalia è che [a parlare coi dirigenti del PD](https://x.ilpost.it/re?l=D0I5w402bI1z679szI3ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) quasi ogni giorno sia uno che del partito non fa parte, mentre la segretaria è quasi sempre irreperibile. Speranza le dice che di un partito si può e si deve servirsi, ma per farlo bisogna anche servirlo; Orlando che non si può mortificare una comunità sperando che le cose non si compromettano.",
+            "Lei vive [ogni iniziativa simile](https://x.ilpost.it/re?l=D0I5w402bI1z679szI4ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) come un'insidia e ogni consiglio come una minaccia: nelle mosse di dirigenti [che erano ministri quando lei stava al liceo](https://x.ilpost.it/re?l=D0I5w402bI1z679szI5ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) vede il tentativo di vecchi maschi maneggioni di irretirla, e a volte forse non ha torto. Ma una segretaria del PD può sentire il PD come un impaccio? Orlando, Speranza, Provenzano e perfino Bonaccini le avevano ripetuto di definire prima un programma del PD, coinvolgendo associazioni, sindacati e terzo settore, e di lasciare sempre una sedia vuota nell'alleanza; Franceschini ripeteva «stare larghi».",
+            "Nel frattempo Bonelli e Fratoianni hanno scritto un programma con i loro attivisti e Conte ha rivendicato che le proposte [di NOVA](https://x.ilpost.it/re?l=D0I5w402bI1z679szI6ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) erano state votate da 17mila persone (Morassut: solo nel Lazio gli iscritti PD sono 17mila). Il partito di Schlein è arrivato al confronto sul programma senza un programma proprio; a chi glielo faceva notare ha risposto che stava tutto nel discorso finale della festa dell'Unità a Reggio Emilia, bastava sbobinarsi [quei 106 minuti](https://x.ilpost.it/re?l=D0I5w402bI1z679szI7ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985). Orlando nota che dai tavoli di coalizione gli altri sono usciti con la patrimoniale, il reddito di cittadinanza, la riabilitazione di Renzi, la cannabis legale: «E noi?».",
+            "La risposta, secondo Franceschini, è che l'unico vero punto programmatico di Schlein è Palazzo Chigi. Per questo le primarie sono per lei la soluzione obbligata, [l'unica che le dia davvero garanzie](https://x.ilpost.it/re?l=D0I5w402bI1z679szI8ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) di non essere scalzata: lo ammette anche Renzi, che di queste manovre se ne intende, osservando che senza una legittimazione dai gazebo in tanti nel suo partito lavorerebbero perché Mattarella incarichi qualcun altro.",
+            "Nell'incontro di lunedì alla Camera l'ipotesi di evitare le primarie non è mai stata contemplata: si è discusso di tempi e modi. Conte le voleva subito, Schlein ha obiettato che durante le feste è difficile allestirle; entrambi concordano di chiudere tra fine gennaio e inizio febbraio, prima della sentenza della Corte costituzionale che [potrebbe smantellare la legge elettorale](https://x.ilpost.it/re?l=D0I5w402bI1z679szI9ITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) e rendere superfluo indicare un candidato premier. Lui vuole il voto online, lei che si facciano pagare i due euro per scoraggiare l'assalto ai gazebo: Conte vorrebbe grande affluenza e poca organizzazione per disarticolare la rete territoriale del PD, Schlein il contrario. Conte le ha anche ricordato che [fu il voto spontaneo](https://x.ilpost.it/re?l=D0I5w402bI1z679szIaITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) dei non iscritti a farla segretaria nel 2023, ribaltando i circoli.",
+            "A un certo punto Schlein ha tentato la grande mossa: se lei si fa da parte e si trova un candidato premier gradito a entrambi, Conte cambia posizione sulle armi all'Ucraina? Più un gioco di psicologia inversa, e infatti la risposta è stata un «giammai». Il paradosso, scrive Valentini, è che lei confida nel successo di un partito di cui finora si è infischiata: non convoca la direzione né la segreteria e non aggiorna i gruppi parlamentari; i senatori sono fermi [al messaggio](https://x.ilpost.it/re?l=D0I5w402bI1z679szIbITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) in cui Boccia raccomandava discrezione, ai deputati Chiara Braga non ha concesso nemmeno un sms. Quando gli accidenti la travolgono, lei si eclissa.",
+            "In Veneto a fine novembre, quando era tutto pronto per il congresso, Schlein ha dato mandato a Igor Taruffi di fermare la sfida tra il franceschiniano Favero e il bonacciniano Bressa e ha mandato Bonaccini a fare il commissario (preparando forse la sua candidatura alla Camera nel 2027). Non è un incidente ma un metodo, usato anche in Sicilia, a Pisa, in Basilicata e a Milano, dove al segretario Capelli è stato imposto di non dire nulla sulle primarie; le federazioni commissariate al Sud sono così tante che a Guerini, che ne chiedeva il numero, Taruffi non ha saputo rispondere. Affidarsi a un partito di cui non ci si fida: questa è la strategia per vincere le primarie."
+          ]
+        },
+        {
+          "heading": "Meloni, le richieste di Haftar e le mappe di Zelensky",
+          "paragraphs": [
+            "Ai ministri italiani che [ha incontrato a Roma](https://x.ilpost.it/re?l=D0I5w402bI1z679szIcITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) a inizio dicembre, Saddam Haftar, figlio dell'uomo [sempre più plenipotenziario della Cirenaica](https://x.ilpost.it/re?l=D0I5w402bI1z679szIdITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), ha ripetuto che [l'affondamento delle navi russe nel porto di Bengasi](https://x.ilpost.it/re?l=D0I5w402bI1z679szIeITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) pone un problema politico e militare più ampio: ciò che l'Italia chiede agli Haftar, cioè bloccare i migranti e segnalare infiltrazioni jihadiste, non si può fare senza il sostegno dei russi. La provocazione era: se volete assecondare le scorribande degli ucraini (e dei britannici), fornite voi armi, mercenari e intelligence che finora ha garantito Putin. Offerta rifiutata, ma tanto basta a ricordare che la politica internazionale è complicata e i nemici non si scelgono una volta per tutte.",
+            "Zelensky, parlando coi leader europei, ha condiviso una mappa dell'Africa piena di bandierine russe, una per ogni stato in cui [Putin ha piazzato i suoi avamposti](https://x.ilpost.it/re?l=D0I5w402bI1z679szIfITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985): a qualcuno è sembrata simile alle slide che Meloni mostrò [durante il G7 in Puglia](https://x.ilpost.it/re?l=D0I5w402bI1z679szIgITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) per denunciare la scarsa attenzione al Fianco sud, e il messaggio è arrivato anche al ministero della Difesa. A Meloni servirebbe tutto tranne alleati che usano l'Ucraina come argomento da bar: Conte lo fa per insidiare Schlein, Salvini per non farsi annichilire da Vannacci. Qualcuno, come Cattaneo di Forza Italia e prima Crosetto con Calenda, scherza sull'idea di ricomporre le coalizioni in base alla politica estera: suggestioni, ma mostrano che per trovare ragionevolezza bisogna immaginare l'assurdo."
+          ]
+        },
+        {
+          "heading": "L'abuso edilizio di Giorgetti",
+          "paragraphs": [
+            "Giorgetti non ha dismesso le sue abitudini neppure in questi giorni di tribolazione: piscina all'alba, messa in piazza della Pigna, poi il ministero. La legge di bilancio si è accartocciata in rimaneggiamenti dell'ultimo minuto. Il [pasticcio sull'idroelettrico](https://x.ilpost.it/re?l=D0I5w402bI1z679szIhITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) è il più clamoroso: a guidare la protesta delle regioni è il presidente lombardo Fontana, che invoca la Corte costituzionale anche da solo; segno che oggi la Lega è [un partito allucinato](https://x.ilpost.it/re?l=D0I5w402bI1z679szIiITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985). Giorgetti diceva che si possono spostare i tramezzi ma non i muri portanti; dopo due mesi [di ripensamenti ed emendamenti](https://x.ilpost.it/re?l=D0I5w402bI1z679szIjITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) la finanziaria è diventata un ecomostro ([da condonare pure lei](https://x.ilpost.it/re?l=D0I5w402bI1z679szIkITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985)).",
+            "Dopo settimane contro [la patrimoniale della sinistra](https://x.ilpost.it/re?l=D0I5w402bI1z679szIlITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), la patrimoniale l'ha introdotta la destra, con l'aumento del bollo sui conti correnti delle società da 118 a 250 euro. Con le banche, dopo la polemica con Messina di Intesa che lo accusava [di fare cose «sudamericane»](https://x.ilpost.it/re?l=D0I5w402bI1z679szImITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), Giorgetti ha trasformato una tassa in un prestito: incassa subito circa un miliardo, ma dovrà restituirlo con gli interessi chi verrà dopo. La furbata più misera riguarda le pensioni: i 2,4 miliardi del fondo vanno alla cosiddetta Quota 64, che è Quota 103 [perfino meno vantaggiosa](https://x.ilpost.it/re?l=D0I5w402bI1z679szInITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), resa così sconveniente da essere sottoutilizzata e generare un fondo di cassa dal 2029, virtuoso per il bilancio ma desolante per chi pensa che quei soldi servirebbero a crescita e produttività."
+          ]
+        },
+        {
+          "heading": "La settimana in breve",
+          "paragraphs": [
+            "Lunedì: Meloni, [al G20](https://x.ilpost.it/re?l=D0I5w402bI1z679szIoITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), ha replicato a Putin [con puntuta efficacia](https://x.ilpost.it/re?l=D0I5w402bI1z679szIpITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985), in sintonia con i leader europei; ci voleva Trump [a persuaderla](https://x.ilpost.it/re?l=D0I5w402bI1z679szIqITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) che l'UE è il posto peggiore del mondo, eccezion fatta per tutti gli altri.",
+            "Martedì: Mattarella, parlando agli ambasciatori, [ha ristabilito la rotta](https://x.ilpost.it/re?l=D0I5w402bI1z679szIrITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) della diplomazia italiana, anche sull'Ucraina. Valentini rettifica poi quanto scritto nello scorso numero sull'ambasciatore in Siria Stefano Ravagnan: l'interessato ha precisato che la definizione di «ammutinato» è impropria, che svolge regolarmente il suo mandato e che non ha mai conosciuto Crosetto; ne prende atto.",
+            "Mercoledì: [giornata nera](https://x.ilpost.it/re?l=D0I5w402bI1z679szIsITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) per Stellantis, che nel 2026 ha perso più del 70 per cento del valore e nel 2027 potrebbe peggiorare con ondate di cassa integrazione: un tracollo industriale che diventerebbe un guaio politico a ridosso della campagna elettorale.",
+            "Giovedì: Edoardo Rixi, viceministro dei Trasporti, [ha scritto una lettera pubblica](https://x.ilpost.it/re?l=D0I5w402bI1z679szItITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985) contro Ferrovie dello Stato, contestando il nuovo piano industriale e il rinvio ([peraltro annunciato](https://x.ilpost.it/re?l=D0I5w402bI1z679szIuITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985)) dell'apertura del terzo valico in Liguria: un viceministro che spernacchia FS all'insaputa del suo ministro, cosa mai vista."
+          ]
+        },
+        {
+          "heading": "Saluti e annunci",
+          "paragraphs": [
+            "Montecit si prende una pausa natalizia e torna l'8 gennaio. Per chi ha dubbi su qualche regalo [c'è un consiglio](https://x.ilpost.it/re?l=D0I5w402bI1z679szIvITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985); per gli auguri di fine anno si può scrivere a Valerio. In fondo anche il rimando a [tutte le newsletter del Post](https://x.ilpost.it/re?l=D0I5w402bI1z679szIyITmxt50dfc&s=NCDEIBKFFDLDAIJI&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-17",
       "source": "canzoni",
