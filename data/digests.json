@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-21T23:58:00+01:00",
+  "updated": "2026-12-22T19:08:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-22",
+      "source": "evening",
+      "date": "2026-12-22",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Martedì 22 dicembre: l'accordo del Campo largo sul programma, la fiducia sulla legge di bilancio, l'esplosione in Serbia, Lampedusa e le novità da cinema e sport.",
+      "brief": "Il Campo largo trova l'accordo sul programma per il 2027, la Camera vota la fiducia sulla legge di bilancio, salgono a 20 i morti in Serbia; la newsletter torna domani con l'ultima dell'anno.",
+      "image": {
+        "url": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/18/1797612540-pt_c261222.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "Si potrebbe pensare che in prossimità delle feste le maglie si allarghino, con più distrazione e stanchezza, e invece stamattina in redazione si è discusso e deciso su una C maiuscola, con tanto di scuse per non averlo fatto prima. Non è stata l'unica questione: nella chat sulla scrittura ne è comparsa una seconda, dall'aura più festaiola, posta per ragioni serissime che la newsletter promette di svelare più avanti; intanto ha vinto una terza opzione, citare direttamente il nome di ciò che si è bevuto."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "Ieri sera il Campo largo ha infine trovato [un accordo sul programma](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI4ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) per le elezioni politiche del 2027: sul sostegno all'Ucraina ha scelto [una formula volutamente vaga](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI5ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). La Camera [ha approvato la fiducia sulla legge di bilancio](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI6ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), e il ministro Giorgetti l'ha paragonata [all'arte contemporanea](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI7ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). L'ONU ha scelto una segretaria generale provvisoria [dopo 11 votazioni andate a vuoto](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI8ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). I morti per l'esplosione di una fabbrica di esplosivi in Serbia sono [passati da 16 a 20](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI9ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). L'Iran ha chiuso quasi tutte le attività pubbliche per risparmiare energia: [è la terza volta in un mese](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIaITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). L'Ucraina ha infine [un nuovo ambasciatore a Washington](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIbITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), incarico vacante da agosto. E [è cominciato l'inverno](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIcITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Altre notizie dall'Italia",
+          "paragraphs": [
+            "Al largo di Lampedusa [è stato recuperato il corpo di un bambino](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIdITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) morto nell'ultimo naufragio; intanto il governo cerca di [tenersi buone entrambe le Libie](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIeITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Si sono dimessi [due importanti dirigenti del ministero della Cultura](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIfITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Da oggi a indagare sul caporalato saranno [le direzioni distrettuali antimafia](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIgITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). A Roma [continuano a esplodere bombe](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIhITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Il 16 e 17 dicembre c'è stato [uno strano «censimento»](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIiITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) nella baraccopoli di Borgo Mezzanone, nel Foggiano. Venerdì scorso una persona è entrata nei giardini di Villa Albani Torlonia, a Roma, [e ha danneggiato 23 opere](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIjITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) di epoca romana."
+          ]
+        },
+        {
+          "heading": "E dal mondo",
+          "paragraphs": [
+            "Negli Stati Uniti è stata approvata una legge [per controllare l'esportazione dei microchip](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIkITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) ed evitare che i più avanzati finiscano in Cina, [com'è successo a quelli di Nvidia](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIlITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). In Argentina sei persone sono state [condannate per la morte di Maradona](https://x.ilpost.it/re?l=D0I5w40uwI1z679szImITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). La Libia [sta finendo i dollari](https://x.ilpost.it/re?l=D0I5w40uwI1z679szInITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Israele [ha rafforzato la protezione del ministro Yair Golan](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIoITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) dopo le proteste violente dell'estrema destra. L'India ha vietato agli stranieri [di unirsi alle proteste contro il governo](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIpITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). A gennaio 2026 la Groenlandia [si era preparata alla cattura del suo primo ministro](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIqITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) da parte degli Stati Uniti. C'è una grande indagine [sulle opere d'arte contraffatte in Europa](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIrITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Musica, cinema, tecnologia e sport",
+          "paragraphs": [
+            "Mogol ha di nuovo [i diritti sulle canzoni che scrisse per Lucio Battisti](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIsITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Il nuovo film Marvel Avengers: Doomsday sta [incassando tanto e piacendo poco](https://x.ilpost.it/re?l=D0I5w40uwI1z679szItITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985); è uscito [il primo trailer](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIuITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) del film The Legend of Zelda, [di cui si è parlato](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIvITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985); è morto a 86 anni [l'attore Lance Henriksen](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIwITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), che recitò in Terminator e Aliens; e c'è [cosa sapere sulla nuova serie di Harry Potter](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIxITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), in arrivo il 25 dicembre su HBO Max.",
+            "Elon Musk ha cominciato a [donare azioni di SpaceX](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIyITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) ai bambini statunitensi attraverso conti di risparmio creati da Trump, e si racconta [cosa riesce davvero a fare e vedere Astra 6.3](https://x.ilpost.it/re?l=D0I5w40uwI1z679szIzITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), il nuovo modello di OpenAI. Nello sport c'è un'italiana che [continua a vincere nel ciclocross](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI10ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), mentre pallanuoto ed equitazione forse non saranno alle Olimpiadi del 2032 e [non l'hanno presa bene](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI11ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985); il Post ha raccolto le sconfitte sportive che [si sono fatte notare](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI12ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Dal 2026, la lista dei [migliori videogiochi](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI13ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) dell'anno, con GTA VI e non solo, e [un piccolo disinteressato suggerimento](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI14ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) per chi non ci avesse pensato. La newsletter torna domani con l'ultima dell'anno."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "In che modo il governo Meloni [ha ostacolato il soccorso in mare dei migranti](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI17ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Nella legge di bilancio ci sono nuove regole per andare in pensione prima: [come funzionano](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI19ITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985). Il Post [racconta la sua](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI1aITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) sul tema del giorno. [Cosa fare](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI1cITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985) quando i nostri dati vengono trafugati. E [le vongole stanno diventando un lusso](https://x.ilpost.it/re?l=D0I5w40uwI1z679szI1eITmxyz0r4u&s=GKMILLBEAKOMKKEN&req=dmc_cid%3D3683%26cv_id%3D370985), per chi pensa già al cenone della vigilia."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-21",
       "source": "canzoni",
