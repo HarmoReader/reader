@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-22T19:08:00+01:00",
+  "updated": "2026-12-22T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-22",
+      "source": "canzoni",
+      "date": "2026-12-22",
+      "title": "Le canzoni: Everything happens to me",
+      "intro": "Di Luca Sofri.",
+      "brief": "Everything happens to me di Billie Holiday, con una digressione sulle colonie fasciste e la tesi di laurea di Sofri; prima, il concerto di Cremonini e il nuovo disco dei Sault.",
+      "song": {
+        "title": "Everything happens to me",
+        "artist": "Billie Holiday",
+        "year": 1941,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w40v0I1z679szI4ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w40v0I1z679szI5ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w40v0I1z679szI6ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "Tra le altre cose, prima: è uscito un inatteso [disco nuovo](https://x.ilpost.it/re?l=D0I5w40v0I1z679szI2ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985) dei [Sault](https://x.ilpost.it/re?l=D0I5w40v0I1z679szI3ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985), band inglese molto ammirata negli ultimi anni. Ieri sera Sofri, approfittando di un generoso invito, è stato all'ultima data del tour di Cesare Cremonini al Forum di Assago: uno spettacolo in cui non ci si annoia, con un protagonista che si diverte ed emoziona per primo, posti praticamente dentro la regia, e gli sforzi di Malika Ayane, ospite per una canzone, di riportare un po' di sobrietà all'eccitazione del cantante.",
+        "Guardando l'entusiasmo del pubblico gli è tornata una curiosità ricorrente: artisti con un seguito enorme ma quasi solo nazionale, come Cremonini, i CSI o Paola Turci, avrebbero successo con un pubblico straniero? E viceversa, quanti artisti equivalenti ci sono in Francia, Germania o Svezia, le cui canzoni potrebbero piacerci dopo una decina di ascolti? Se le canzoni dei nostri sono così belle, perché affannarsi a scriverne altre in altre lingue e non tradursele più spesso a vicenda?",
+        "La canzone del giorno è Everything happens to me di Billie Holiday. Sofri racconta una digressione senza legami con la canzone: ha ricevuto [questo](https://x.ilpost.it/re?l=D0I5w40v0I1z679szI7ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985) nuovo libro di Electa sulle colonie per l'infanzia costruite durante il fascismo ed è andato subito a controllare se c'era la sua, quella su cui a 26 anni fece la tesi di restauro del moderno, tra tetti da scalare, rotelle metriche e documenti da recuperare. Era la colonia [Figlie dei fasci italiani all'estero](https://x.ilpost.it/re?l=D0I5w40v0I1z679szI8ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985) a Calambrone, tra Tirrenia e Livorno, dalle linee orizzontali razionaliste, progettata dagli architetti Paniconi e Pediconi.",
+        "Oggi molte colonie sono state ristrutturate e riconvertite, anche in residenze, come la sua, dove non è più tornato. C'era della gran bellezza: quando si dice che il fascismo ha fatto anche cose buone, è vero per la promozione di correnti architettoniche innovative ed eleganti accanto a quelle tronfie. Quanto alla canzone, è una che [già ospitammo](https://x.ilpost.it/re?l=D0I5w40v0I1z679szI9ITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985), con un testo spiritoso e autocommiserante, stavolta cantata da una signora per definizione. In fondo ci sono [Le canzoni finora](https://x.ilpost.it/re?l=D0I5w40v0I1z679szIdITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985) e le [istruzioni per l'uso](https://x.ilpost.it/re?l=D0I5w40v0I1z679szIeITmxz7xsexI5si09w&s=PFNMNFFDJGLNFIFC&req=dmc_cid%3D3683%26cv_id%3D370985) della newsletter."
+      ]
+    },
     {
       "id": "evening-2026-12-22",
       "source": "evening",
