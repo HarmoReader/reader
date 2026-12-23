@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-23T19:10:00+01:00",
+  "updated": "2026-12-23T23:58:00+01:00",
   "editions": [
+    {
+      "id": "canzoni-2026-12-23",
+      "source": "canzoni",
+      "date": "2026-12-23",
+      "title": "Le canzoni: Celtic New Year",
+      "intro": "Di Luca Sofri.",
+      "brief": "Celtic New Year di Van Morrison (2005), tra pronunce di Celtic e un capodanno celtico dubbio; prima, Track Star con un bambino e un ricordo di Clint Eastwood musicista.",
+      "song": {
+        "title": "Celtic New Year",
+        "artist": "Van Morrison",
+        "year": 2005,
+        "links": [
+          {
+            "label": "Spotify",
+            "url": "https://x.ilpost.it/re?l=D0I5w4129I1z679szI4ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "Apple Music",
+            "url": "https://x.ilpost.it/re?l=D0I5w4129I1z679szI5ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985"
+          },
+          {
+            "label": "YouTube",
+            "url": "https://x.ilpost.it/re?l=D0I5w4129I1z679szI6ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985"
+          }
+        ]
+      },
+      "paragraphs": [
+        "Tra le altre cose, prima: Sofri era scettico sulla facilità ruffiana con cui si presentava una [nuova puntata di Track Star](https://x.ilpost.it/re?l=D0I5w4129I1z679szI2ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985), il format video in cui un conduttore intervista ospiti per strada a Manhattan facendo ascoltare loro delle canzoni, stavolta con un bambino come ospite; poi la qualità della playlist e l'apparente infallibilità del bambino lo hanno divertito. Clint Eastwood, [ricorderete](https://x.ilpost.it/re?l=D0I5w4129I1z679szI3ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985), era anche un autore di musica. E ricorda che la newsletter arriva ancora domani sera, mentre si scartano i pacchetti, per poi riprendere a gennaio: è una newsletter ecumenica, vale anche per chi scarta i regali la mattina di Natale.",
+        "La canzone del giorno è Celtic New Year di Van Morrison. Sofri ragiona che il prossimo libro potrebbe intitolarsi Cose che ho imparato dalle canzoni, visto che [quello intitolato](https://x.ilpost.it/re?l=D0I5w4129I1z679szI7ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) Tutto quello che so l'ho imparato dai Peanuts non l'ha mai scritto; per non anticipare troppo, si limita alla tardiva scoperta che Celtic [si pronuncia](https://x.ilpost.it/re?l=D0I5w4129I1z679szI8ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) con la ci dura, anche se non sempre: la squadra di Glasgow, una delle due, si dice più prevedibilmente con la esse.",
+        "Non inganni la scelta della canzone in prossimità del capodanno: il Celtic New Year inizia in teoria ai primi di novembre, ma la questione è controversa, perché [si tratta di una festività](https://x.ilpost.it/re?l=D0I5w4129I1z679szI9ITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) rurale tradizionale a cui a un certo punto è stato attribuito anche un presunto valore di inizio del nuovo anno, ricostruzione di cui gli studiosi diffidano. Non è un problema per Van Morrison, che in anni più recenti ha avuto [altri conflitti](https://x.ilpost.it/re?l=D0I5w4129I1z679szIaITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) più gravi con gli studiosi. Qui siamo nel 2005, nello stesso disco di [Stranded](https://x.ilpost.it/re?l=D0I5w4129I1z679szIbITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985): il capodanno celtico presunto è solo una scusa per dire che vorrei vederti, quando torni?",
+        "Il pezzo ha un ritmetto di cinque note di chitarra che mette di buonumore da subito, come in certe vigilie di Natale quando si sono finalmente finiti di scegliere e impacchettare i regali e si può andare a canticchiare sotto i lampioni, nelle zone desolate e felici della città senza negozi, tra chi passeggia e chi porta fuori il cane. In fondo ci sono [Le canzoni finora](https://x.ilpost.it/re?l=D0I5w4129I1z679szIfITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) e le [istruzioni per l'uso](https://x.ilpost.it/re?l=D0I5w4129I1z679szIgITmy0ndnb5I5si09w&s=MJPOCBLDPPHCFPPG&req=dmc_cid%3D3683%26cv_id%3D370985) della newsletter."
+      ]
+    },
     {
       "id": "evening-2026-12-23",
       "source": "evening",
