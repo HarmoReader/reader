@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-22T23:58:00+01:00",
+  "updated": "2026-12-23T19:10:00+01:00",
   "editions": [
+    {
+      "id": "evening-2026-12-23",
+      "source": "evening",
+      "date": "2026-12-23",
+      "title": "Evening Post, le storie di oggi",
+      "intro": "Mercoledì 23 dicembre, ultima Evening Post dell'anno: la morte di Clint Eastwood, l'incontro Eisenkot-Trump, Lampedusa, la legge di bilancio e i saluti prima della pausa.",
+      "brief": "È morto Clint Eastwood; Finlandia e Russia, il primo incontro tra Eisenkot e Trump, la legge di bilancio e le presidenziali francesi anticipate. L'Evening Post torna il 7 gennaio.",
+      "image": {
+        "url": "https://static-prod.ilpost.it/teckel/newsletter/ilpost-production/2026/11/99bacc9f33e77a4de1e088e70810999a.jpg",
+        "alt": "La striscia dei Peanuts di oggi (Charles Schulz)"
+      },
+      "sections": [
+        {
+          "heading": "In apertura",
+          "paragraphs": [
+            "In questi giorni l'impianto di riscaldamento del terzo piano della redazione è rotto, e molti hanno cercato e trovato una calorosa accoglienza al quinto. Molti ma non tutti: a quanto pare, se si è ben coperti e molto abitudinari, non c'è niente di più natalizio di una redazione vuota, fredda e silenziosa."
+          ]
+        },
+        {
+          "heading": "Le notizie",
+          "paragraphs": [
+            "[È morto Clint Eastwood](https://x.ilpost.it/re?l=D0I5w415cI1z679szI4ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). La Finlandia ha [abbattuto per la prima volta un drone o un missile](https://x.ilpost.it/re?l=D0I5w415cI1z679szI5ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) proveniente dalla Russia. Martedì c'è stato [il primo incontro](https://x.ilpost.it/re?l=D0I5w415cI1z679szI6ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) fra il nuovo primo ministro israeliano Gadi Eisenkot e Donald Trump: i due hanno confermato che l'alleanza rimane solida ed escluso nuovi attacchi contro l'Iran, almeno per ora. In Serbia il movimento studentesco [ha finalmente scelto un primo ministro](https://x.ilpost.it/re?l=D0I5w415cI1z679szI7ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), a due mesi dalla vittoria alle elezioni. Gli Stati Uniti prevedono di mandare più soldati a Guantanamo, e da giorni sembra possibile [un intervento militare a Cuba](https://x.ilpost.it/re?l=D0I5w415cI1z679szI8ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Su Clint Eastwood, attore e regista tra i più grandi della storia del cinema, che ottenne il ruolo più importante della carriera [quasi per caso, e senza crederci troppo](https://x.ilpost.it/re?l=D0I5w415cI1z679szI9ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985): è vero, come disse Sergio Leone, che aveva solo due espressioni? [Date un occhio e valutate voi stessi](https://x.ilpost.it/re?l=D0I5w415cI1z679szIaITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). E un aneddoto meno glorioso: la volta che tenne [un famoso e disastroso discorso a una sedia vuota](https://x.ilpost.it/re?l=D0I5w415cI1z679szIbITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Dall'Italia",
+          "paragraphs": [
+            "È stato recuperato il corpo della [21esima persona morta nel naufragio a Lampedusa](https://x.ilpost.it/re?l=D0I5w415cI1z679szIcITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Il governo impugnerà [la legge sul suicidio assistito dell'Umbria](https://x.ilpost.it/re?l=D0I5w415cI1z679szIdITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) e ha trovato una soluzione per l'aumento degli stipendi dei magistrati: [rimandare il problema](https://x.ilpost.it/re?l=D0I5w415cI1z679szIeITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Un uomo [ha ucciso la moglie e la figlia](https://x.ilpost.it/re?l=D0I5w415cI1z679szIfITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) una dopo l'altra in due città diverse, proprio il giorno dopo che il Senato aveva approvato la legge per istituire [il registro degli orfani di femminicidio](https://x.ilpost.it/re?l=D0I5w415cI1z679szIgITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Una misura per l'indipendenza finanziaria delle donne aveva messo d'accordo tutti i partiti, [ma poi ci hanno tutti ripensato](https://x.ilpost.it/re?l=D0I5w415cI1z679szIhITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "Cosa è rimasto e cosa no nella legge di bilancio, [in sette punti](https://x.ilpost.it/re?l=D0I5w415cI1z679szIiITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985); e come funzionerebbe [la patrimoniale del Campo largo](https://x.ilpost.it/re?l=D0I5w415cI1z679szIjITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Dal mondo",
+          "paragraphs": [
+            "I microchip di Nvidia sono finiti [persino in Iran](https://x.ilpost.it/re?l=D0I5w415cI1z679szIkITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). In Cina c'è un piccolo focolaio di MERS, malattia respiratoria causata da un coronavirus: [cosa sappiamo](https://x.ilpost.it/re?l=D0I5w415cI1z679szIlITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). In Argentina Cristina Kirchner non può candidarsi [ma non vuole neppure farsi da parte](https://x.ilpost.it/re?l=D0I5w415cI1z679szImITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), e alla Camera Milei ha dato dei frignoni agli oppositori, [con tanto di video](https://x.ilpost.it/re?l=D0I5w415cI1z679szInITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "In Francia le elezioni presidenziali sono state [anticipate di una settimana](https://x.ilpost.it/re?l=D0I5w415cI1z679szIoITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), e i candidati si sono ricordati che [ci sono anche i piccoli territori d'oltremare](https://x.ilpost.it/re?l=D0I5w415cI1z679szIpITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). È [fallita la società di Jacques e Jessica Moretti](https://x.ilpost.it/re?l=D0I5w415cI1z679szIqITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), che gestiva il locale dell'incendio di Crans-Montana. In Serbia il sindaco di Belgrado è stato arrestato con l'accusa di [non aver dichiarato fondi e beni all'anticorruzione](https://x.ilpost.it/re?l=D0I5w415cI1z679szIrITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). In Spagna i Popolari hanno eletto la presidente della Camera con i voti di Vox: [il primo vero test per la loro collaborazione](https://x.ilpost.it/re?l=D0I5w415cI1z679szIsITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985); la Corte Suprema [ha confermato la condanna di Luis Rubiales](https://x.ilpost.it/re?l=D0I5w415cI1z679szItITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) per il bacio non consensuale a Jennifer Hermoso, e il paese [non parteciperà all'Eurovision neanche nel 2027](https://x.ilpost.it/re?l=D0I5w415cI1z679szIuITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) a causa della presenza d'Israele."
+          ]
+        },
+        {
+          "heading": "Media, spettacolo e sport",
+          "paragraphs": [
+            "Da inizio dicembre decine di giornali locali italiani [hanno smesso di essere pubblicati all'improvviso](https://x.ilpost.it/re?l=D0I5w415cI1z679szIvITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Mediaset ci prova con i microdrama, e ora ne ha pubblicato uno [fatto interamente con l'AI](https://x.ilpost.it/re?l=D0I5w415cI1z679szIwITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985).",
+            "La Lazio [ha vinto la Supercoppa italiana](https://x.ilpost.it/re?l=D0I5w415cI1z679szIxITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), e il presidente Lotito ha ripreso i festeggiamenti [con una piccola telecamera sull'orecchio](https://x.ilpost.it/re?l=D0I5w415cI1z679szIyITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). [L'ultima gara di Federica Brignone](https://x.ilpost.it/re?l=D0I5w415cI1z679szIzITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) sarà il 17 gennaio a Cortina; nello sci alpino continuano a cancellare gare, e i problemi sono [tanti insieme](https://x.ilpost.it/re?l=D0I5w415cI1z679szI10ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Nel 2027 ci saranno [meno contributi pubblici per calcio, ciclismo e atletica](https://x.ilpost.it/re?l=D0I5w415cI1z679szI11ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985), ma più per nuoto e tennis. Taranto ha tanti impianti sportivi, [forse troppi](https://x.ilpost.it/re?l=D0I5w415cI1z679szI12ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        },
+        {
+          "heading": "Saluti",
+          "paragraphs": [
+            "Questa è l'ultima Evening Post dell'anno: tornerà il 7 gennaio. Ma il Post non si ferma mai, che sia Natale o Santo Stefano, che ci sia il riscaldamento o meno. Buoni giorni di feste e riposo, e grazie per questo anno insieme."
+          ]
+        },
+        {
+          "heading": "Cose da leggere",
+          "paragraphs": [
+            "Una lista di [grandi film di Clint Eastwood](https://x.ilpost.it/re?l=D0I5w415cI1z679szI14ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985) da vedere in streaming. Tante persone trovano le feste deprimenti, [per tante ragioni diverse](https://x.ilpost.it/re?l=D0I5w415cI1z679szI16ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). Un nuovo supplizio natalizio: [gli anziani e l'AI](https://x.ilpost.it/re?l=D0I5w415cI1z679szI17ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). La norma più discussa della legge di bilancio, sull'energia idroelettrica, [spiegata](https://x.ilpost.it/re?l=D0I5w415cI1z679szI19ITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985). E in Francia molte vie di arrampicata hanno nomi sessisti, misogini o razzisti, [ma c'è chi non vuole cambiarli](https://x.ilpost.it/re?l=D0I5w415cI1z679szI1bITmy0f3w89&s=JPMCGNDKKFMOIHJJ&req=dmc_cid%3D3683%26cv_id%3D370985)."
+          ]
+        }
+      ]
+    },
     {
       "id": "canzoni-2026-12-22",
       "source": "canzoni",
