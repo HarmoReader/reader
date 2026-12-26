@@ -348,7 +348,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '36 · 26 dicembre 2026';
+  var APP_VERSION = '37 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -933,7 +933,16 @@ a { color: var(--accent); }
   }
   // ---- Estrai testo: rete e schermata
   var XT_KEY = 'estrai.items';
-  var XT = { cur: null, busy: false, msg: null, val: '' };
+  var XT = { cur: null, busy: false, msg: null, val: '', pushed: false };
+  // Aprire un testo aggiunge un passo alla cronologia: Indietro riporta all'elenco di Estrai testo, non alla home.
+  function xtShow(rec) {
+    XT.cur = rec;
+    if (!XT.pushed) { try { history.pushState({ xt: 1 }, '', location.href); XT.pushed = true; } catch (e) {} }
+  }
+  function xtBackToList() { XT.pushed = false; XT.cur = null; XT.msg = null; XT.val = ''; renderExtract(); $('article').scrollTop = 0; }
+  window.addEventListener('popstate', function (ev) {
+    if (state.openId === 'estrai' && XT.cur && !(ev.state && ev.state.xt)) xtBackToList();
+  });
   function xtLoad() { try { return JSON.parse(localStorage.getItem(XT_KEY) || '[]'); } catch (e) { return []; } }
   function xtStore(a) {
     try { localStorage.setItem(XT_KEY, JSON.stringify(a.slice(0, 30))); }
@@ -981,7 +990,7 @@ a { color: var(--accent); }
       if (len < 200) { XT.msg = { cls: 'bad', t: 'Non sono riuscito a ricavare un testo da questa pagina. Può essere un sito che carica tutto con script o che blocca i programmi automatici.' }; return; }
       var rec = { id: 'x' + Date.now(), url: url, title: r.title || r.site || url, site: r.site || '', blocks: r.blocks, ts: Date.now() };
       var all = xtLoad().filter(function (x) { return x.url !== url; }); all.unshift(rec); xtStore(all);
-      XT.cur = rec; XT.msg = null;
+      xtShow(rec); XT.msg = null;
       if (len < 1200 || XT_WALL.test(r.blocks.slice(-3).map(function (b) { return b.x; }).join(' ')))
         XT.msg = { cls: 'wait', t: 'Il testo ricavato è breve: probabilmente il sito invia gratis solo l’inizio e tiene il resto riservato agli abbonati. Quello che non arriva alla pagina pubblica non posso recuperarlo.' };
     }).catch(function () {
@@ -1032,7 +1041,7 @@ a { color: var(--accent); }
         h.forEach(function (x) {
           var li = el('li'), ob = el('button', 'open'); ob.type = 'button'; ob.appendChild(document.createTextNode(x.title));
           ob.appendChild(el('small', null, (x.site || '') + (x.site ? ' · ' : '') + fmtDay.format(new Date(x.ts))));
-          ob.addEventListener('click', function () { XT.cur = x; XT.msg = null; renderExtract(); $('article').scrollTop = 0; });
+          ob.addEventListener('click', function () { xtShow(x); XT.msg = null; renderExtract(); $('article').scrollTop = 0; });
           var db = el('button', 'del', '×'); db.type = 'button'; db.setAttribute('aria-label', 'Togli dall’elenco');
           db.addEventListener('click', function () { xtStore(xtLoad().filter(function (y) { return y.id !== x.id; })); renderExtract(); });
           li.appendChild(ob); li.appendChild(db); ul2.appendChild(li);
@@ -1042,12 +1051,13 @@ a { color: var(--accent); }
     }
     if (XT.cur) {
       var nb = el('button', 'btn ghost', 'Nuovo link'); nb.type = 'button'; nb.style.marginTop = '18px';
-      nb.addEventListener('click', function () { XT.cur = null; XT.msg = null; XT.val = ''; renderExtract(); $('article').scrollTop = 0; });
+      nb.addEventListener('click', function () { if (XT.pushed) history.back(); else xtBackToList(); });
       inner.appendChild(nb);
     }
     markSeen(inner);
   }
   function openExtract() {
+    if (state.openId !== 'estrai') { XT.cur = null; XT.pushed = false; }
     state.openId = 'estrai';
     var pane = $('read-pane'); pane.classList.add('brief'); pane.classList.add('has');
     renderExtract(); renderAll();
