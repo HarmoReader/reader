@@ -350,7 +350,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '39 · 26 dicembre 2026';
+  var APP_VERSION = '40 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -878,51 +878,52 @@ a { color: var(--accent); }
     return { title: title, site: site, url: pageUrl, blocks: blocks };
   }
 
+  function xtMdLinks(s) {
+    // legge i link con un conteggio delle parentesi, così gli indirizzi con ( ) restano interi
+    var out = '', i = 0, re = /\[([^\]]*)\]\(/g, m;
+    while ((m = re.exec(s))) {
+      var j = re.lastIndex, depth = 1, k = j;
+      while (k < s.length && depth > 0) { var ch = s.charAt(k); if (ch === '(') depth++; else if (ch === ')') depth--; else if (/\s/.test(ch) && depth === 1) break; k++; }
+      var url = s.slice(j, depth === 0 ? k - 1 : k), end = k;
+      if (depth > 0) { var q = s.indexOf(')', k); if (q < 0) continue; end = q + 1; }
+      out += s.slice(i, m.index);
+      var t = m[1].replace(/\*\*/g, '').replace(/[\[\]]/g, '').trim();
+      if (t && /^https?:\/\//i.test(url)) out += '[' + t + '](' + url.replace(/\(/g, '%28').replace(/\)/g, '%29') + ')'; else out += t;
+      i = end; re.lastIndex = end;
+    }
+    return out + s.slice(i);
+  }
+  function xtCleanInline(s) {
+    // sistema i link "spezzati": **[testo]**(url), [testo] (url)
+    s = s.replace(/\*\*\s*(\[[^\]]+\])\s*\*\*\s*\(/g, '$1(').replace(/(\[[^\]]+\])\s+\((https?:)/g, '$1($2');
+    s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\s*\]\([^)]*\)/g, '')
+      .replace(/<(https?:\/\/[^>\s]+)>/g, function (m, u) { var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {} return '[' + h + '](' + u + ')'; });
+    s = xtMdLinks(s);
+    // corsivo: lo tolgo solo fuori dai link; gli indirizzi nudi diventano link col solo nome del sito
+    return s.split(/(\[[^\]]*\]\([^)\s]*\))/).map(function (seg, n) {
+      if (n % 2) return seg;
+      seg = seg.replace(/https?:\/\/[^\s<>()\[\]"']+/g, function (u) {
+        var tail = (u.match(/[.,;:!?]+$/) || [''])[0]; if (tail) u = u.slice(0, -tail.length);
+        var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+        return '[' + h + '](' + u.replace(/\(/g, '%28').replace(/\)/g, '%29') + ')' + tail;
+      });
+      return seg.replace(/(^|[^*\w])\*([^*\n]+)\*(?![*\w])/g, '$1$2').replace(/(^|[^\w])_([^_\n]+)_(?![\w])/g, '$1$2');
+    }).join('');
+  }
+
   function xtFromMd(md, pageUrl, title) {
     var lines = String(md || '').replace(/\r/g, '').split('\n'), blocks = [], para = [];
     function flush() { if (para.length) { blocks.push({ t: 'p', x: xtClean(para.join(' ')) }); para = []; } }
-    function mdLinks(s) {
-      // legge i link con un conteggio delle parentesi, così gli indirizzi con ( ) restano interi
-      var out = '', i = 0, re = /\[([^\]]*)\]\(/g, m;
-      while ((m = re.exec(s))) {
-        var j = re.lastIndex, depth = 1, k = j;
-        while (k < s.length && depth > 0) { var ch = s.charAt(k); if (ch === '(') depth++; else if (ch === ')') depth--; else if (/\s/.test(ch) && depth === 1) break; k++; }
-        var url = s.slice(j, depth === 0 ? k - 1 : k), end = k;
-        if (depth > 0) { var q = s.indexOf(')', k); if (q < 0) continue; end = q + 1; }
-        out += s.slice(i, m.index);
-        var t = m[1].replace(/\*\*/g, '').replace(/[\[\]]/g, '').trim();
-        if (t && /^https?:\/\//i.test(url)) out += '[' + t + '](' + url.replace(/\(/g, '%28').replace(/\)/g, '%29') + ')'; else out += t;
-        i = end; re.lastIndex = end;
-      }
-      return out + s.slice(i);
-    }
-    function clean(s) {
-      // sistema i link "spezzati": **[testo]**(url), [testo] (url)
-      s = s.replace(/\*\*\s*(\[[^\]]+\])\s*\*\*\s*\(/g, '$1(').replace(/(\[[^\]]+\])\s+\((https?:)/g, '$1($2');
-      s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\s*\]\([^)]*\)/g, '')
-        .replace(/<(https?:\/\/[^>\s]+)>/g, function (m, u) { var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {} return '[' + h + '](' + u + ')'; });
-      s = mdLinks(s);
-      // corsivo: lo tolgo solo fuori dai link; gli indirizzi nudi diventano link col solo nome del sito
-      return s.split(/(\[[^\]]*\]\([^)\s]*\))/).map(function (seg, n) {
-        if (n % 2) return seg;
-        seg = seg.replace(/https?:\/\/[^\s<>()\[\]"']+/g, function (u) {
-          var tail = (u.match(/[.,;:!?]+$/) || [''])[0]; if (tail) u = u.slice(0, -tail.length);
-          var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
-          return '[' + h + '](' + u.replace(/\(/g, '%28').replace(/\)/g, '%29') + ')' + tail;
-        });
-        return seg.replace(/(^|[^*\w])\*([^*\n]+)\*(?![*\w])/g, '$1$2').replace(/(^|[^\w])_([^_\n]+)_(?![\w])/g, '$1$2');
-      }).join('');
-    }
     lines.forEach(function (raw) {
       var l = raw.trim();
       if (!l) { flush(); return; }
       if (/^(```|~~~)/.test(l) || /^[-*_=\s|:]{3,}$/.test(l)) { flush(); return; }
       var m = l.match(/^(#{1,6})\s+(.*)$/);
-      if (m) { flush(); var x = xtClean(clean(m[2]).replace(/\*\*/g, '')); if (x && m[1].length > 1) blocks.push({ t: 'h', x: x }); else if (x && !title) title = x; return; }
+      if (m) { flush(); var x = xtClean(xtCleanInline(m[2]).replace(/\*\*/g, '')); if (x && m[1].length > 1) blocks.push({ t: 'h', x: x }); else if (x && !title) title = x; return; }
       var q = l.match(/^>\s?(.*)$/); if (q) { l = q[1]; }
       var li = l.match(/^([*+-]|\d+[.)])\s+(.*)$/);
-      if (li) { flush(); var lx = xtClean(clean(li[2])); if (lx) blocks.push({ t: 'li', x: lx }); return; }
-      para.push(clean(l));
+      if (li) { flush(); var lx = xtClean(xtCleanInline(li[2])); if (lx) blocks.push({ t: 'li', x: lx }); return; }
+      para.push(xtCleanInline(l));
     });
     flush();
     // via i blocchi fatti solo di link (menu) e le righe vuote
@@ -1037,7 +1038,8 @@ a { color: var(--accent); }
       art.appendChild(el('h1', null, r.title));
       var d = el('div', 'date'), a = el('a', null, 'Apri la pagina originale ↗'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; d.appendChild(a); art.appendChild(d);
       var ul = null;
-      r.blocks.forEach(function (b) {
+      r.blocks.forEach(function (b0) {
+        var b = { t: b0.t, x: xtCleanInline(b0.x) };
         if (b.t === 'li') { if (!ul) { ul = el('ul'); art.appendChild(ul); } var li = el("li"), XL = richP(b.x); while (XL.firstChild) li.appendChild(XL.firstChild); ul.appendChild(li); return; }
         ul = null;
         if (b.t === 'h') { var h2 = el('h2'), hp = richP(b.x); while (hp.firstChild) h2.appendChild(hp.firstChild); art.appendChild(h2); } else art.appendChild(richP(b.x));
