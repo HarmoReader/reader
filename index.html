@@ -14,6 +14,7 @@
 /* Layout: sidebar delle fonti, elenco delle uscite, pannello di lettura. Su telefono la sidebar è un cassetto e la lettura copre l'elenco. */
 :root {
   --t: 1;
+  --lh: 1;
   --bg: #f4f5f7;
   --surface: #ffffff;
   --side: #1d2433;
@@ -97,7 +98,7 @@ a { color: var(--accent); }
 .set-body.side-foot { margin: 0; border: 0; padding: 18px; overflow: auto; flex: 1; font-size: calc(17px * var(--t)); }
 .set-body.side-foot { line-height: 1.5; }
 .set-body .fs-row, .set-body .voice-row { margin-bottom: 26px; min-height: 44px; }
-.set-body #theme-btn, .set-body #push-btn, .set-body #restore-slot button { display: block; min-height: 48px; margin: 0 0 18px; padding: 8px 0; line-height: 1.4; }
+.set-body #theme-btn, .set-body #push-btn, .set-body #exp-btn, .set-body #imp-btn, .set-body #restore-slot button { display: block; min-height: 48px; margin: 0 0 18px; padding: 8px 0; line-height: 1.4; }
 .set-body #restore-slot button { margin-bottom: 0; }
 #restore-slot:not(:empty) { margin-top: 28px; padding-top: 18px; border-top: 1px solid #263049; }
 .voice-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
@@ -106,6 +107,7 @@ a { color: var(--accent); }
 .fs-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
 .fs-row span { margin-right: auto; }
 .side-foot .fs-row button { text-decoration: none; min-width: 36px; min-height: 36px; border: 1px solid #3a4666; border-radius: 8px; line-height: 1; }
+.fs-row button svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; display: block; margin: auto; }
 .side-foot .fs-row button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
 
 /* Elenco */
@@ -166,6 +168,17 @@ a { color: var(--accent); }
 #article .pager .btn { flex: 1; justify-content: center; }
 #toast { position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: #1b2233; color: #fff; padding: 10px 16px; border-radius: 20px; font-size: 14px; z-index: 50; opacity: 0; pointer-events: none; transition: opacity .2s; }
 #toast.on { opacity: .95; }
+#find-btn { display: grid; }
+#read-pane.brief #find-btn { display: none; }
+#read-pane.brief.xtread #find-btn { display: grid; }
+#findbar { display: flex; align-items: center; gap: 4px; padding: 6px 8px 6px 12px; background: var(--surface); border-bottom: 1px solid var(--line); flex: none; }
+#findbar[hidden] { display: none; }
+#find-q { flex: 1; min-width: 0; box-sizing: border-box; min-height: 40px; padding: 0 14px; border-radius: 20px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); font: inherit; font-size: 16px; }
+#find-n { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 44px; text-align: center; }
+#findbar .icon-btn { color: var(--fg); width: 40px; height: 40px; }
+#findbar .icon-btn:hover { background: var(--bg); }
+mark.hit { background: #ffe082; color: #1b1b1b; border-radius: 2px; padding: 0; }
+mark.hit.cur { background: #ff9800; }
 #player { flex: none; background: var(--surface); border-top: 1px solid var(--line); padding: 0 max(10px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(10px, env(safe-area-inset-left, 0px)); }
 #player[hidden] { display: none; }
 #player .pl-prog { height: 3px; background: var(--line); margin: 0 -10px; }
@@ -217,15 +230,15 @@ a { color: var(--accent); }
 #lightbox .icon-btn { color: #fff; }
 #lightbox .lb-scroll { flex: 1; min-height: 0; overflow: auto; display: flex; align-items: center; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y pinch-zoom; }
 #lightbox .lb-scroll img { height: 70vh; width: auto; max-width: none; flex: none; background: #fff; margin: 0 auto; }
-#article .lead { font: calc(18px * var(--t))/1.5 var(--font-read); margin: 0 0 22px; }
+#article .lead { font: calc(18px * var(--t))/calc(1.5 * var(--lh)) var(--font-read); margin: 0 0 22px; }
 #article h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 #article ul { list-style: none; margin: 0; padding: 0; }
 #article li { border-bottom: 1px solid var(--line); }
-#article li a, #article li span { display: block; padding: 11px 2px; color: var(--fg); text-decoration: none; font-size: calc(16px * var(--t)); line-height: 1.35; }
+#article li a, #article li span { display: block; padding: 11px 2px; color: var(--fg); text-decoration: none; font-size: calc(16px * var(--t)); line-height: calc(1.35 * var(--lh)); }
 #article li a::after { content: " \2197"; color: var(--accent); font-size: 14px; }
 #article li a:hover { color: var(--accent); }
 #article p a.inl { text-decoration: underline; text-underline-offset: 2px; }
-#article p { font: calc(17px * var(--t))/1.6 var(--font-read); margin: 0 0 14px; }
+#article p { font: calc(17px * var(--t))/calc(1.6 * var(--lh)) var(--font-read); margin: 0 0 14px; }
 .song { margin: 4px 0 22px; padding: 16px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); }
 .song .t { font: 700 calc(22px * var(--t))/1.2 var(--font-read); }
 .song .a { font-size: calc(16px * var(--t)); color: var(--muted); margin: 2px 0 12px; }
@@ -259,13 +272,13 @@ a { color: var(--accent); }
 #article .xt-hist li button.del { background: none; border: 0; color: var(--muted); font-size: 20px; padding: 6px 10px; }
 #article .xt-art h1 { margin-top: 22px; }
 #article .xt-art p, #article .xt-art h2, #article .xt-art li { overflow-wrap: anywhere; }
-#article .xt-art p { font: calc(18px * var(--t))/1.6 var(--font-read); margin: 0 0 1em; }
+#article .xt-art p { font: calc(18px * var(--t))/calc(1.6 * var(--lh)) var(--font-read); margin: 0 0 1em; }
 #article .xt-art h2 { text-transform: none; letter-spacing: 0; font: 700 calc(20px * var(--t))/1.3 var(--font-read); color: var(--fg); border: 0; margin: 1.4em 0 .5em; padding: 0; }
 #article .xt-art h2 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 #article .xt-art blockquote { margin: 0 0 1em; padding-left: 14px; border-left: 3px solid var(--line); color: var(--muted); }
 #article .xt-art blockquote p { color: inherit; }
 #article .xt-art ul { list-style: disc; padding-left: 22px; margin: 0 0 1em; }
-#article .xt-art ul li { display: list-item; border: 0; font: calc(18px * var(--t))/1.55 var(--font-read); padding: 2px 0; }
+#article .xt-art ul li { display: list-item; border: 0; font: calc(18px * var(--t))/calc(1.55 * var(--lh)) var(--font-read); padding: 2px 0; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
@@ -299,6 +312,11 @@ a { color: var(--accent); }
         <button type="button" data-fs="1.15" aria-label="Testo grande" style="font-size:18px">A</button>
         <button type="button" data-fs="1.3" aria-label="Testo molto grande" style="font-size:22px">A</button>
       </div>
+      <div class="fs-row lh-row" role="group" aria-label="Interlinea"><span>Interlinea</span>
+        <button type="button" data-lh="0.88" aria-label="Interlinea stretta"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 8h14M5 11.5h14M5 15h14"/></svg></button>
+        <button type="button" data-lh="1" aria-label="Interlinea normale"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 6.5h14M5 12h14M5 17.5h14"/></svg></button>
+        <button type="button" data-lh="1.2" aria-label="Interlinea ampia"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 4.5h14M5 12h14M5 19.5h14"/></svg></button>
+      </div>
       <div class="voice-row" id="voice-row" hidden><span>Voce</span>
         <select id="voice-sel" aria-label="Voce di lettura"></select>
         <select id="rate-sel" aria-label="Velocità di lettura">
@@ -307,6 +325,9 @@ a { color: var(--accent); }
       </div>
       <button id="theme-btn" type="button">Tema: automatico</button>
       <button id="push-btn" type="button" hidden>Notifiche: spente</button>
+      <button id="exp-btn" type="button">Esporta i dati</button>
+      <button id="imp-btn" type="button">Importa i dati</button>
+      <input type="file" id="imp-file" accept=".json,application/json" hidden>
       <div id="restore-slot"></div>
     </div>
   </div>
@@ -341,6 +362,9 @@ a { color: var(--accent); }
         <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
       </button>
       <span class="grow"></span>
+      <button class="icon-btn" id="find-btn" aria-label="Cerca nel testo" title="Cerca nel testo" type="button">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
       <button class="icon-btn" id="speak-btn" aria-label="Ascolta l'articolo" title="Ascolta l'articolo" aria-pressed="false" type="button" hidden>
         <svg viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path d="M16.5 9a4.2 4.2 0 0 1 0 6"/><path d="M19 6.5a8 8 0 0 1 0 11"/></svg><span class="dur" id="speak-dur"></span>
       </button>
@@ -354,6 +378,13 @@ a { color: var(--accent); }
         <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg>
       </button>
     </header>
+    <div id="findbar" hidden>
+      <input id="find-q" type="search" placeholder="Cerca nel testo" enterkeyhint="search" autocomplete="off" aria-label="Cerca nel testo">
+      <span id="find-n" aria-live="polite"></span>
+      <button class="icon-btn" id="find-prev" type="button" aria-label="Risultato precedente"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+      <button class="icon-btn" id="find-next" type="button" aria-label="Risultato successivo"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="icon-btn" id="find-close" type="button" aria-label="Chiudi la ricerca"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
     <div id="article"><div class="inner" id="inner"></div></div>
     <div id="player" role="group" aria-label="Controlli di ascolto" hidden>
       <div class="pl-prog"><i id="pl-fill"></i></div>
@@ -383,7 +414,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '43 · 26 dicembre 2026';
+  var APP_VERSION = '44 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -543,6 +574,7 @@ a { color: var(--accent); }
 
   function renderArticle() {
     if (window.__speech && window.__speech.id !== state.openId) window.__speech.stop();
+    if (typeof findClose === 'function' && !$('findbar').hidden) findClose();
     var pane = $('read-pane'), inner = $('inner'); inner.textContent = ''; pane.classList.remove('xtread');
     if (state.openId === 'riassunto') { pane.classList.add('brief'); renderBrief(); return; }
     if (state.openId === 'estrai') { pane.classList.add('brief'); pane.classList.add('has'); renderExtract(); return; }
@@ -641,6 +673,55 @@ a { color: var(--accent); }
     prev.addEventListener('click', function () { goRel(-1); }); next.addEventListener('click', function () { goRel(1); });
     box.appendChild(prev); box.appendChild(next); return box;
   }
+  // Cerca nel testo aperto: evidenzia i risultati e scorre dall'uno all'altro (senza distinguere maiuscole e accenti).
+  var FIND = { marks: [], i: -1, t: null };
+  function foldChar(c) { var n = c.normalize ? c.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : c; return (n.charAt(0) || c).toLowerCase(); }
+  function fold(str) { var o = ''; for (var k = 0; k < str.length; k++) o += foldChar(str.charAt(k)); return o; }
+  function findClear() {
+    FIND.marks.forEach(function (m) { var p = m.parentNode; if (!p) return; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
+    FIND.marks = []; FIND.i = -1;
+  }
+  function findClose() { clearTimeout(FIND.t); findClear(); $('findbar').hidden = true; $('find-q').value = ''; $('find-n').textContent = ''; }
+  function findGo(n) {
+    if (!FIND.marks.length) return;
+    if (FIND.marks[FIND.i]) FIND.marks[FIND.i].classList.remove('cur');
+    FIND.i = (n + FIND.marks.length) % FIND.marks.length;
+    var m = FIND.marks[FIND.i]; m.classList.add('cur');
+    $('find-n').textContent = (FIND.i + 1) + '/' + FIND.marks.length;
+    var art = $('article'), r = m.getBoundingClientRect(), a = art.getBoundingClientRect();
+    art.scrollTop += r.top - a.top - a.height / 3;
+  }
+  function findRun() {
+    findClear();
+    var q = fold($('find-q').value.trim());
+    if (q.length < 2) { $('find-n').textContent = ''; return; }
+    var walker = document.createTreeWalker($('inner'), NodeFilter.SHOW_TEXT, null), nodes = [], n;
+    while ((n = walker.nextNode())) { if (n.nodeValue && n.nodeValue.trim() && !/^(SCRIPT|STYLE|INPUT|BUTTON)$/.test(n.parentNode.nodeName)) nodes.push(n); }
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, f = fold(text), at = f.indexOf(q);
+      if (at < 0) return;
+      var frag = document.createDocumentFragment(), last = 0;
+      while (at >= 0) {
+        if (at > last) frag.appendChild(document.createTextNode(text.slice(last, at)));
+        var mk = document.createElement('mark'); mk.className = 'hit'; mk.textContent = text.slice(at, at + q.length);
+        frag.appendChild(mk); FIND.marks.push(mk);
+        last = at + q.length; at = f.indexOf(q, last);
+      }
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if (FIND.marks.length) findGo(0); else $('find-n').textContent = '0';
+  }
+  $('find-btn').addEventListener('click', function () {
+    var fb = $('findbar'); if (!fb.hidden) { findClose(); return; }
+    fb.hidden = false; $('find-q').focus();
+  });
+  $('find-q').addEventListener('input', function () { clearTimeout(FIND.t); FIND.t = setTimeout(findRun, 180); });
+  $('find-q').addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); if (FIND.marks.length) findGo(FIND.i + (ev.shiftKey ? -1 : 1)); else findRun(); } });
+  $('find-next').addEventListener('click', function () { findGo(FIND.i + 1); });
+  $('find-prev').addEventListener('click', function () { findGo(FIND.i - 1); });
+  $('find-close').addEventListener('click', findClose);
+
   // Scorrimento laterale: sinistra = successiva, destra = precedente.
   (function () {
     var x0 = 0, y0 = 0, on = false;
@@ -1060,6 +1141,7 @@ a { color: var(--accent); }
   }
 
   function renderExtract() {
+    if (!$('findbar').hidden) findClose();
     var inner = $('inner'), old = document.getElementById('xt-url');
     if (old) XT.val = old.value;
     inner.textContent = '';
@@ -1148,6 +1230,7 @@ a { color: var(--accent); }
   function openBrief() {
     state.openId = 'riassunto';
     var pane = $('read-pane'); pane.classList.remove('xtread'); pane.classList.add('brief'); pane.classList.add('has');
+    if (!$('findbar').hidden) findClose();
     renderBrief(); renderAll(); if (window.__speech) window.__speech.refresh();
     if (!wide()) { pane.classList.add('open'); if (location.hash !== '#riassunto') location.hash = 'riassunto'; }
     else history.replaceState(null, '', '#riassunto');
@@ -1251,14 +1334,27 @@ a { color: var(--accent); }
   });
   function setFs(v, keep) {
     document.documentElement.style.setProperty('--t', v);
-    Array.prototype.forEach.call(document.querySelectorAll('.fs-row button'), function (b) {
+    Array.prototype.forEach.call(document.querySelectorAll('.fs-row:not(.lh-row) button'), function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-fs') === String(v) ? 'true' : 'false');
     });
     if (!keep) { try { localStorage.setItem('letture.fs', String(v)); } catch (e) {} }
   }
-  Array.prototype.forEach.call(document.querySelectorAll('.fs-row button'), function (b) {
+  Array.prototype.forEach.call(document.querySelectorAll('.fs-row:not(.lh-row) button'), function (b) {
     b.addEventListener('click', function () { setFs(b.getAttribute('data-fs')); });
   });
+  function setLh(v, keep) {
+    document.documentElement.style.setProperty('--lh', v);
+    Array.prototype.forEach.call(document.querySelectorAll('.lh-row button'), function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lh') === String(v) ? 'true' : 'false');
+    });
+    if (!keep) { try { localStorage.setItem('letture.lh', String(v)); } catch (e) {} }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.lh-row button'), function (b) {
+    b.addEventListener('click', function () { setLh(b.getAttribute('data-lh')); });
+  });
+  var lh0 = '1';
+  try { var l0 = localStorage.getItem('letture.lh'); if (l0 && ['0.88', '1', '1.2'].indexOf(l0) >= 0) lh0 = l0; } catch (e) {}
+  setLh(lh0, true);
   var fs0 = '1';
   try { var f = localStorage.getItem('letture.fs'); if (f && ['0.9', '1', '1.15', '1.3'].indexOf(f) >= 0) fs0 = f; } catch (e) {}
   setFs(fs0, true);
@@ -1500,6 +1596,59 @@ a { color: var(--accent); }
     api.stop = stop;
     return api;
   })();
+
+  // Copia di sicurezza: preferiti, letti, testi estratti e impostazioni in un file; si possono riportare su un altro telefono.
+  var BK_SETS = ['letture.read', 'letture.starred', 'letture.hidden', 'letture.seen'];
+  var BK_SETTINGS = ['letture.fs', 'letture.lh', 'letture.theme', 'letture.voice', 'letture.rate'];
+  function bkCollect() {
+    var data = {};
+    BK_SETS.concat(BK_SETTINGS, ['estrai.items']).forEach(function (k) { try { var v = localStorage.getItem(k); if (v != null) data[k] = v; } catch (e) {} });
+    return { app: 'harmoreader', version: 1, date: new Date().toISOString(), data: data };
+  }
+  $('exp-btn').addEventListener('click', function () {
+    var json = JSON.stringify(bkCollect()), name = 'harmoreader-' + new Date().toISOString().slice(0, 10) + '.json';
+    try {
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' })); a.download = name;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      toast('File salvato: ' + name);
+    } catch (e) {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(json).then(function () { toast('Non riesco a salvare il file: dati copiati negli appunti'); });
+    }
+  });
+  $('imp-btn').addEventListener('click', function () { $('imp-file').click(); });
+  $('imp-file').addEventListener('change', function () {
+    var f = this.files && this.files[0]; this.value = '';
+    if (!f) return;
+    var rd = new FileReader();
+    rd.onload = function () {
+      var bk; try { bk = JSON.parse(rd.result); } catch (e) { bk = null; }
+      if (!bk || bk.app !== 'harmoreader' || !bk.data || typeof bk.data !== 'object') { toast('Questo file non è una copia di Harmoreader'); return; }
+      if (!window.confirm('Unire i dati di questo file (' + String(bk.date || '').slice(0, 10) + ') a quelli già presenti nel telefono?')) return;
+      try {
+        BK_SETS.forEach(function (k) {
+          if (typeof bk.data[k] !== 'string') return;
+          var a = JSON.parse(bk.data[k]), b = JSON.parse(localStorage.getItem(k) || '[]');
+          if (Array.isArray(a) && Array.isArray(b)) localStorage.setItem(k, JSON.stringify(Array.from(new Set(b.concat(a)))));
+        });
+        if (typeof bk.data['estrai.items'] === 'string') {
+          var ia = JSON.parse(bk.data['estrai.items']), ib = xtLoad();
+          if (Array.isArray(ia)) {
+            ia.forEach(function (x) {
+              if (!x || !x.url || !Array.isArray(x.blocks)) return;
+              var hit = ib.filter(function (y) { return y.url === x.url; })[0];
+              if (hit) { if (x.starred) hit.starred = true; } else ib.push(x);
+            });
+            ib.sort(function (p, q) { return (q.ts || 0) - (p.ts || 0); });
+            xtStore(ib);
+          }
+        }
+        BK_SETTINGS.forEach(function (k) { if (typeof bk.data[k] === 'string') localStorage.setItem(k, bk.data[k]); });
+      } catch (e) { toast('Non sono riuscito a leggere tutti i dati del file'); return; }
+      toast('Dati importati'); setTimeout(function () { location.reload(); }, 900);
+    };
+    rd.readAsText(f);
+  });
 
   // Notifiche push: il telefono genera un codice personale da incollare su GitHub (segreto PUSH_SUB).
   var VAPID_PUBLIC = 'BAd_Yge3vtG-3XPUfoydSh-DlLhE0g-xSr6C7RrNZmKU47zaxCB0Kl_kYU2mSegxN_rUBrl52iWoEB5c7iJaekw';
