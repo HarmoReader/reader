@@ -238,6 +238,7 @@ a { color: var(--accent); }
 #article .xt-hist li small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
 #article .xt-hist li button.del { background: none; border: 0; color: var(--muted); font-size: 20px; padding: 6px 10px; }
 #article .xt-art h1 { margin-top: 22px; }
+#article .xt-art p, #article .xt-art h2, #article .xt-art li { overflow-wrap: anywhere; }
 #article .xt-art p { font: calc(18px * var(--t))/1.6 var(--font-read); margin: 0 0 1em; }
 #article .xt-art h2 { text-transform: none; letter-spacing: 0; font: 700 calc(20px * var(--t))/1.3 var(--font-read); color: var(--fg); border: 0; margin: 1.4em 0 .5em; padding: 0; }
 #article .xt-art h2 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -349,7 +350,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '38 · 26 dicembre 2026';
+  var APP_VERSION = '39 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -896,12 +897,20 @@ a { color: var(--accent); }
       return out + s.slice(i);
     }
     function clean(s) {
+      // sistema i link "spezzati": **[testo]**(url), [testo] (url)
+      s = s.replace(/\*\*\s*(\[[^\]]+\])\s*\*\*\s*\(/g, '$1(').replace(/(\[[^\]]+\])\s+\((https?:)/g, '$1($2');
       s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\s*\]\([^)]*\)/g, '')
         .replace(/<(https?:\/\/[^>\s]+)>/g, function (m, u) { var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {} return '[' + h + '](' + u + ')'; });
       s = mdLinks(s);
-      // corsivo: lo tolgo solo fuori dai link
+      // corsivo: lo tolgo solo fuori dai link; gli indirizzi nudi diventano link col solo nome del sito
       return s.split(/(\[[^\]]*\]\([^)\s]*\))/).map(function (seg, n) {
-        return n % 2 ? seg : seg.replace(/(^|[^*\w])\*([^*\n]+)\*(?![*\w])/g, '$1$2').replace(/(^|[^\w])_([^_\n]+)_(?![\w])/g, '$1$2');
+        if (n % 2) return seg;
+        seg = seg.replace(/https?:\/\/[^\s<>()\[\]"']+/g, function (u) {
+          var tail = (u.match(/[.,;:!?]+$/) || [''])[0]; if (tail) u = u.slice(0, -tail.length);
+          var h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+          return '[' + h + '](' + u.replace(/\(/g, '%28').replace(/\)/g, '%29') + ')' + tail;
+        });
+        return seg.replace(/(^|[^*\w])\*([^*\n]+)\*(?![*\w])/g, '$1$2').replace(/(^|[^\w])_([^_\n]+)_(?![\w])/g, '$1$2');
       }).join('');
     }
     lines.forEach(function (raw) {
