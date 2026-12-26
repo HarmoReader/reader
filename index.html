@@ -166,6 +166,7 @@ a { color: var(--accent); }
 #article .pager .btn { flex: 1; justify-content: center; }
 #toast { position: fixed; left: 50%; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: #1b2233; color: #fff; padding: 10px 16px; border-radius: 20px; font-size: 14px; z-index: 50; opacity: 0; pointer-events: none; transition: opacity .2s; }
 #toast.on { opacity: .95; }
+#read-pane.brief.xtread #speak-btn:not([hidden]) { display: grid; }
 #read-pane.brief #speak-btn, #read-pane.brief #unread-btn, #read-pane.brief #unsub-btn, #read-pane.brief #star-btn { display: none; }
 #read-pane .icon-btn:hover { background: var(--bg); }
 #read-pane .bar .grow { margin-right: auto; }
@@ -350,7 +351,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '40 · 26 dicembre 2026';
+  var APP_VERSION = '41 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -499,7 +500,7 @@ a { color: var(--accent); }
 
   function renderArticle() {
     if (window.__speech && window.__speech.id !== state.openId) window.__speech.stop();
-    var pane = $('read-pane'), inner = $('inner'); inner.textContent = '';
+    var pane = $('read-pane'), inner = $('inner'); inner.textContent = ''; pane.classList.remove('xtread');
     if (state.openId === 'riassunto') { pane.classList.add('brief'); renderBrief(); return; }
     if (state.openId === 'estrai') { pane.classList.add('brief'); pane.classList.add('has'); renderExtract(); return; }
     pane.classList.remove('brief');
@@ -947,10 +948,11 @@ a { color: var(--accent); }
   var XT = { cur: null, busy: false, msg: null, val: '', pushed: false };
   // Aprire un testo aggiunge un passo alla cronologia: Indietro riporta all'elenco di Estrai testo, non alla home.
   function xtShow(rec) {
+    if (window.__speech) window.__speech.stop();
     XT.cur = rec;
     if (!XT.pushed) { try { history.pushState({ xt: 1 }, '', location.href); XT.pushed = true; } catch (e) {} }
   }
-  function xtBackToList() { XT.pushed = false; XT.cur = null; XT.msg = null; XT.val = ''; renderExtract(); $('article').scrollTop = 0; }
+  function xtBackToList() { if (window.__speech) window.__speech.stop(); XT.pushed = false; XT.cur = null; XT.msg = null; XT.val = ''; renderExtract(); $('article').scrollTop = 0; }
   window.addEventListener('popstate', function (ev) {
     if (state.openId === 'estrai' && XT.cur && !(ev.state && ev.state.xt)) xtBackToList();
   });
@@ -1066,6 +1068,8 @@ a { color: var(--accent); }
       nb.addEventListener('click', function () { if (XT.pushed) history.back(); else xtBackToList(); });
       inner.appendChild(nb);
     }
+    $('read-pane').classList.toggle('xtread', !!XT.cur);
+    if (window.__speech) window.__speech.refresh();
     markSeen(inner);
   }
   function openExtract() {
@@ -1088,14 +1092,14 @@ a { color: var(--accent); }
 
   function openBrief() {
     state.openId = 'riassunto';
-    var pane = $('read-pane'); pane.classList.add('brief'); pane.classList.add('has');
+    var pane = $('read-pane'); pane.classList.remove('xtread'); pane.classList.add('brief'); pane.classList.add('has');
     renderBrief(); renderAll();
     if (!wide()) { pane.classList.add('open'); if (location.hash !== '#riassunto') location.hash = 'riassunto'; }
     else history.replaceState(null, '', '#riassunto');
   }
 
   function openEdition(id) {
-    $('read-pane').classList.remove('brief');
+    $('read-pane').classList.remove('brief'); $('read-pane').classList.remove('xtread');
     state.openId = id;
     state.read.add(id); save('letture.read', state.read);
     renderArticle(); renderAll();
@@ -1280,6 +1284,17 @@ a { color: var(--accent); }
       });
       return t.join('\n');
     }
+    // Cosa si sta leggendo: un'uscita, oppure il testo estratto aperto in "Estrai testo" (solo con la voce del telefono).
+    function curItem() {
+      if (state.openId === 'estrai') {
+        var r = XT.cur; if (!r) return null;
+        var t = [r.title];
+        r.blocks.forEach(function (b) { var x = plain(xtCleanInline(b.x)); t.push(b.t === 'h' ? x + '.' : x); });
+        return { id: 'estrai', title: r.title, text: t.join('\n') };
+      }
+      var e = state.editions.filter(function (x) { return x.id === state.openId; })[0];
+      return e ? { id: e.id, title: e.title, text: textOf(e), audio: true } : null;
+    }
     function chunks(text) {
       var out = [];
       text.split(/\n+/).forEach(function (para) {
@@ -1294,9 +1309,9 @@ a { color: var(--accent); }
     }
     var CPS = 15.4; // caratteri al secondo con la voce neurale a velocità 1 (misurato sugli audio già generati)
     function refreshDur() {
-      var e = state.editions.filter(function (x) { return x.id === state.openId; })[0], d = $('speak-dur');
+      var e = curItem(), d = $('speak-dur');
       if (!e) { d.textContent = ''; return; }
-      var rate = parseFloat(rsel.value) || 1, min = Math.max(1, Math.round(textOf(e).length / CPS / rate / 60));
+      var rate = parseFloat(rsel.value) || 1, min = Math.max(1, Math.round(e.text.length / CPS / rate / 60));
       d.textContent = min >= 60 ? Math.floor(min / 60) + ' h ' + (min % 60 ? (min % 60) + ' min' : '') : min + ' min';
       btn.title = 'Ascolta l\u2019articolo \u00b7 circa ' + d.textContent;
     }
@@ -1350,10 +1365,10 @@ a { color: var(--accent); }
       au.play().catch(function () { set(false); });
     }
     function start() {
-      var e = state.editions.filter(function (x) { return x.id === state.openId; })[0];
+      var e = curItem();
       if (!e) return;
-      if (state.audioIds && state.audioIds.has(e.id)) { playAudio(e); return; }
-      var q = chunks(textOf(e)), my = ++gen, i = 0, v = voice(); api.id = e.id;
+      if (e.audio && state.audioIds && state.audioIds.has(e.id)) { playAudio(e); return; }
+      var q = chunks(e.text), my = ++gen, i = 0, v = voice(); api.id = e.id;
       set(true);
       (function next() {
         if (my !== gen || i >= q.length) { if (my === gen) set(false); return; }
