@@ -177,12 +177,14 @@ a { color: var(--accent); }
 #player .icon-btn:hover { background: var(--bg); }
 #player .icon-btn svg { width: 28px; height: 28px; }
 #player .icon-btn text { fill: currentColor; stroke: none; font: 700 7.5px/1 system-ui, sans-serif; }
+#read-pane #player .pl-play, #read-pane #player .pl-play:hover, #read-pane #player .pl-play[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg) !important; }
 #player .pl-play { width: 56px; height: 56px; background: var(--accent); color: var(--accent-fg) !important; }
 #player .pl-play:hover { background: var(--accent); }
 #player .pl-play svg { fill: currentColor; stroke: currentColor; }
 #player .pl-play .ic-pause { display: none; fill: none; stroke-width: 3; }
 #player .pl-play[aria-pressed="true"] .ic-play { display: none; }
 #player .pl-play[aria-pressed="true"] .ic-pause { display: block; }
+#read-pane.brief.xtread #star-btn { display: grid; }
 #read-pane.brief.xtread #speak-btn:not([hidden]) { display: grid; }
 #read-pane.brief #speak-btn, #read-pane.brief #unread-btn, #read-pane.brief #unsub-btn, #read-pane.brief #star-btn { display: none; }
 #read-pane .icon-btn:hover { background: var(--bg); }
@@ -381,7 +383,7 @@ a { color: var(--accent); }
     outpost: { name: 'Outpost', color: 'var(--outpost)', nav: '#b8c75a' },
     montecit: { name: 'Montecit', color: 'var(--montecit)', nav: '#d98bb6' }
   };
-  var APP_VERSION = '42 · 26 dicembre 2026';
+  var APP_VERSION = '43 · 26 dicembre 2026';
   var DATA_URL = 'data/digests.json';
   var state = { editions: [], filter: { kind: 'all' }, openId: null, read: new Set(), starred: new Set(), updated: null, unsub: {}, raw: [], hidden: new Set(), fetchOk: null, q: '', seen: new Set(), slide: 0 };
 
@@ -481,7 +483,7 @@ a { color: var(--accent); }
     nav.appendChild(xb);
     item('Tutte le uscite', { kind: 'all' }, state.editions.length, '☰');
     item('Da leggere', { kind: 'unread' }, unread, '●');
-    item('Preferiti', { kind: 'starred' }, state.starred.size, '★');
+    item('Preferiti', { kind: 'starred' }, state.starred.size + xtStarred().length, '★');
     nav.appendChild(el('h2', null, 'Newsletter'));
     Object.keys(SOURCES).forEach(function (k) {
       if (state.hidden.has(k)) return;
@@ -504,8 +506,8 @@ a { color: var(--accent); }
     var f = state.filter;
     $('title').textContent = state.q ? 'Risultati (' + visible().length + ')' : f.kind === 'all' ? 'Tutte le uscite' : f.kind === 'unread' ? 'Da leggere' : f.kind === 'starred' ? 'Preferiti' : SOURCES[f.source].name;
     $('del-btn').hidden = f.kind !== 'source' || !!state.q;
-    var list = visible();
-    if (!list.length) {
+    var list = visible(), xs = (f.kind === 'starred' && !state.q) ? xtStarred() : [];
+    if (!list.length && !xs.length) {
       var em = el('div', 'empty');
       em.appendChild(el('strong', null, state.q ? 'Nessun risultato' : f.kind === 'unread' ? 'Tutto letto' : f.kind === 'starred' ? 'Nessun preferito' : 'Nessuna uscita'));
       em.appendChild(el('span', null, f.kind === 'unread' ? 'Il prossimo riassunto arriva domattina.' : f.kind === 'starred' ? 'Tocca la stella dentro una lettura per tenerla qui.' : 'Controlla di nuovo più tardi.'));
@@ -526,6 +528,17 @@ a { color: var(--accent); }
       c.addEventListener('click', function () { openEdition(e.id); });
       box.appendChild(c);
     });
+    if (xs.length) {
+      box.appendChild(el('div', 'day', 'Estrai testo'));
+      xs.forEach(function (x) {
+        var c = el('button', 'card'); c.type = 'button'; c.setAttribute('role', 'listitem');
+        var m = el('div', 'meta'); m.appendChild(el('span', 'src', x.site || 'Estrai testo')); m.appendChild(el('span', 'star', '★')); c.appendChild(m);
+        c.appendChild(el('h3', null, x.title));
+        c.appendChild(el('p', null, (x.blocks.filter(function (b) { return b.t === 'p'; })[0] || { x: '' }).x.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '')));
+        c.addEventListener('click', function () { closeSide(); openExtract(); xtShow(x); XT.msg = null; renderExtract(); $('article').scrollTop = 0; });
+        box.appendChild(c);
+      });
+    }
   }
 
   function renderArticle() {
@@ -988,9 +1001,13 @@ a { color: var(--accent); }
   });
   function xtLoad() { try { return JSON.parse(localStorage.getItem(XT_KEY) || '[]'); } catch (e) { return []; } }
   function xtStore(a) {
-    try { localStorage.setItem(XT_KEY, JSON.stringify(a.slice(0, 30))); }
-    catch (e) { try { localStorage.setItem(XT_KEY, JSON.stringify(a.slice(0, 8))); } catch (e2) {} }
+    // i preferiti non si cancellano mai da soli; gli altri sono gli ultimi 30
+    var rest = a.filter(function (x) { return !x.starred; }).slice(0, 30);
+    var keep = a.filter(function (x) { return x.starred || rest.indexOf(x) >= 0; });
+    try { localStorage.setItem(XT_KEY, JSON.stringify(keep)); }
+    catch (e) { try { localStorage.setItem(XT_KEY, JSON.stringify(keep.filter(function (x) { return x.starred; }).concat(rest.slice(0, 8)))); } catch (e2) {} }
   }
+  function xtStarred() { return xtLoad().filter(function (x) { return x.starred; }); }
   function xtUrlFrom(t) { var m = String(t || '').match(/https?:\/\/[^\s<>"']+/i); return m ? m[0].replace(/[).,;]+$/, '') : null; }
   function xtFetch(url, opts, ms) {
     var c = new AbortController(), t = setTimeout(function () { c.abort(); }, ms || 20000);
@@ -1032,6 +1049,7 @@ a { color: var(--accent); }
       var len = r ? xtText(r.blocks) : 0;
       if (len < 200) { XT.msg = { cls: 'bad', t: 'Non sono riuscito a ricavare un testo da questa pagina. Può essere un sito che carica tutto con script o che blocca i programmi automatici.' }; return; }
       var rec = { id: 'x' + Date.now(), url: url, title: r.title || r.site || url, site: r.site || '', blocks: r.blocks, ts: Date.now() };
+      var prev = xtLoad().filter(function (x) { return x.url === url; })[0]; if (prev && prev.starred) rec.starred = true;
       var all = xtLoad().filter(function (x) { return x.url !== url; }); all.unshift(rec); xtStore(all);
       xtShow(rec); XT.msg = null;
       if (len < 1200 || XT_WALL.test(r.blocks.slice(-3).map(function (b) { return b.x; }).join(' ')))
@@ -1079,19 +1097,25 @@ a { color: var(--accent); }
       inner.appendChild(art);
     } else if (!XT.busy) {
       var h = xtLoad();
-      if (h.length) {
-        var box = el('div', 'xt-hist'); box.appendChild(el('h2', null, 'Estratti di recente'));
+      function group(title, arr) {
+        if (!arr.length) return;
+        var box = el('div', 'xt-hist'); box.appendChild(el('h2', null, title));
         var ul2 = el('ul');
-        h.forEach(function (x) {
-          var li = el('li'), ob = el('button', 'open'); ob.type = 'button'; ob.appendChild(document.createTextNode(x.title));
+        arr.forEach(function (x) {
+          var li = el('li'), ob = el('button', 'open'); ob.type = 'button'; ob.appendChild(document.createTextNode((x.starred ? '★ ' : '') + x.title));
           ob.appendChild(el('small', null, (x.site || '') + (x.site ? ' · ' : '') + fmtDay.format(new Date(x.ts))));
           ob.addEventListener('click', function () { xtShow(x); XT.msg = null; renderExtract(); $('article').scrollTop = 0; });
           var db = el('button', 'del', '×'); db.type = 'button'; db.setAttribute('aria-label', 'Togli dall’elenco');
-          db.addEventListener('click', function () { xtStore(xtLoad().filter(function (y) { return y.id !== x.id; })); renderExtract(); });
+          db.addEventListener('click', function () {
+            if (x.starred && !window.confirm('Togliere dai preferiti e dall’elenco questo testo?')) return;
+            xtStore(xtLoad().filter(function (y) { return y.id !== x.id; })); renderExtract(); renderAll();
+          });
           li.appendChild(ob); li.appendChild(db); ul2.appendChild(li);
         });
         box.appendChild(ul2); inner.appendChild(box);
       }
+      group('Preferiti', h.filter(function (x) { return x.starred; }));
+      group('Estratti di recente', h.filter(function (x) { return !x.starred; }));
     }
     if (XT.cur) {
       var nb = el('button', 'btn ghost', 'Nuovo link'); nb.type = 'button'; nb.style.marginTop = '18px';
@@ -1099,6 +1123,7 @@ a { color: var(--accent); }
       inner.appendChild(nb);
     }
     $('read-pane').classList.toggle('xtread', !!XT.cur);
+    if (XT.cur) { var sb = $('star-btn'); sb.setAttribute('aria-pressed', XT.cur.starred ? 'true' : 'false'); sb.setAttribute('aria-label', XT.cur.starred ? 'Togli dai preferiti' : 'Aggiungi ai preferiti'); }
     if (window.__speech) window.__speech.refresh();
     markSeen(inner);
   }
@@ -1203,6 +1228,14 @@ a { color: var(--accent); }
   });
   $('star-btn').addEventListener('click', function () {
     var id = state.openId; if (!id) return;
+    if (id === 'estrai') {
+      if (!XT.cur) return;
+      XT.cur.starred = !XT.cur.starred;
+      var all = xtLoad(); all.forEach(function (x) { if (x.id === XT.cur.id) x.starred = XT.cur.starred; }); xtStore(all);
+      $('star-btn').setAttribute('aria-pressed', XT.cur.starred ? 'true' : 'false');
+      $('star-btn').setAttribute('aria-label', XT.cur.starred ? 'Togli dai preferiti' : 'Aggiungi ai preferiti');
+      toast(XT.cur.starred ? 'Aggiunto ai preferiti' : 'Tolto dai preferiti'); renderAll(); return;
+    }
     if (state.starred.has(id)) state.starred.delete(id); else state.starred.add(id);
     save('letture.starred', state.starred); renderArticle(); renderAll();
   });
